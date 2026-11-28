@@ -176,9 +176,9 @@ http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid
 #EXTINF:-1 tvg-id="ch037" tvg-name="广西卫视" group-title="卫视频道",广西卫视
 http://112.27.5.218:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch038" tvg-name="海南卫视" group-title="卫视频道",海南卫视
-http://120.76.248.139/live/bfgd/4200000473.m3u8
-#EXTINF:-1 tvg-id="ch038" tvg-name="海南卫视" group-title="卫视频道",海南卫视
 http://fuxin.yunjifei.top:999/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="ch038" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://120.76.248.139/live/bfgd/4200000473.m3u8
 #EXTINF:-1 tvg-id="ch039" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
 http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch040" tvg-name="四川卫视" group-title="卫视频道",四川卫视
@@ -257,6 +257,8 @@ http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv
 http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch067" tvg-name="翡翠台" group-title="港澳台",翡翠台
 http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="ch067" tvg-name="翡翠台" group-title="港澳台",翡翠台
+http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch068" tvg-name="明珠台" group-title="港澳台",明珠台
 http://0.0.0.0:1/void.m3u8
 #EXTINF:-1 tvg-id="ch069" tvg-name="无线新闻台" group-title="港澳台",无线新闻台
