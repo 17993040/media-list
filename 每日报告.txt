@@ -1,11 +1,8 @@
 # 影视源每日报告
 
-- 生成时间：2026-11-29 06:13:41 北京时间
+- 生成时间：2026-11-30 06:16:27 北京时间
 - 直播 77 台（有源 66 / 待补 11 / 华为云已测 58）
 - 清单条目：主线 77 条 / 全量 147 条
-
-## 换线
-海南卫视
 
 ## 体育娱乐（动态组）
 - 金鹰卡通：有源，备线 2 条，云端顶上
@@ -14,12 +11,11 @@
 - CHC电影：有源，备线 1 条，云端连续判死 1 轮
 - 梨园：有源，备线 0 条，戏曲·签名会过期
 
-## 点播站（19 个，通过 17）
+## 点播站（20 个，通过 20）
 - OK 建安采集：api-page
 - OK 天涯资源：m3u8-alive（已验证出片）
 - OK 百度资源：m3u8-alive（已验证出片）
 - OK 最大资源：m3u8-alive（已验证出片）
-- XX 魔都资源：m3u8-dead:variant
 - OK 无尽资源：m3u8-alive（已验证出片）
 - OK slapibf：m3u8-alive（已验证出片）
 - OK sdzyapi.com：m3u8-alive（已验证出片）
@@ -32,11 +28,10 @@
 - OK www.iqiyizyapi.com：m3u8-alive（已验证出片）
 - OK api.wujinapi.cc：m3u8-alive（已验证出片）
 - OK dadiapi.com：m3u8-alive（已验证出片）
-- XX api.ukuapi88.com：m3u8-dead:variant
 - OK cj.yayazy.net：m3u8-alive（已验证出片）
-
-### 本轮剔除
-https://caiji.moduapi.cc/api.php/provide/vod/at/json、https://api.ukuapi88.com/api.php/provide/vod/at/json
+- OK www.mdzyapi.com：m3u8-alive（已验证出片）
+- OK caiji.moduapi.cc：m3u8-alive（已验证出片）
+- OK api.ukuapi88.com：m3u8-alive（已验证出片）
 
 ## 全部台状态
 - [央视台] CCTV-1：主线有，备线 2，cloud=ok
