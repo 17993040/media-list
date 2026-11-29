@@ -92,6 +92,16 @@
       "name": "www.mdzyapi.com",
       "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
+    },
+    {
+      "name": "caiji.moduapi.cc",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.ukuapi88.com",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
+      "isAdult": false
     }
   ],
   "liveSources": [
