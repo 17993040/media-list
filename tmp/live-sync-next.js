@@ -33,7 +33,9 @@ const CFG = {
   budget: parseInt(process.env.BUDGET_MS || '780000', 10),
   localProbeOnly: process.env.LOCAL_PROBE_ONLY === '1',
   poolMaxAdd: parseInt(process.env.POOL_MAX_ADD || '15', 10),
-  poolMaxPool: parseInt(process.env.POOL_MAX_POOL || '40', 10),
+  poolMaxPool: parseInt(process.env.POOL_MAX_POOL || '60', 10),
+  // 每轮最多实测多少个候选（控制单次执行时长，避免触发 900s 上限）
+  candTestMax: parseInt(process.env.CAND_TEST_MAX || '18', 10),
   // 点播扩渠道 / 去重
   vodSeedDaily: parseInt(process.env.VOD_SEED_DAILY || '30', 10),
   vodVariantDaily: parseInt(process.env.VOD_VARIANT_DAILY || '20', 10),
@@ -1372,6 +1374,8 @@ async function maintainVod(ts, say) {
     } catch (e) { say('点播搜索失败 ' + String(e).slice(0, 60)); }
   }
   if (foundHosts.length) {
+    // 按"被多少来源引用"排序入池，高频域名优先，避免被单一渠道占满名额
+    foundHosts.sort((a, b) => ((b.count || 0) - (a.count || 0)));
     const haveHosts = new Set();
     for (const u of allUrls) { try { haveHosts.add(new URL(u).host); } catch (e) { /* ignore */ } }
     for (const c of pool.candidates) { try { haveHosts.add(new URL(c.api).host); } catch (e) { /* ignore */ } }
@@ -1410,10 +1414,13 @@ async function maintainVod(ts, say) {
 
   const inBook = new Set(allUrls);
   const candNew = pool.candidates.filter(c => c && c.api && !inBook.has(c.api) && !(c.failStreak >= 3));
+  // 每轮限流：没测过的优先，其次连败少的
+  candNew.sort((a, b) => ((a.lastCheck ? 1 : 0) - (b.lastCheck ? 1 : 0)) || ((a.failStreak || 0) - (b.failStreak || 0)));
+  const candBatch = candNew.slice(0, CFG.candTestMax);
   let candProbes = [];
-  if (candNew.length) {
-    say(`点播：候选池 ${candNew.length} 个待测`);
-    candProbes = await poolMap(candNew, Math.min(CFG.conc, 6), async (c) => {
+  if (candBatch.length) {
+    say(`点播：候选池 ${candNew.length} 个待测，本轮取 ${candBatch.length}`);
+    candProbes = await poolMap(candBatch, Math.min(CFG.conc, 6), async (c) => {
       const r = await vodProbe({ url: c.api, name: c.name });
       return Object.assign({ cand: c }, r);
     });
