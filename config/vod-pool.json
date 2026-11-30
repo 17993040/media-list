@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:20:50.007Z",
+  "updated": "2026-11-30T08:38:22.939Z",
   "note": "点播候选采集站池。云端每轮实测：测通即进（match 命中现有站名则视为换域名修复，否则追加新站）；连续多轮不通则停用。",
   "candidates": [
     {
@@ -142,7 +142,7 @@
       "from": "auto",
       "seen": 2,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -154,7 +154,7 @@
       "from": "auto",
       "seen": 2,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T07:31:03.216Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -191,10 +191,10 @@
       "match": "",
       "from": "seed",
       "seen": 2,
-      "failStreak": 1,
+      "failStreak": 2,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "http",
       "lastOk": false
     },
@@ -362,7 +362,7 @@
       "from": "auto",
       "seen": 1,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -374,7 +374,7 @@
       "from": "auto",
       "seen": 1,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -386,7 +386,7 @@
       "from": "auto",
       "seen": 1,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -398,7 +398,7 @@
       "from": "auto",
       "seen": 1,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -422,79 +422,88 @@
       "from": "auto",
       "seen": 1,
       "failStreak": 0,
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
     {
-      "name": "zuidazy.me",
-      "key": "zuidaz",
-      "api": "https://zuidazy.me/api.php/provide/vod/at/json",
+      "name": "caiji.kuaichezy.org",
+      "key": "caijik",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod/at/json",
       "match": "",
       "from": "seed",
       "seen": 1,
       "failStreak": 1,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T08:20:50.007Z",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
       "lastStage": "http",
       "lastOk": false
     },
     {
-      "name": "xsd.sdzyapi.com",
-      "key": "xsdsdz",
-      "api": "https://xsd.sdzyapi.com/api.php/provide/vod/at/json",
+      "name": "api.ffzyapi.com",
+      "key": "apiffz",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/at/json",
       "match": "",
       "from": "seed",
       "seen": 1,
       "failStreak": 1,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T08:20:50.007Z",
-      "lastStage": "http",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
+      "lastStage": "m3u8-dead:seg1-small",
       "lastOk": false
     },
     {
-      "name": "cj.lzcaiji.com",
-      "key": "cjlzca",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod/at/json",
+      "name": "360zyzz.com",
+      "key": "360zyz",
+      "api": "https://360zyzz.com/api.php/provide/vod/at/json",
       "match": "",
       "from": "seed",
       "seen": 1,
       "failStreak": 1,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T08:20:50.007Z",
-      "lastStage": "http",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
+      "lastStage": "m3u8-dead:ts1-no-sync",
       "lastOk": false
     },
     {
-      "name": "api.ukuapi.com",
-      "key": "apiuku",
-      "api": "https://api.ukuapi.com/api.php/provide/vod/at/json",
+      "name": "jinyingzy.com",
+      "key": "jinyin",
+      "api": "https://jinyingzy.com/api.php/provide/vod/at/json",
       "match": "",
       "from": "seed",
       "seen": 1,
       "failStreak": 1,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T08:20:50.007Z",
-      "lastStage": "http",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
+      "lastStage": "m3u8-dead:ts1-no-sync",
       "lastOk": false
     },
     {
-      "name": "www.iqiyizyapi.com",
-      "key": "iqiyiz",
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/json",
+      "name": "lovedan.net",
+      "key": "loveda",
+      "api": "https://lovedan.net/api.php/provide/vod/at/json",
       "match": "",
       "from": "seed",
       "seen": 1,
       "failStreak": 1,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T08:20:50.007Z",
-      "lastStage": "http",
+      "lastCheck": "2026-11-30T08:38:22.939Z",
+      "lastStage": "m3u8-dead:ts1-no-sync",
       "lastOk": false
     }
-  ]
+  ],
+  "_diag": {
+    "updated": "2026-11-30T08:38:22.939Z",
+    "ghSearch": {
+      "status": 200,
+      "hits": 30,
+      "read": 27,
+      "hosts": 385
+    }
+  }
 }
