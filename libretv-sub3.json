@@ -4,13 +4,13 @@
   "exportedAt": 0,
   "sources": [
     {
-      "name": "caiji.moduapi.cc",
-      "url": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "name": "api.ukuapi88.com",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -64,8 +64,18 @@
       "isAdult": false
     },
     {
-      "name": "api.ukuapi88.com",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
+      "name": "www.mdzyapi.com",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "aosikazy.com",
+      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
