@@ -9,8 +9,8 @@
       "isAdult": false
     },
     {
-      "name": "api.niuniuzy.me",
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "sdzyapi.com",
+      "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -51,11 +51,6 @@
     {
       "name": "百度资源",
       "url": "https://api.apibdzy.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "sdzyapi.com",
-      "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
