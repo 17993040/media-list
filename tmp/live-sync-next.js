@@ -1011,7 +1011,8 @@ async function vodFingerprint(list, m3u8Url) {
  * 同源聚类：能出片的源之间按 m3u8 路径模板（或最新 id + 线路名）分组，
  * 组内按"画质分 > 历史通过率 > 首片 TTFB"评出代表源，其余降为镜像。
  */
-function dedupeVod(entries, hist, say) {
+function dedupeVod(entries, hist, say, prevKeep) {
+  const scoreOf = (x) => ((x.fp && x.fp.quality) || 0) + ((hist.sites[x.url] && (hist.sites[x.url].failStreak || 0) === 0 ? 5000 : 0) - (x.fp && x.fp.ttfb ? Math.min(x.fp.ttfb, 3000) : 3000) / 10);
   const byKey = new Map();
   for (const e of entries) {
     if (!e.fp) continue;
@@ -1039,15 +1040,21 @@ function dedupeVod(entries, hist, say) {
   const mirrors = [];
   const report = [];
   for (const grp of merged) {
-    const g = grp.g;
+    let g = grp.g;
     if (g.length < 2) continue;
-    const score = (x) => ((x.fp && x.fp.quality) || 0) + ((hist.sites[x.url] && (hist.sites[x.url].failStreak || 0) === 0 ? 5000 : 0) - (x.fp && x.fp.ttfb ? Math.min(x.fp.ttfb, 3000) : 3000) / 10);
-    g.sort((a, b) => score(b) - score(a));
-    const top = g[0];
-    for (let i = 1; i < g.length; i++) {
+    const best = g.slice().sort((a, b) => scoreOf(b) - scoreOf(a))[0];
+    let top = best;
+    const lockedUrl = prevKeep && prevKeep[grp.k];
+    if (lockedUrl) {
+      const lk = g.find(x => x.url === lockedUrl);
+      // 锁定上一轮主入口：除非组内出现画质明显更高（>15%）的节点，否则不换主
+      if (lk && scoreOf(lk) >= scoreOf(best) * 0.85) top = lk;
+    }
+    g = g.filter(x => x !== top);
+    for (let i = 0; i < g.length; i++) {
       mirrors.push({ url: g[i].url, name: g[i].name, mirrorOf: top.url, mirrorName: top.name, key: grp.k });
     }
-    report.push({ key: grp.k, keep: { url: top.url, name: top.name, score: Math.round(score(top)), res: top.fp.res, bw: top.fp.bw }, mirrors: g.slice(1).map(x => ({ url: x.url, name: x.name })) });
+    report.push({ key: grp.k, keep: { url: top.url, name: top.name, score: Math.round(scoreOf(top)), res: top.fp.res, bw: top.fp.bw }, mirrors: g.map(x => ({ url: x.url, name: x.name })) });
   }
   if (mirrors.length) say(`点播去重：${report.length} 组同源，${mirrors.length} 个镜像降为备线`);
   return { mirrors, report };
@@ -1347,6 +1354,11 @@ async function maintainVod(ts, say) {
       hist.sites[c.api] = { name: target, failStreak: 0, lastOk: ts, lastCheck: ts, lastStage: r.stage, history: [{ ts, ok: true, stage: r.stage }] };
       if (oldUrl && oldUrl !== c.api) delete hist.sites[oldUrl];
     } else {
+      // 镜像备线：主入口仍在册就不重复上架，等主入口挂了再顶上
+      if (c.mirrorOf && (libretv.sources || []).some(s => s.url === c.mirrorOf)) {
+        say(`点播候选 ${c.name} 是 ${c.mirrorName || c.mirrorOf} 的镜像，主入口正常，暂不进主清单`);
+        continue;
+      }
       libretv.sources = libretv.sources || [];
       libretv.sources.push({ name: c.name, url: c.api, isAdult: false });
       okys.sites = okys.sites || [];
@@ -1369,14 +1381,22 @@ async function maintainVod(ts, say) {
     for (const r of candProbes) if (r && r.cand && r.fp) fpMap[r.cand.api] = r.fp;
     for (const u of allUrls) { const hh = hist.sites[u]; if (hh && hh.fp && !fpMap[u]) fpMap[u] = hh.fp; }
     const entries = (libretv.sources || []).filter(s => fpMap[s.url]).map(s => ({ url: s.url, name: s.name, fp: fpMap[s.url] }));
-    dedupeInfo = dedupeVod(entries, hist, say);
+    let prevKeep = {};
+    try {
+      const clPrev = await ghApiGet('config/vod-clusters.json');
+      if (clPrev.status === 200 && clPrev.text) {
+        const cj = JSON.parse(clPrev.text);
+        for (const g of (cj.groups || [])) if (g && g.key && g.keep && g.keep.url) prevKeep[g.key] = g.keep.url;
+      }
+    } catch (e) { /* 无历史锁定表 */ }
+    dedupeInfo = dedupeVod(entries, hist, say, prevKeep);
     for (const m of dedupeInfo.mirrors) mirrorUrls.add(m.url);
     if (mirrorUrls.size && !CFG.vodDryRun) {
       for (const m of dedupeInfo.mirrors) {
         if (!pool.candidates.some(c => (c.api || '') === m.url)) {
           let mk = 'mir';
           try { mk = new URL(m.url).host.replace(/[^a-zA-Z0-9]/g, '').slice(0, 6); } catch (e) { /* ignore */ }
-          pool.candidates.push({ name: m.name, key: mk, api: m.url, match: '', from: 'mirror', seen: 0, failStreak: 0, mirrorOf: m.mirrorOf, cluster: m.key });
+          pool.candidates.push({ name: m.name, key: mk, api: m.url, match: '', from: 'mirror', seen: 0, failStreak: 0, mirrorOf: m.mirrorOf, mirrorName: m.mirrorName, cluster: m.key });
         }
         const hs = hist.sites[m.url] || { name: m.name, failStreak: 0, lastOk: ts, history: [] };
         hs.mirrorOf = m.mirrorOf; hs.cluster = m.key; hs.lastStage = 'mirror';
