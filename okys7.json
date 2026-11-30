@@ -92,10 +92,30 @@
       "ext": ""
     },
     {
-      "key": "sdzyap",
-      "name": "sdzyapi.com",
+      "key": "iqiyiz",
+      "name": "iqiyizyapi.com",
       "type": 1,
-      "api": "http://sdzyapi.com/api.php/provide/vod/at/json",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiniu",
+      "name": "api.niuniuzy.me",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiokz",
+      "name": "api.okzyw.net",
+      "type": 1,
+      "api": "https://api.okzyw.net/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
