@@ -14,6 +14,11 @@
       "isAdult": false
     },
     {
+      "name": "sdzyapi.com",
+      "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
       "name": "最大资源",
       "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
       "isAdult": false
@@ -34,11 +39,6 @@
       "isAdult": false
     },
     {
-      "name": "api.ukuapi88.com",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
       "name": "建安采集",
       "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
       "isAdult": false
@@ -54,13 +54,23 @@
       "isAdult": false
     },
     {
-      "name": "iqiyizyapi.com",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+      "name": "fhapi9.com",
+      "url": "http://fhapi9.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "sdzyapi.com",
-      "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
+      "name": "155api.com",
+      "url": "https://155api.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "ckzy.me",
+      "url": "https://ckzy.me/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
