@@ -82,26 +82,6 @@
       "ext": ""
     },
     {
-      "key": "apiniu",
-      "name": "api.niuniuzy.me",
-      "type": 1,
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "sdzyap",
-      "name": "sdzyapi.com",
-      "type": 1,
-      "api": "http://sdzyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "fhapi9",
       "name": "fhapi9.com",
       "type": 1,
@@ -132,10 +112,20 @@
       "ext": ""
     },
     {
-      "key": "cjyaya",
-      "name": "cj.yayazy.net",
+      "key": "iqiyiz",
+      "name": "iqiyizyapi.com",
       "type": 1,
-      "api": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiuku",
+      "name": "api.ukuapi88.com",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
