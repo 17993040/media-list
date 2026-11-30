@@ -1,53 +1,63 @@
 {
-  "updated": "2026-11-30T09:01:45.624Z",
+  "updated": "2026-11-30T20:00:00.251Z",
   "groups": [
     {
-      "key": "p:/yyv{n}/{n}/{n}/LAPF{n}BRRG{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/{n}x{n}txb{n}yiD{n}/video/index.m{n}u{n}",
       "keep": {
-        "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-        "name": "api.niuniuzy.me",
-        "score": 15749,
+        "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+        "name": "最大资源",
+        "score": 15752,
         "res": "1920x1080",
         "bw": 404
       },
       "mirrors": [
         {
+          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+          "name": "api.niuniuzy.me"
+        },
+        {
+          "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
+          "name": "sdzyapi.com"
+        },
+        {
+          "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+          "name": "cj.yayazy.net"
+        },
+        {
           "url": "https://api.okzyw.net/api.php/provide/vod/at/json",
           "name": "api.okzyw.net"
-        }
-      ]
-    },
-    {
-      "key": "p:/videos/{n}/{n}/{n}ca{n}f{n}c{n}a{n}c{n}f{n}ac{n}/d{n}ca/index.m{n}u{n}",
-      "keep": {
-        "url": "http://tyyszy.com/api.php/provide/vod/at/json",
-        "name": "天涯资源",
-        "score": 4951,
-        "res": "",
-        "bw": 0
-      },
-      "mirrors": [
-        {
-          "url": "https://tyyszyapi.com/api.php/provide/vod/at/json",
-          "name": "tyyszyapi.com"
         }
       ]
     }
   ],
   "mirrors": [
     {
-      "url": "https://api.okzyw.net/api.php/provide/vod/at/json",
-      "name": "api.okzyw.net",
-      "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "mirrorName": "api.niuniuzy.me",
-      "key": "p:/yyv{n}/{n}/{n}/LAPF{n}BRRG{n}/video/index.m{n}u{n}"
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "api.niuniuzy.me",
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/{n}x{n}txb{n}yiD{n}/video/index.m{n}u{n}"
     },
     {
-      "url": "https://tyyszyapi.com/api.php/provide/vod/at/json",
-      "name": "tyyszyapi.com",
-      "mirrorOf": "http://tyyszy.com/api.php/provide/vod/at/json",
-      "mirrorName": "天涯资源",
-      "key": "p:/videos/{n}/{n}/{n}ca{n}f{n}c{n}a{n}c{n}f{n}ac{n}/d{n}ca/index.m{n}u{n}"
+      "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
+      "name": "sdzyapi.com",
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/{n}x{n}txb{n}yiD{n}/video/index.m{n}u{n}"
+    },
+    {
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "name": "cj.yayazy.net",
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/{n}x{n}txb{n}yiD{n}/video/index.m{n}u{n}"
+    },
+    {
+      "url": "https://api.okzyw.net/api.php/provide/vod/at/json",
+      "name": "api.okzyw.net",
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/{n}x{n}txb{n}yiD{n}/video/index.m{n}u{n}"
     }
   ]
 }
