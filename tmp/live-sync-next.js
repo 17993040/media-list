@@ -1147,19 +1147,32 @@ async function discoverVodSources(say) {
  */
 async function discoverGithubApis(say, limit) {
   const found = new Map();
-  let hits = 0, readok = 0;
+  let hits = 0, readok = 0, status = 0, errMsg = '';
   try {
     const q = encodeURIComponent('"api.php/provide/vod" filename:json');
-    const r = await getText(`https://api.github.com/search/code?q=${q}&per_page=${limit}`, {
-      headers: { Authorization: `token ${CFG.token}`, Accept: 'application/vnd.github.text-match+json' },
-      timeout: 20000,
-      maxBytes: 4 * 1024 * 1024,
-    });
-    if (r.status !== 200) {
-      say(`点播搜索：GitHub 搜索返回 ${r.status}（跳过）`);
-      return [];
+    // 双通道：云上直连 api.github.com 常被限，退到 gh-proxy 反向代理
+    const paths = [
+      `https://api.github.com/search/code?q=${q}&per_page=${limit}`,
+      `https://gh-proxy.com/https://api.github.com/search/code?q=${q}&per_page=${limit}`,
+    ];
+    let j = null;
+    for (const u of paths) {
+      try {
+        const r = await getText(u, {
+          headers: { Authorization: `token ${CFG.token}`, Accept: 'application/vnd.github.text-match+json' },
+          timeout: 20000,
+          maxBytes: 4 * 1024 * 1024,
+        });
+        status = r.status;
+        if (r.status === 200 && r.text) {
+          try { j = JSON.parse(r.text); if (j && Array.isArray(j.items)) break; } catch (e) { errMsg = 'json-parse'; }
+        } else { errMsg = String(r.text || '').slice(0, 80); }
+      } catch (e) { errMsg = String(e).slice(0, 80); }
     }
-    const j = JSON.parse(r.text);
+    if (!j) {
+      say(`点播搜索：不可用（${status} ${errMsg}）`);
+      return { hosts: [], diag: { status, err: errMsg } };
+    }
     const items = (j.items || []);
     hits = items.length;
 
@@ -1202,7 +1215,7 @@ async function discoverGithubApis(say, limit) {
   const arr = Array.from(found.values()).sort((a, b) => b.count - a.count);
   say(`点播搜索：命中 ${hits} 个文件，读通 ${readok}，抽到域名 ${arr.length}`);
   if (arr.length) say('  搜索新域名 TOP：' + arr.slice(0, 5).map(h => h.host).join('、'));
-  return arr;
+  return { hosts: arr, diag: { status, hits, read: readok, hosts: arr.length } };
 }
 
 async function vodProbe(site) {
@@ -1350,10 +1363,12 @@ async function maintainVod(ts, say) {
       for (const v of vars) foundHosts.push(v);
     } catch (e) { say('点播变体失败 ' + String(e).slice(0, 60)); }
   }
+  let ghDiag = null;
   if (CFG.ghSearchDaily > 0) {
     try {
       const gh = await discoverGithubApis(say, CFG.ghSearchDaily);
-      for (const h of gh) foundHosts.push(h);
+      ghDiag = gh.diag || null;
+      for (const h of (gh.hosts || [])) foundHosts.push(h);
     } catch (e) { say('点播搜索失败 ' + String(e).slice(0, 60)); }
   }
   if (foundHosts.length) {
@@ -1481,6 +1496,7 @@ async function maintainVod(ts, say) {
     }
   }
   pool.updated = ts;
+  pool._diag = { updated: ts, ghSearch: ghDiag };
 
   // 更新历史与连败计数
   const toDelete = [];
