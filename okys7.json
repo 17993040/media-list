@@ -62,16 +62,6 @@
       "ext": ""
     },
     {
-      "key": "apiniu",
-      "name": "api.niuniuzy.me",
-      "type": 1,
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "dadiap",
       "name": "dadiapi.com",
       "type": 1,
