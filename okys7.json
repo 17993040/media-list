@@ -112,10 +112,10 @@
       "ext": ""
     },
     {
-      "key": "apiokz",
-      "name": "api.okzyw.net",
+      "key": "sdzyap",
+      "name": "sdzyapi.com",
       "type": 1,
-      "api": "https://api.okzyw.net/api.php/provide/vod/at/json",
+      "api": "http://sdzyapi.com/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
