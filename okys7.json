@@ -72,16 +72,6 @@
       "ext": ""
     },
     {
-      "key": "caijim",
-      "name": "caiji.moduapi.cc",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "fhapi9",
       "name": "fhapi9.com",
       "type": 1,
@@ -126,6 +116,36 @@
       "name": "api.ukuapi88.com",
       "type": 1,
       "api": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "mdzyap",
+      "name": "www.mdzyapi.com",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "aosika",
+      "name": "aosikazy.com",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "cjyaya",
+      "name": "cj.yayazy.net",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
