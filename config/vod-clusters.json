@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T07:31:03.216Z",
+  "updated": "2026-11-30T07:44:22.791Z",
   "groups": [
     {
       "key": "p:/{n}/Jknr{n}Y{n}S/index.m{n}u{n}",
       "keep": {
         "url": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
         "name": "caiji.moduapi.cc",
-        "score": 20856,
+        "score": 20713,
         "res": "1920x1080",
         "bw": 5110000
       },
@@ -22,11 +22,15 @@
       "keep": {
         "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
         "name": "sdzyapi.com",
-        "score": 15748,
+        "score": 15750,
         "res": "1920x1080",
         "bw": 406
       },
       "mirrors": [
+        {
+          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+          "name": "api.niuniuzy.me"
+        },
         {
           "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
           "name": "cj.yayazy.net"
@@ -42,7 +46,7 @@
       "keep": {
         "url": "https://api.wujinapi.com/api.php/provide/vod/at/json",
         "name": "无尽资源",
-        "score": 12151,
+        "score": 12096,
         "res": "1280x720",
         "bw": 128
       },
@@ -85,6 +89,13 @@
       "mirrorOf": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
       "mirrorName": "caiji.moduapi.cc",
       "key": "p:/{n}/Jknr{n}Y{n}S/index.m{n}u{n}"
+    },
+    {
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "api.niuniuzy.me",
+      "mirrorOf": "http://sdzyapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "sdzyapi.com",
+      "key": "p:/yyv{n}/{n}/{n}/hDKtU{n}UfWN{n}/video/index.m{n}u{n}"
     },
     {
       "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
