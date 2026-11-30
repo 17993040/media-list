@@ -995,7 +995,13 @@ async function vodFingerprint(list, m3u8Url) {
         const sc = h * 10 + Math.round(bw / 1000);
         if (!best || sc > best.sc) best = { bw, w, h, sc };
       }
-      if (best) { fp.bw = best.bw; fp.res = (best.w || 0) + 'x' + (best.h || 0); fp.quality = best.sc; }
+      if (best) {
+        let w = best.w || 0, h = best.h || 0;
+        if (w && h && h > w) { const tmp = w; w = h; h = tmp; }  // 标签写反的站按竖屏纠正
+        fp.bw = best.bw;
+        fp.res = w + 'x' + h;
+        fp.quality = h * 10 + Math.round(best.bw / 1000);
+      }
     }
   } catch (e) { fp.ttfb = Date.now() - t0; }
   return fp;
@@ -1006,31 +1012,44 @@ async function vodFingerprint(list, m3u8Url) {
  * 组内按"画质分 > 历史通过率 > 首片 TTFB"评出代表源，其余降为镜像。
  */
 function dedupeVod(entries, hist, say) {
-  const groups = new Map();
+  const byKey = new Map();
   for (const e of entries) {
     if (!e.fp) continue;
     let key = '';
     if (e.fp.pathTemplate && e.fp.pathTemplate.length > 12) key = 'p:' + e.fp.pathTemplate;
     else if (e.fp.latestIds) key = 'i:' + e.fp.latestIds + '#' + (e.fp.lines || '');
     if (!key) continue;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(e);
+    if (!byKey.has(key)) byKey.set(key, []);
+    byKey.get(key).push(e);
   }
+
+  // 二次合并：路径模板不同但最新 5+ 个影片 id 完全一致、画质档位也相同 → 同一家不同 CDN 节点
+  const merged = [];
+  const sigIdx = new Map();
+  for (const [k, g] of byKey) {
+    const fp0 = g[0].fp || {};
+    const idCount = String(fp0.latestIds || '').split('|').filter(Boolean).length;
+    const sig = (idCount >= 5 && fp0.latestIds) ? (fp0.latestIds + '|' + (fp0.res || '') + '|' + (fp0.quality || 0)) : '';
+    if (sig && sigIdx.has(sig)) { sigIdx.get(sig).g = sigIdx.get(sig).g.concat(g); continue; }
+    const grp = { k, g: g.slice() };
+    if (sig) sigIdx.set(sig, grp);
+    merged.push(grp);
+  }
+
   const mirrors = [];
-  const kept = [];
   const report = [];
-  for (const [k, g] of groups) {
+  for (const grp of merged) {
+    const g = grp.g;
     if (g.length < 2) continue;
     const score = (x) => ((x.fp && x.fp.quality) || 0) + ((hist.sites[x.url] && (hist.sites[x.url].failStreak || 0) === 0 ? 5000 : 0) - (x.fp && x.fp.ttfb ? Math.min(x.fp.ttfb, 3000) : 3000) / 10);
     g.sort((a, b) => score(b) - score(a));
     const top = g[0];
-    kept.push(top.url);
     for (let i = 1; i < g.length; i++) {
-      mirrors.push({ url: g[i].url, name: g[i].name, mirrorOf: top.url, mirrorName: top.name, key: k });
+      mirrors.push({ url: g[i].url, name: g[i].name, mirrorOf: top.url, mirrorName: top.name, key: grp.k });
     }
-    report.push({ key: k, keep: { url: top.url, name: top.name, score: Math.round(score(top)), res: top.fp.res, bw: top.fp.bw }, mirrors: g.slice(1).map(x => ({ url: x.url, name: x.name })) });
+    report.push({ key: grp.k, keep: { url: top.url, name: top.name, score: Math.round(score(top)), res: top.fp.res, bw: top.fp.bw }, mirrors: g.slice(1).map(x => ({ url: x.url, name: x.name })) });
   }
-  if (mirrors.length) say(`点播去重：${groups.size} 组同源，${mirrors.length} 个镜像降为备线`);
+  if (mirrors.length) say(`点播去重：${report.length} 组同源，${mirrors.length} 个镜像降为备线`);
   return { mirrors, report };
 }
 
@@ -1101,7 +1120,7 @@ async function discoverVodSources(say) {
           cur.count++;
           if (api.length > cur.api.length) cur.api = api;
         } else {
-          found.set(host, { host, api, count: 1 });
+          found.set(host, { host, api, count: 1, from: 'seed' });
         }
       }
     }
