@@ -62,16 +62,6 @@
       "ext": ""
     },
     {
-      "key": "sdzyap",
-      "name": "sdzyapi.com",
-      "type": 1,
-      "api": "http://sdzyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "apiniu",
       "name": "api.niuniuzy.me",
       "type": 1,
@@ -92,36 +82,6 @@
       "ext": ""
     },
     {
-      "key": "tyyszy",
-      "name": "tyyszyapi.com",
-      "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "iqiyiz",
-      "name": "iqiyizyapi.com",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "apiwuj",
-      "name": "api.wujinapi.net",
-      "type": 1,
-      "api": "https://api.wujinapi.net/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "apiwuj",
       "name": "api.wujinapi.me",
       "type": 1,
@@ -132,50 +92,10 @@
       "ext": ""
     },
     {
-      "key": "iqiyiz",
-      "name": "www.iqiyizyapi.com",
-      "type": 1,
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "apiwuj",
-      "name": "api.wujinapi.cc",
-      "type": 1,
-      "api": "https://api.wujinapi.cc/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "dadiap",
       "name": "dadiapi.com",
       "type": 1,
       "api": "https://dadiapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "cjyaya",
-      "name": "cj.yayazy.net",
-      "type": 1,
-      "api": "https://cj.yayazy.net/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "mdzyap",
-      "name": "www.mdzyapi.com",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
