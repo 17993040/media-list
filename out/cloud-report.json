@@ -1,12 +1,12 @@
 {
-  "ts": "2026-11-30T20:50:00.411Z",
-  "scanned": 250,
+  "ts": "2026-12-01T20:00:00.172Z",
+  "scanned": 249,
   "pass": 42,
   "marked": 0,
-  "added": 0,
+  "added": 1,
   "promoted": 0,
   "skipped": 2,
-  "pending": 3,
+  "pending": 0,
   "ent": {
     "tested": 5,
     "removed": [],
@@ -14,41 +14,29 @@
     "relinked": 0
   },
   "vod": {
-    "total": 13,
-    "pass": 13,
+    "total": 15,
+    "pass": 15,
     "fail": 0,
-    "candTotal": 44,
+    "candTotal": 52,
     "poolNew": 15,
     "poolRead": true,
-    "poolSize": 60,
+    "poolSize": 62,
     "candAdded": [
+      {
+        "name": "api.niuniuzy.me",
+        "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+        "how": "新增",
+        "stage": "m3u8-alive"
+      },
+      {
+        "name": "api.wujinapi.net",
+        "url": "https://api.wujinapi.net/api.php/provide/vod/at/json",
+        "how": "新增",
+        "stage": "m3u8-alive"
+      },
       {
         "name": "api.wujinapi.me",
         "url": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
-        "how": "新增",
-        "stage": "m3u8-alive"
-      },
-      {
-        "name": "www.mdzyapi.com",
-        "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-        "how": "新增",
-        "stage": "m3u8-alive"
-      },
-      {
-        "name": "aosikazy.com",
-        "url": "https://aosikazy.com/api.php/provide/vod/at/json",
-        "how": "新增",
-        "stage": "m3u8-alive"
-      },
-      {
-        "name": "cj.yayazy.net",
-        "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
-        "how": "新增",
-        "stage": "m3u8-alive"
-      },
-      {
-        "name": "sdzyapi.com",
-        "url": "http://sdzyapi.com/api.php/provide/vod/at/json",
         "how": "新增",
         "stage": "m3u8-alive"
       }
@@ -58,8 +46,8 @@
     "dryRun": false,
     "detail": [
       {
-        "name": "caiji.moduapi.cc",
-        "url": "https://caiji.moduapi.cc/api.php/provide/vod/at/json",
+        "name": "最大资源",
+        "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
         "ok": true,
         "stage": "m3u8-alive",
         "n": 20,
@@ -68,8 +56,8 @@
         "err": ""
       },
       {
-        "name": "最大资源",
-        "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+        "name": "api.ukuapi88.com",
+        "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
         "ok": true,
         "stage": "m3u8-alive",
         "n": 20,
@@ -178,8 +166,28 @@
         "err": ""
       },
       {
-        "name": "api.ukuapi88.com",
-        "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
+        "name": "www.mdzyapi.com",
+        "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+        "ok": true,
+        "stage": "m3u8-alive",
+        "n": 20,
+        "code": 0,
+        "verified": true,
+        "err": ""
+      },
+      {
+        "name": "aosikazy.com",
+        "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+        "ok": true,
+        "stage": "m3u8-alive",
+        "n": 50,
+        "code": 0,
+        "verified": true,
+        "err": ""
+      },
+      {
+        "name": "cj.yayazy.net",
+        "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
         "ok": true,
         "stage": "m3u8-alive",
         "n": 20,
@@ -199,10 +207,10 @@
   "community": {
     "tried": 7,
     "ok": 7,
-    "pairs": 3384,
+    "pairs": 3453,
     "chs": 8,
     "cands": 13,
-    "ms": 4172
+    "ms": 3378
   },
   "detail": [
     {
@@ -308,14 +316,14 @@
       "url": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4189236
+      "bytes": 4193210
     },
     {
       "name": "东森美洲",
       "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 2020436
+      "bytes": 2008028
     },
     {
       "name": "CCTV-17",
@@ -521,6 +529,27 @@
       "bytes": 0
     },
     {
+      "name": "CHC电影",
+      "url": "http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "CHC电影",
+      "url": "http://218.15.183.23:9901/tsfile/live/23044_1.m3u8",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "CHC电影",
+      "url": "http://110.19.156.172:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
       "name": "江西卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -689,6 +718,13 @@
       "bytes": 0
     },
     {
+      "name": "CHC电影",
+      "url": "http://222.169.85.8:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
       "name": "CCTV-17",
       "url": "http://1.24.39.180:9003/hls/61/index.m3u8",
       "ok": false,
@@ -727,50 +763,50 @@
       "name": "纬来体育",
       "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
       "ok": false,
-      "stage": "head",
-      "bytes": 0
+      "stage": "seg1-small",
+      "bytes": 2740
     },
     {
       "name": "CCTV-5",
       "url": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4191034
+      "bytes": 4193390
     },
     {
       "name": "CCTV-9",
       "url": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193406
+      "bytes": 4182286
     },
     {
       "name": "CCTV-15",
       "url": "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193596
+      "bytes": 4193406
     },
     {
       "name": "江苏卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193274
+      "bytes": 4194304
     },
     {
       "name": "河北卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4176726
+      "bytes": 4193406
     },
     {
       "name": "浙江卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4186928
+      "bytes": 4193004
     },
     {
       "name": "甘肃卫视",
@@ -791,28 +827,28 @@
       "url": "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4189236
+      "bytes": 4192016
     },
     {
       "name": "黑龙江卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4189236
+      "bytes": 4193406
     },
     {
       "name": "CCTV-5+",
       "url": "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4192990
+      "bytes": 4193794
     },
     {
       "name": "东森超视",
       "url": "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 1807056
+      "bytes": 2047508
     },
     {
       "name": "CCTV-5",
@@ -1036,7 +1072,7 @@
       "url": "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 2052396
+      "bytes": 1977948
     },
     {
       "name": "CCTV-5+",
@@ -1099,21 +1135,7 @@
       "url": "http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 1954072
-    },
-    {
-      "name": "CHC电影",
-      "url": "http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
-      "name": "CHC电影",
-      "url": "http://218.15.183.23:9901/tsfile/live/23044_1.m3u8",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
+      "bytes": 2039800
     },
     {
       "name": "甘肃卫视",
@@ -1125,13 +1147,6 @@
     {
       "name": "凤凰资讯",
       "url": "http://118.122.2.29:9999/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
-      "name": "CHC电影",
-      "url": "http://110.19.156.172:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -1228,13 +1243,6 @@
       "bytes": 0
     },
     {
-      "name": "湖北卫视",
-      "url": "http://110.19.156.172:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
       "name": "安徽卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -1279,6 +1287,13 @@
     {
       "name": "天津卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "湖北卫视",
+      "url": "http://110.19.156.172:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -1347,13 +1362,6 @@
       "bytes": 0
     },
     {
-      "name": "CHC电影",
-      "url": "http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193407
-    },
-    {
       "name": "CCTV-15",
       "url": "http://121.9.14.195:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": false,
@@ -1372,7 +1380,7 @@
       "url": "http://36.136.38.87:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "ts1-no-keyframe",
-      "bytes": 1698956
+      "bytes": 1643120
     },
     {
       "name": "CCTV-1",
@@ -1393,70 +1401,70 @@
       "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4190430
+      "bytes": 4193406
     },
     {
       "name": "CCTV-6",
       "url": "http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4188306
+      "bytes": 4192016
     },
     {
       "name": "CCTV-7",
       "url": "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4192016
+      "bytes": 4193406
     },
     {
       "name": "CCTV-8",
       "url": "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4191652
+      "bytes": 4193406
     },
     {
       "name": "CCTV-14",
       "url": "http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4162826
+      "bytes": 4192016
     },
     {
       "name": "山东卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4178074
+      "bytes": 4193406
     },
     {
       "name": "东方卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4190674
+      "bytes": 4193406
     },
     {
       "name": "辽宁卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4166890
+      "bytes": 4183676
     },
     {
       "name": "CCTV-1",
       "url": "http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193910
+      "bytes": 4194232
     },
     {
       "name": "CCTV-6",
       "url": "http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194084
+      "bytes": 4193262
     },
     {
       "name": "CCTV-7",
@@ -1470,14 +1478,14 @@
       "url": "http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194084
+      "bytes": 4193262
     },
     {
       "name": "CCTV-14",
       "url": "http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194192
+      "bytes": 4193150
     },
     {
       "name": "CCTV-1",
@@ -1690,6 +1698,13 @@
       "bytes": 0
     },
     {
+      "name": "辽宁卫视",
+      "url": "http://110.19.156.172:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
       "name": "东方卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -1697,15 +1712,8 @@
       "bytes": 0
     },
     {
-      "name": "辽宁卫视",
-      "url": "http://119.166.53.110:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
       "name": "黑龙江少儿频道",
-      "url": "http://218.13.170.98:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://222.169.85.8:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -1722,28 +1730,28 @@
       "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4192680
+      "bytes": 4193406
     },
     {
       "name": "CCTV-11",
       "url": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194020
+      "bytes": 4192016
     },
     {
       "name": "广东卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4160454
+      "bytes": 4193406
     },
     {
       "name": "CCTV-11",
       "url": "http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193730
+      "bytes": 4191986
     },
     {
       "name": "CCTV-2",
@@ -1837,6 +1845,13 @@
       "bytes": 0
     },
     {
+      "name": "翡翠台",
+      "url": "http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2231560
+    },
+    {
       "name": "CCTV-10",
       "url": "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
@@ -1848,28 +1863,28 @@
       "url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4191498
+      "bytes": 4189236
     },
     {
       "name": "CCTV-13",
       "url": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194278
+      "bytes": 4192016
     },
     {
       "name": "CCTV-10",
       "url": "http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194232
+      "bytes": 4194070
     },
     {
       "name": "CCTV-13",
       "url": "http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193434
+      "bytes": 4193262
     },
     {
       "name": "CCTV-10",
@@ -1914,13 +1929,6 @@
       "bytes": 0
     },
     {
-      "name": "CCTV-12",
-      "url": "http://119.166.53.110:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
       "name": "CCTV-10",
       "url": "http://119.166.53.110:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -1930,13 +1938,6 @@
     {
       "name": "CCTV-13",
       "url": "http://119.166.53.110:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://221.7.175.154:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -1960,27 +1961,26 @@
     "台数 77",
     "候选 38 条",
     "去重后 38 条",
-    "实测表：14 个源站",
-    "直播找源：配置 14/16 读通，清单 19/32 下载，频道条目 9948",
-    "直播找源：命中 59/77 台，新候选 109 条（匹配尝试 9948，对上 853，丢弃非国内IP 7574）",
+    "实测表：15 个源站",
+    "直播找源：配置 14/16 读通，清单 19/32 下载，频道条目 10284",
+    "直播找源：命中 59/77 台，新候选 109 条（匹配尝试 10284，对上 851，丢弃非国内IP 7976）",
     "并入直播候选后 147 条",
-    "编号表：清单 10/10 下载，条目 5627",
-    "编号表：20 套表 / 320 条对应（新增 0，改判 1）",
-    "编号表：源站 219 个，造出候选 82 条，覆盖 42 台（可直接挂 15 条，其余进待选）",
-    "并入编号表候选后 229 条",
-    "社区源：拉取 7/7，条目 3384",
+    "编号表：清单 10/10 下载，条目 5697",
+    "编号表：21 套表 / 325 条对应（新增 5，改判 3）",
+    "编号表：源站 222 个，造出候选 80 条，覆盖 41 台（可直接挂 13 条，其余进待选）",
+    "并入编号表候选后 227 条",
+    "社区源：拉取 7/7，条目 3453",
     "社区源：覆盖待补 8 台，造出候选 13 条",
-    "并入社区源候选后 242 条",
-    "现有主线免测 52 台（3 天内已测活）",
-    "并入现有主线后待测 250 条（裸台优先）",
-    "直播测完 通过 42 / 250（超时跳过 0）",
-    "待选池：从已有备线摘出 1 条可疑线",
+    "并入社区源候选后 240 条",
+    "现有主线免测 57 台（3 天内已测活）",
+    "并入现有主线后待测 249 条（裸台优先）",
+    "直播测完 通过 42 / 249（超时跳过 0）",
     "主线测死 8 台",
-    "标记 0  加备线 0  顶上主线 0  跳过 2",
+    "标记 0  加备线 1  顶上主线 0  跳过 2",
     "〔待补〕台 6",
     "体育娱乐：在册 5 测 5 换线 0 新增 0 移出 0",
-    "点播：站点 13 个（libretv 13 / okys 13）",
-    "点播：通过 13 / 13",
+    "点播：站点 15 个（libretv 15 / okys 15）",
+    "点播：通过 15 / 15",
     "点播找站：配置 24/30 读通，抽到采集站 69 个域名",
     "  引用最多的：bfzyapi.com(8x)、suoniapi.com(7x)、cj.lziapi.com(7x)、ikunzyapi.com(5x)、caiji.dyttzyapi.com(5x)、cj.ffzyapi.com(5x)",
     "点播变体：种子 12 个主域，试 80 个域名，DNS 活 6",
@@ -1988,27 +1988,27 @@
     "  搜索新域名 TOP：cj.lziapi.com、api.guangsuapi.com、lbapi9.com、api.apibdzy.com、cj.ffzyapi.com",
     "点播：候选池超上限，裁剪 15 个引用最少的",
     "点播：本轮新入池 15 个（池 60）",
-    "点播：候选池 44 个待测，本轮取 18",
+    "点播：候选池 52 个待测，本轮取 18",
+    "点播候选 www.hongniuzy2.com 未出片：m3u8-dead:ts1-no-sync（连败 1）",
+    "点播候选 ikunzyapi.com 未出片：http（连败 1）",
+    "点播候选 subocaiji.com 未出片：http（连败 1）",
+    "点播候选 cj.rycjapi.com 未出片：http（连败 1）",
+    "点播候选 haiwaikan.com 未出片：http（连败 1）",
+    "点播候选 api.niuniuzy.me 测通(m3u8-alive)，作为新站追加",
+    "点播候选 xxavs.com 未出片：not-json（连败 1）",
+    "点播候选 hghhh.com 未出片：not-json（连败 1）",
+    "点播候选 www.moduzy.com 未出片：http（连败 1）",
+    "点播候选 www.feifei67.com 未出片：not-json（连败 1）",
+    "点播候选 api.tomcaiji.com 未出片：http（连败 1）",
+    "点播候选 www.feisuzy.com 未出片：http（连败 1）",
+    "点播候选 api.wujinapi.net 测通(m3u8-alive)，作为新站追加",
+    "点播候选 www.rrvipw.com 未出片：http（连败 1）",
+    "点播候选 99zy.pw 未出片：http（连败 1）",
     "点播候选 api.wujinapi.me 测通(m3u8-alive)，作为新站追加",
-    "点播候选 www.mdzyapi.com 测通(m3u8-alive)，作为新站追加",
-    "点播候选 api.yikanapi.com 未出片：http（连败 1）",
-    "点播候选 www.siwazyw.tv 未出片：http（连败 1）",
-    "点播候选 naixxzy.com 未出片：http（连败 1）",
-    "点播候选 aosikazy.com 测通(m3u8-alive)，作为新站追加",
-    "点播候选 a.uezy.pw 未出片：http（连败 1）",
-    "点播候选 to.to-long.com 未出片：http（连败 1）",
-    "点播候选 jkunzyapi.com 未出片：m3u8-dead:ts1-no-sync（连败 1）",
-    "点播候选 api.kudian70.com 未出片：http（连败 1）",
-    "点播候选 api.ykapi.net 未出片：http（连败 1）",
-    "点播候选 www.39kan.com 未出片：http（连败 1）",
-    "点播候选 49zyw.com 未出片：http（连败 1）",
-    "点播候选 api.seyavod.com 未出片：http（连败 1）",
-    "点播候选 www.888dav.com 未出片：http（连败 1）",
-    "点播候选 cj.yayazy.net 测通(m3u8-alive)，作为新站追加",
-    "点播候选 sdzyapi.com 测通(m3u8-alive)，作为新站追加",
-    "点播候选 lbapi9.com 未出片：http（连败 2）",
-    "点播：候选测 18，可进 5",
-    "点播去重：3 组同源，3 个镜像降为备线",
-    "点播去重：主清单 18→15（镜像留备线 3 个）"
+    "点播候选 91md.me 未出片：http（连败 2）",
+    "点播候选 cj.vodimg.top 未出片：http（连败 2）",
+    "点播：候选测 18，可进 3",
+    "点播去重：3 组同源，4 个镜像降为备线",
+    "点播去重：主清单 18→14（镜像留备线 4 个）"
   ]
 }
