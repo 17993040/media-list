@@ -9,11 +9,6 @@
       "isAdult": false
     },
     {
-      "name": "cj.yayazy.net",
-      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
       "name": "api.ukuapi88.com",
       "url": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
       "isAdult": false
@@ -36,6 +31,16 @@
     {
       "name": "155api.com",
       "url": "https://155api.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.wujinapi.net",
+      "url": "https://api.wujinapi.net/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -69,8 +74,8 @@
       "isAdult": false
     },
     {
-      "name": "api.wujinapi.net",
-      "url": "https://api.wujinapi.net/api.php/provide/vod/at/json",
+      "name": "api.niuniuzy.me",
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
