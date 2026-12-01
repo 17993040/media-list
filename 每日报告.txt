@@ -1,11 +1,11 @@
 # 影视源每日报告
 
-- 生成时间：2026-12-01 06:32:39 北京时间
-- 直播 77 台（有源 66 / 待补 11 / 华为云已测 58）
-- 清单条目：主线 77 条 / 全量 150 条
+- 生成时间：2026-12-02 07:08:18 北京时间
+- 直播 77 台（有源 66 / 待补 11 / 华为云已测 57）
+- 清单条目：主线 77 条 / 全量 151 条
 
 ## 换线
-CHC电影
+东森超视
 
 ## 体育娱乐（动态组）
 - 金鹰卡通：有源，备线 2 条，云端顶上
@@ -14,20 +14,21 @@ CHC电影
 - CHC电影：有源，备线 0 条，云端顶上
 - 梨园：有源，备线 0 条，戏曲·签名会过期
 
-## 点播站（13 个，通过 13）
-- OK caiji.moduapi.cc：m3u8-alive（已验证出片）
-- OK 最大资源：m3u8-alive（已验证出片）
+## 点播站（14 个，通过 14）
+- OK www.mdzyapi.com：m3u8-alive（已验证出片）
+- OK cj.yayazy.net：m3u8-alive（已验证出片）
+- OK api.ukuapi88.com：m3u8-alive（已验证出片）
+- OK aosikazy.com：m3u8-alive（已验证出片）
 - OK slapibf：m3u8-alive（已验证出片）
-- OK dadiapi.com：m3u8-alive（已验证出片）
 - OK fhapi9.com：m3u8-alive（已验证出片）
 - OK 155api.com：m3u8-alive（已验证出片）
-- OK 无尽资源：m3u8-alive（已验证出片）
+- OK 最大资源：m3u8-alive（已验证出片）
 - OK 建安采集：api-page
 - OK 天涯资源：m3u8-alive（已验证出片）
 - OK 百度资源：m3u8-alive（已验证出片）
 - OK ckzy.me：m3u8-alive（已验证出片）
 - OK iqiyizyapi.com：m3u8-alive（已验证出片）
-- OK api.ukuapi88.com：m3u8-alive（已验证出片）
+- OK api.wujinapi.net：m3u8-alive（已验证出片）
 
 ## 全部台状态
 - [央视台] CCTV-1：主线有，备线 2，cloud=ok
@@ -80,7 +81,7 @@ CHC电影
 - [卫视频道] 新疆卫视：主线有，备线 0，cloud=ok
 - [港澳台] TVBS亚洲台：主线有，备线 1，cloud=ok，华为云顶上
 - [港澳台] TVBS新闻台：主线有，备线 0，cloud=fail，本次未通过，保留观察 1/3｜待补
-- [港澳台] 东森超视：主线有，备线 1，cloud=ok
+- [港澳台] 东森超视：主线有，备线 1，cloud=fail
 - [港澳台] 东森美洲：主线有，备线 0，cloud=ok
 - [港澳台] 东森新闻：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] 中视：主线有，备线 0，cloud=ok，本次未通过，保留观察 1/3
@@ -96,7 +97,7 @@ CHC电影
 - [港澳台] Now70s：主线有，备线 0，cloud=ok
 - [港澳台] Now90s：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] NowRock：主线有，备线 0，cloud=ok
-- [港澳台] 翡翠台：主线有，备线 3，cloud=ok，华为云顶上
+- [港澳台] 翡翠台：主线有，备线 4，cloud=ok，华为云顶上
 - [港澳台] 明珠台：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] 无线新闻台：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] ViuTV：主线无，备线 0，cloud=untested，无可用源
