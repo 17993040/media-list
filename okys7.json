@@ -42,30 +42,10 @@
       "ext": ""
     },
     {
-      "key": "wjzy",
-      "name": "无尽资源",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "slap",
       "name": "slapibf",
       "type": 1,
       "api": "https://slapibf.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "dadiap",
-      "name": "dadiapi.com",
-      "type": 1,
-      "api": "https://dadiapi.com/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -146,6 +126,16 @@
       "name": "cj.yayazy.net",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiwuj",
+      "name": "api.wujinapi.net",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
