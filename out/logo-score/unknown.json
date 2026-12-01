@@ -1,24 +1,5 @@
 {
- "updated": "2026-11-30T20:58:00Z",
- "count": 2,
- "items": [
-  {
-   "name": "CHC电影",
-   "url": "http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
-   "tried": "sdt+frame",
-   "host": "218.13.170.98:9901",
-   "code": "1008"
-  },
-  {
-   "name": "翡翠台",
-   "url": "http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
-   "tried": "sdt+frame",
-   "host": "218.13.170.98:9901",
-   "code": "1004"
-  }
- ]
+ "updated": "2026-12-01T22:02:13Z",
+ "count": 0,
+ "items": []
 }
