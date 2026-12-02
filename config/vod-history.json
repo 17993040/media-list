@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-01T20:50:00.232Z",
+  "updated": "2026-12-02T20:00:00.189Z",
   "sites": {
     "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json": {
       "name": "建安采集",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
       "history": [
-        {
-          "ts": "2026-11-30T07:16:19.557Z",
-          "ok": true,
-          "stage": "api-page",
-          "code": 0,
-          "n": 20
-        },
         {
           "ts": "2026-11-30T07:31:03.216Z",
           "ok": true,
@@ -75,23 +68,23 @@
           "stage": "api-page",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "api-page",
+          "code": 0,
+          "n": 20
         }
       ],
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "api-page"
     },
     "http://tyyszy.com/api.php/provide/vod/at/json": {
       "name": "天涯资源",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
       "history": [
-        {
-          "ts": "2026-11-30T07:16:19.557Z",
-          "ok": true,
-          "stage": "m3u8-alive",
-          "code": 0,
-          "n": 20
-        },
         {
           "ts": "2026-11-30T07:31:03.216Z",
           "ok": true,
@@ -154,19 +147,26 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "fp": {
         "m3u8Host": "tyyszywvod2.com",
-        "pathTemplate": "/videos/{n}/{n}/{n}af{n}cc{n}e{n}d{n}b/{n}f{n}ed/index.m{n}u{n}",
-        "latestIds": "17|49883|69560|69563|74464|75109|75482|75938|75943|77985",
+        "pathTemplate": "/videos/{n}/{n}/{n}ada{n}d{n}e{n}d{n}ee/{n}eaeg/index.m{n}u{n}",
+        "latestIds": "72189|73053|73925|73936|75943|77749|78025|78026|78027|78028",
         "lines": "tym3u8",
         "quality": 0,
         "res": "",
         "bw": 0,
-        "ttfb": 780
+        "ttfb": 739
       }
     },
     "https://360zy.com/api.php/provide/vod/at/json": {
@@ -251,15 +251,8 @@
     "https://api.apibdzy.com/api.php/provide/vod/at/json": {
       "name": "百度资源",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
       "history": [
-        {
-          "ts": "2026-11-30T07:16:19.557Z",
-          "ok": true,
-          "stage": "m3u8-alive",
-          "code": 0,
-          "n": 20
-        },
         {
           "ts": "2026-11-30T07:31:03.216Z",
           "ok": true,
@@ -322,19 +315,26 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "fp": {
         "m3u8Host": "b3.bdzybf22.com",
-        "pathTemplate": "/videos/{n}/{n}/{n}afc{n}f{n}d{n}ef{n}c{n}/{n}/index.m{n}u{n}",
-        "latestIds": "122|1487|1501|2837|50904|50907|51418|52414|52461|52602",
+        "pathTemplate": "/videos/{n}/{n}/{n}e{n}f{n}bbb{n}a{n}c/{n}d{n}/index.m{n}u{n}",
+        "latestIds": "1019|1481|1487|1489|1493|2837|51549|51551|52097|52359",
         "lines": "dbm3u8",
         "quality": 0,
         "res": "",
         "bw": 0,
-        "ttfb": 1141
+        "ttfb": 1254
       }
     },
     "https://api.guangsuapi.com/api.php/provide/vod/at/json": {
@@ -507,15 +507,8 @@
     "https://api.zuidapi.com/api.php/provide/vod/at/json": {
       "name": "最大资源",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
       "history": [
-        {
-          "ts": "2026-11-30T07:16:19.557Z",
-          "ok": true,
-          "stage": "m3u8-alive",
-          "code": 0,
-          "n": 20
-        },
         {
           "ts": "2026-11-30T07:31:03.216Z",
           "ok": true,
@@ -578,19 +571,26 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "fp": {
-        "m3u8Host": "v8.zuidazym3u8.com",
-        "pathTemplate": "/yyv{n}/{n}/{n}/fPhhMAtuW{n}/video/index.m{n}u{n}",
-        "latestIds": "129760|133387|133431|133457|31503|31517|39536|55891|73739|74744",
+        "m3u8Host": "v13.zuidazym3u8.com",
+        "pathTemplate": "/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}",
+        "latestIds": "131400|131401|132109|133264|20556|31540|31541|59297|76662|76962",
         "lines": "zuidam3u8",
-        "quality": 3600,
-        "res": "640x360",
-        "bw": 396,
-        "ttfb": 483
+        "quality": 10800,
+        "res": "1920x1080",
+        "bw": 404,
+        "ttfb": 490
       }
     },
     "https://caiji.kuaichezy.com/api.php/provide/vod/at/json": {
@@ -842,8 +842,8 @@
     "https://www.mdzyapi.com/api.php/provide/vod/at/json": {
       "name": "www.mdzyapi.com",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -864,17 +864,24 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
       "fp": {
         "m3u8Host": "play.modujx17.com",
-        "pathTemplate": "/{n}/WBF{n}VEGm/index.m{n}u{n}",
-        "latestIds": "90633|90805|90807|90808|90809|90810|92901|93727|93728|93730",
+        "pathTemplate": "/{n}/{n}F{n}YqdoN/index.m{n}u{n}",
+        "latestIds": "90487|90523|90864|90868|91617|92288|92559|92660|93382|93772",
         "lines": "modum3u8",
-        "quality": 10857,
-        "res": "1920x960",
-        "bw": 1257000,
-        "ttfb": 507
+        "quality": 13377,
+        "res": "1920x1080",
+        "bw": 2577000,
+        "ttfb": 488
       }
     },
     "https://hhzyapi.com/api.php/provide/vod/at/json": {
@@ -1139,17 +1146,10 @@
     "https://slapibf.com/api.php/provide/vod/at/json": {
       "name": "slapibf",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
-        {
-          "ts": "2026-11-30T07:16:19.557Z",
-          "ok": true,
-          "stage": "m3u8-alive",
-          "code": 0,
-          "n": 20
-        },
         {
           "ts": "2026-11-30T07:31:03.216Z",
           "ok": true,
@@ -1212,24 +1212,31 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
       "fp": {
         "m3u8Host": "2609.senlin2026.com",
-        "pathTemplate": "/{n}/OfnuE{n}DG/index.m{n}u{n}",
-        "latestIds": "299793|299794|299795|299796|299797|299798|299799|299800|299801|299802",
+        "pathTemplate": "/{n}/PvtQM{n}bp/index.m{n}u{n}",
+        "latestIds": "299947|299948|299949|299950|299951|299952|299953|299954|299955|299956",
         "lines": "slm3u8",
-        "quality": 8700,
-        "res": "1280x720",
-        "bw": 1500000,
-        "ttfb": 619
+        "quality": 14175,
+        "res": "1920x1080",
+        "bw": 3375000,
+        "ttfb": 558
       }
     },
     "https://cj.yayazy.net/api.php/provide/vod/at/json": {
       "name": "cj.yayazy.net",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -1250,18 +1257,27 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
       "fp": {
-        "m3u8Host": "v15.rstuuv.com",
-        "pathTemplate": "/yyv{n}/{n}/{n}/aGgwTskgk{n}/video/index.m{n}u{n}",
-        "latestIds": "107365|133412|133760|134051|31491|31503|31504|31517|39536|55891",
+        "m3u8Host": "v13.rstuuv.com",
+        "pathTemplate": "/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}",
+        "latestIds": "131426|131427|132135|133288|20556|31540|31541|59297|76733|77073",
         "lines": "yym3u8",
-        "quality": 8180,
-        "res": "1920x818",
-        "bw": 405,
-        "ttfb": 482
-      }
+        "quality": 10800,
+        "res": "1920x1080",
+        "bw": 404,
+        "ttfb": 498
+      },
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "cluster": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}"
     },
     "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn/at/json": {
       "name": "caiji.maotaizy.cc",
@@ -1440,16 +1456,35 @@
     "https://api.niuniuzy.me/api.php/provide/vod/at/json": {
       "name": "api.niuniuzy.me",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
           "ts": "2026-12-01T20:50:00.232Z",
           "ok": true,
           "stage": "m3u8-alive"
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
-      ]
+      ],
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "cluster": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}",
+      "fp": {
+        "m3u8Host": "v13.gghijk.com",
+        "pathTemplate": "/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}",
+        "latestIds": "132308|132309|133016|134169|20556|31540|31541|59297|76708|77044",
+        "lines": "nnm3u8",
+        "quality": 10800,
+        "res": "1920x1080",
+        "bw": 404,
+        "ttfb": 490
+      }
     },
     "https://api.okzyw.net/api.php/provide/vod/at/json": {
       "name": "api.okzyw.net",
@@ -1469,10 +1504,10 @@
     },
     "https://api.ukuapi88.com/api.php/provide/vod/at/json": {
       "name": "api.ukuapi88.com",
-      "failStreak": 0,
+      "failStreak": 1,
       "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
-      "lastStage": "m3u8-alive",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
+      "lastStage": "m3u8-dead:head",
       "history": [
         {
           "ts": "2026-11-30T20:00:00.251Z",
@@ -1497,6 +1532,13 @@
           "ts": "2026-12-01T20:50:00.232Z",
           "ok": true,
           "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": false,
+          "stage": "m3u8-dead:head",
           "code": 0,
           "n": 20
         }
@@ -1610,8 +1652,8 @@
     "https://iqiyizyapi.com/api.php/provide/vod/at/json": {
       "name": "iqiyizyapi.com",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -1639,24 +1681,31 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
       "fp": {
         "m3u8Host": "play.ly166.com:65",
-        "pathTemplate": "/videos/{n}/{n}b{n}edbeafc{n}a{n}d/{n}c{n}/index.m{n}u{n}",
-        "latestIds": "83217|83218|86186|86191|86194|86195|88357|89154|89179|89180",
+        "pathTemplate": "/videos/{n}/{n}abdd{n}f{n}a{n}c{n}e{n}fa{n}/{n}dag/index.m{n}u{n}",
+        "latestIds": "85877|85878|86251|86252|86253|87036|87748|88831|89154|89222",
         "lines": "iqym3u8",
         "quality": 0,
         "res": "",
         "bw": 0,
-        "ttfb": 875
+        "ttfb": 757
       }
     },
     "https://api.wujinapi.net/api.php/provide/vod/at/json": {
       "name": "api.wujinapi.net",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -1670,18 +1719,27 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
       "fp": {
-        "m3u8Host": "v8.ppqrrs.com",
-        "pathTemplate": "/wjv{n}/{n}/{n}/dqgYs{n}A{n}y{n}/video/index.m{n}u{n}",
-        "latestIds": "115015|115020|172036|172323|172324|174993|175788|175900|25021|25491",
+        "m3u8Host": "v9.ppqrrs.com",
+        "pathTemplate": "/wjv{n}/{n}/{n}/xS{n}a{n}T{n}cUn{n}/video/index.m{n}u{n}",
+        "latestIds": "115015|115020|164902|171858|172436|174838|19284|25021|25491|59119",
         "lines": "wjm3u8",
         "quality": 7200,
         "res": "1280x720",
         "bw": 128,
-        "ttfb": 480
-      }
+        "ttfb": 496
+      },
+      "mirrorOf": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
+      "cluster": "p:/wjv{n}/{n}/{n}/xS{n}a{n}T{n}cUn{n}/video/index.m{n}u{n}"
     },
     "https://jyzyapi.com/api.php/provide/vod/at/json": {
       "name": "jyzyapi.com",
@@ -2836,8 +2894,8 @@
     "http://fhapi9.com/api.php/provide/vod/at/json": {
       "name": "fhapi9.com",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -2872,24 +2930,31 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
         }
       ],
       "fp": {
-        "m3u8Host": "2611.fhv2026.com",
-        "pathTemplate": "/{n}/b{n}h{n}rEX{n}/index.m{n}u{n}",
-        "latestIds": "247137|247138|247139|247140|247141|247142|247143|247144|247145|247146",
+        "m3u8Host": "2612.fhv2026.com",
+        "pathTemplate": "/{n}/L{n}bFT{n}s{n}/index.m{n}u{n}",
+        "latestIds": "247217|247218|247219|247220|247221|247222|247223|247224|247225|247226",
         "lines": "fhm3u8",
         "quality": 8700,
         "res": "1280x720",
         "bw": 1500000,
-        "ttfb": 576
+        "ttfb": 537
       }
     },
     "https://155api.com/api.php/provide/vod/at/json": {
       "name": "155api.com",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -2920,6 +2985,13 @@
         },
         {
           "ts": "2026-12-01T20:50:00.232Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
           "ok": true,
           "stage": "m3u8-alive",
           "code": 0,
@@ -2927,21 +2999,21 @@
         }
       ],
       "fp": {
-        "m3u8Host": "2611.v155p.com",
-        "pathTemplate": "/{n}/PIYjZZHP/index.m{n}u{n}",
-        "latestIds": "197016|197017|197018|197019|197020|197021|197022|197023|197024|197025",
+        "m3u8Host": "2612.v155p.com",
+        "pathTemplate": "/{n}/aHU{n}pP/index.m{n}u{n}",
+        "latestIds": "197096|197097|197098|197099|197100|197101|197102|197103|197104|197105",
         "lines": "155m3u8",
         "quality": 8700,
         "res": "1280x720",
         "bw": 1500000,
-        "ttfb": 562
+        "ttfb": 627
       }
     },
     "https://ckzy.me/api.php/provide/vod/at/json": {
       "name": "ckzy.me",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -2972,6 +3044,13 @@
         },
         {
           "ts": "2026-12-01T20:50:00.232Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 20
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
           "ok": true,
           "stage": "m3u8-alive",
           "code": 0,
@@ -2980,36 +3059,34 @@
       ],
       "fp": {
         "m3u8Host": "ckzy3.com",
-        "pathTemplate": "/{n}/dddaed{n}dfad{n}fd{n}/index.m{n}u{n}",
-        "latestIds": "33178|33179|33180|33181|33182|33183|33184|33185|33186|33187",
+        "pathTemplate": "/{n}/{n}acd{n}cc{n}e/index.m{n}u{n}",
+        "latestIds": "33181|33182|33183|33184|33185|33186|33187|33188|33189|33190",
         "lines": "ckm3u8",
         "quality": 0,
         "res": "",
         "bw": 0,
-        "ttfb": 838
+        "ttfb": 810
       }
     },
     "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json": {
       "name": "api.wujinapi.me",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
-      "lastStage": "mirror",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
+      "lastStage": "m3u8-alive",
       "history": [
         {
-          "ts": "2026-12-01T20:50:00.232Z",
+          "ts": "2026-12-02T20:00:00.189Z",
           "ok": true,
           "stage": "m3u8-alive"
         }
-      ],
-      "mirrorOf": "https://api.wujinapi.net/api.php/provide/vod/at/json",
-      "cluster": "p:/wjv{n}/{n}/{n}/dqgYs{n}A{n}y{n}/video/index.m{n}u{n}"
+      ]
     },
     "https://aosikazy.com/api.php/provide/vod/at/json": {
       "name": "aosikazy.com",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "history": [
         {
@@ -3030,34 +3107,55 @@
           "stage": "m3u8-alive",
           "code": 0,
           "n": 50
+        },
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive",
+          "code": 0,
+          "n": 50
         }
       ],
       "fp": {
         "m3u8Host": "sghiwygwns.com",
-        "pathTemplate": "/{n}/{n}IukjzYH/index.m{n}u{n}",
-        "latestIds": "454309|454310|454311|454312|454313|454314|454315|454316|454317|454318",
+        "pathTemplate": "/{n}/D{n}YS{n}BSp/index.m{n}u{n}",
+        "latestIds": "454402|454403|454404|454405|454406|454407|454408|454409|454410|454411",
         "lines": "aosika",
-        "quality": 9200,
-        "res": "1280x720",
+        "quality": 14800,
+        "res": "2276x1280",
         "bw": 2000000,
-        "ttfb": 486
+        "ttfb": 513
       }
     },
     "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json": {
       "name": "sdzyapi.com",
       "failStreak": 0,
-      "lastOk": "2026-12-01T20:50:00.232Z",
-      "lastCheck": "2026-12-01T20:50:00.232Z",
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
       "lastStage": "mirror",
       "history": [
         {
-          "ts": "2026-12-01T20:50:00.232Z",
+          "ts": "2026-12-02T20:00:00.189Z",
           "ok": true,
           "stage": "m3u8-alive"
         }
       ],
-      "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "cluster": "p:/yyv{n}/{n}/{n}/YvAdZ{n}a{n}ig{n}/video/index.m{n}u{n}"
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "cluster": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}"
+    },
+    "https://api.ddapi.cc/api.php/provide/vod/at/json": {
+      "name": "api.ddapi.cc",
+      "failStreak": 0,
+      "lastOk": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-02T20:00:00.189Z",
+      "lastStage": "m3u8-alive",
+      "history": [
+        {
+          "ts": "2026-12-02T20:00:00.189Z",
+          "ok": true,
+          "stage": "m3u8-alive"
+        }
+      ]
     }
   }
 }
