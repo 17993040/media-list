@@ -1,53 +1,75 @@
 {
-  "updated": "2026-12-01T20:50:00.232Z",
+  "updated": "2026-12-02T20:00:00.189Z",
   "groups": [
     {
-      "key": "p:/wjv{n}/{n}/{n}/dqgYs{n}A{n}y{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}",
       "keep": {
-        "url": "https://api.wujinapi.net/api.php/provide/vod/at/json",
-        "name": "api.wujinapi.net",
+        "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+        "name": "最大资源",
+        "score": 15751,
+        "res": "1920x1080",
+        "bw": 404
+      },
+      "mirrors": [
+        {
+          "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+          "name": "cj.yayazy.net"
+        },
+        {
+          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+          "name": "api.niuniuzy.me"
+        },
+        {
+          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+          "name": "sdzyapi.com"
+        }
+      ]
+    },
+    {
+      "key": "p:/wjv{n}/{n}/{n}/xS{n}a{n}T{n}cUn{n}/video/index.m{n}u{n}",
+      "keep": {
+        "url": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
+        "name": "api.wujinapi.me",
         "score": 12152,
         "res": "1280x720",
         "bw": 128
       },
       "mirrors": [
         {
-          "url": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
-          "name": "api.wujinapi.me"
-        }
-      ]
-    },
-    {
-      "key": "p:/yyv{n}/{n}/{n}/YvAdZ{n}a{n}ig{n}/video/index.m{n}u{n}",
-      "keep": {
-        "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-        "name": "api.niuniuzy.me",
-        "score": 15750,
-        "res": "1920x1080",
-        "bw": 405
-      },
-      "mirrors": [
-        {
-          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-          "name": "sdzyapi.com"
+          "url": "https://api.wujinapi.net/api.php/provide/vod/at/json",
+          "name": "api.wujinapi.net"
         }
       ]
     }
   ],
   "mirrors": [
     {
-      "url": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
-      "name": "api.wujinapi.me",
-      "mirrorOf": "https://api.wujinapi.net/api.php/provide/vod/at/json",
-      "mirrorName": "api.wujinapi.net",
-      "key": "p:/wjv{n}/{n}/{n}/dqgYs{n}A{n}y{n}/video/index.m{n}u{n}"
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "name": "cj.yayazy.net",
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}"
+    },
+    {
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "api.niuniuzy.me",
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}"
     },
     {
       "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
       "name": "sdzyapi.com",
-      "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "mirrorName": "api.niuniuzy.me",
-      "key": "p:/yyv{n}/{n}/{n}/YvAdZ{n}a{n}ig{n}/video/index.m{n}u{n}"
+      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "mirrorName": "最大资源",
+      "key": "p:/yyv{n}/{n}/{n}/CbAYkk{n}Apg{n}/video/index.m{n}u{n}"
+    },
+    {
+      "url": "https://api.wujinapi.net/api.php/provide/vod/at/json",
+      "name": "api.wujinapi.net",
+      "mirrorOf": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
+      "mirrorName": "api.wujinapi.me",
+      "key": "p:/wjv{n}/{n}/{n}/xS{n}a{n}T{n}cUn{n}/video/index.m{n}u{n}"
     }
   ]
 }
