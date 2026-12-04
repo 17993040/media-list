@@ -4,8 +4,8 @@
   "exportedAt": 0,
   "sources": [
     {
-      "name": "slapibf",
-      "url": "https://slapibf.com/api.php/provide/vod/at/json",
+      "name": "aosikazy.com",
+      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -14,8 +14,13 @@
       "isAdult": false
     },
     {
-      "name": "aosikazy.com",
-      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "slapibf",
+      "url": "https://slapibf.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -26,11 +31,6 @@
     {
       "name": "155api.com",
       "url": "https://155api.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
