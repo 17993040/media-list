@@ -1,31 +1,31 @@
 # live-cn-ok 国内出口测活结果
-# ts=2026-12-05 03:00:55 +0800
+# ts=2026-12-06 03:01:20 +0800
 # complete=1
 # total=1191 tested=1191 ok=15 failed=1012
 # home-skip=164 (家宽IPTV与IPv6不测、不判死，只由本地轮决定)
-# source=https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
-http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	114	1
-http://45.186.106.147:8880/play/a06f/index.m3u8	1278	1
-http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	591	1
-http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8	413	1
-http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8	400	1
-http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8	427	1
-http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8	410	1
-http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8	403	1
-http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8	404	1
-http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8	407	1
-http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8	456	1
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	705	1
-http://bp-resource-dfl.bestv.cn/134/3/video.m3u8	401	1
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	2195	1
-http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	2219	1
+# source=https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
+http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	75	1
+http://45.186.106.147:8880/play/a06f/index.m3u8	1210	1
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	359	1
+http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8	350	1
+http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8	363	1
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8	364	1
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8	394	1
+http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8	379	1
+http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8	425	1
+http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8	376	1
+http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8	354	1
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	352	1
+http://bp-resource-dfl.bestv.cn/134/3/video.m3u8	418	1
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	2667	1
+http://stream.lytv.net.cn/2/sd/live.m3u8	1809	1
 ---failed---
 http://103.199.161.254/Content/bbcworld/Live/Channel(BBCworld)/index.m3u8	http0
 http://104.152.209.49:8181/720p/cctv2.m3u8	seg404
 http://104.152.209.49:8181/720p/cctv7.m3u8	seg404
 http://107.150.60.122/live/cctv2hd.m3u8	seg404
 http://107.150.60.122/live/cctv4hd.m3u8	seg404
-http://107.150.60.122/live/dnwshd.m3u8	seg404
+http://107.150.60.122/live/dnwshd.m3u8	http302
 http://107.150.60.122/live/hnwshd.m3u8	seg404
 http://107.167.5.66:80/mylive/102/2050/index.m3u8	http0
 http://107.167.5.66:80/mylive/102/2058/index.m3u8	http0
@@ -265,7 +265,7 @@ http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub	seg404
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub	seg404
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub	seg404
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub	seg404
-http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub	http302
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub	seg404
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub	seg404
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub	seg404
 http://39.134.115.163:8080/PLTV/88888910/224/3221225675/index.m3u8	http0
@@ -328,14 +328,15 @@ http://cm-wshls.homecdn.com/live/8bb.m3u8	http0
 http://cm.wshls.homecdn.com/live/4abdf.m3u8	http0
 http://cqcbn1.live.cbncdn.cn:8090/__cl/cg:live/__c/mlzqHD/__op/default/__f/index.m3u8	http0
 http://dcunilive30-lh.akamaihd.net/i/dclive_1@535522/master.m3u8	http404
-http://donghai-tv-hls.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8	http502
+http://donghai-tv-hls.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8	http404
 http://dslive.grtn.cn/yfzh/sd/live.m3u8	http0
 http://dslive.grtn.cn/zszh/sd/live.m3u8	http0
 http://dstpush1.retalltech.com/app/stream1.m3u8	http0
 http://dstpush1.retalltech.com/app/stream2.m3u8	http0
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	seg0
 http://file.hhtv.cc/cms/videos/nmip-media/channellive/channel1/playlist.m3u8	http0
-http://ganyu-tv-hls.cm.jstv.com/ganyu-tv/ganyutv.m3u8	http404
-http://gaoyou-tv-hls.cm.jstv.com/gaoyou-tv/gaoyouxw.m3u8	http502
+http://ganyu-tv-hls.cm.jstv.com/ganyu-tv/ganyutv.m3u8	http502
+http://gaoyou-tv-hls.cm.jstv.com/gaoyou-tv/gaoyouxw.m3u8	http404
 http://gddb.chinashadt.com:1935/live/video1.stream_360p/playlist.m3u8	http0
 http://gddb.chinashadt.com:1935/live/video1.stream/playlist.m3u8	http0
 http://go.bkpcp.top/mg/bjws	http0
@@ -436,7 +437,7 @@ http://gslbserv.itv.cmvideo.cn/7745129417417101820/1.m3u8?channel-id=hnbblive&Co
 http://gslbserv.itv.cmvideo.cn/7851974109718180595/1.m3u8?channel-id=bestzb&Contentid=7851974109718180595&livemode=1&stbId=3	http403
 http://gslbserv.itv.cmvideo.cn/9001547084732463424/1.m3u8?channel-id=bestzb&Contentid=9001547084732463424&livemode=1&stbId=3	http403
 http://guangshui.live.tempsource.cjyun.org/videotmp/s10146-GSXW.m3u8	http503
-http://haian-tv-hls.cm.jstv.com/haian-tv/haaxwzh.m3u8	http502
+http://haian-tv-hls.cm.jstv.com/haian-tv/haaxwzh.m3u8	http0
 http://hbbz.chinashadt.com:2036/live/stream:bzgg.stream/playlist.m3u8	http0
 http://hefeng.live.tempsource.cjyun.org/videotmp/s10100-hftv.m3u8	http0
 http://hls.jingchangkan.tv/jingchangkan/156722438_0HaM/index.m3u8	http0
@@ -446,7 +447,7 @@ http://hls.nntv.cn/nnlive/NNTV_PUB_A.m3u8	seg0
 http://hls.nntv.cn/nnlive/NNTV_VOD_A.m3u8	seg0
 http://hplayer1.juyun.tv/camera/116587130.m3u8	seg0
 http://hplayer1.juyun.tv/camera/133635181.m3u8	seg0
-http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/huaiyinf.m3u8	http404
+http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/huaiyinf.m3u8	http502
 http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/hyys.m3u8	http502
 http://hw-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8	http0
 http://hw-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8	http0
@@ -460,7 +461,7 @@ http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8	http0
 http://ivi.bupt.edu.cn/hls/btv1.m3u8	http0
 http://ivi.bupt.edu.cn/hls/btv5.m3u8	http0
 http://ivi.bupt.edu.cn/hls/btv8.m3u8	http0
-http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwly.m3u8	http404
+http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwly.m3u8	http502
 http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwxw.m3u8	http404
 http://jzlive.jztvnews.com:90/live/jzgg.m3u8	http0
 http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?	seg0
@@ -605,7 +606,7 @@ http://live.xtgdw.cn:1935/live/xtzh/playlist.m3u8	http0
 http://live.ybtvyun.com/video/s10006-1c8f0ebfee9f/index.m3u8	http0
 http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8	http0
 http://live.ybtvyun.com/video/s10006-9ccd00054351/index.m3u8	http0
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8	seg0
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8	http0
 http://live.zzyxxw.com:85/live/xwzh.m3u8	seg0
 http://live1.gatv.com.cn:85/live/GGPD.m3u8	seg0
 http://live1.gatv.com.cn:85/live/XWZH.m3u8	seg0
@@ -682,7 +683,7 @@ http://seb.sason.top/sc/tvbsxw_fhd.m3u8	http0
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GR7E6CW6C7XSQL3R36FTRRWW/19146/index.m3u8	http0
 http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8	http0
 http://sihong-tv-hls.cm.jstv.com/sihong-tv/sihongxinwenzonghe.m3u8	http404
-http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzh.m3u8	http404
+http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzh.m3u8	http502
 http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzx.m3u8	http502
 http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829325295495.m3u8	http0
 http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829349154529.m3u8	http0
@@ -692,9 +693,8 @@ http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829415240627.m3u8	http0
 http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829422933950.m3u8	http0
 http://stream.haixitv.cn/1/sd/live.m3u8	http0
 http://stream.jmtv.com.cn/ggsh/sd/live.m3u8	seg0
-http://stream.jmtv.com.cn/ngpd/sd/live.m3u8	http0
-http://stream.jmtv.com.cn/xwzh/sd/live.m3u8	http0
-http://stream.lytv.net.cn/2/sd/live.m3u8	http0
+http://stream.jmtv.com.cn/ngpd/sd/live.m3u8	seg0
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8	seg0
 http://stream.qhbtv.com/adws/playlist.m3u8?_upt=c23aebfc1701518082	http0
 http://stream.qhbtv.com/qhds/sd/live.m3u8?_upt=b5e7831b1701517902	http0
 http://stream.qhbtv.com/qhsh/sd/live.m3u8?_upt=4bcf9c801701506989	http0
