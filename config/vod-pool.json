@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:50:00.258Z",
+  "updated": "2026-12-05T20:00:00.189Z",
   "note": "点播候选采集站池。云端每轮实测：测通即进（match 命中现有站名则视为换域名修复，否则追加新站）；连续多轮不通则停用。",
   "candidates": [
     {
@@ -40,7 +40,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -93,10 +93,10 @@
       "match": "",
       "from": "ghsearch",
       "seen": 12,
-      "failStreak": 2,
+      "failStreak": 3,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
       "lastStage": "http",
       "lastOk": false
     },
@@ -320,7 +320,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -626,9 +626,23 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
+    },
+    {
+      "name": "www.39kan.com",
+      "key": "39kanc",
+      "api": "https://www.39kan.com/api.php/provide/vod/at/json",
+      "match": "",
+      "from": "ghsearch",
+      "seen": 5,
+      "failStreak": 1,
+      "cluster": "",
+      "mirrorOf": "",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
+      "lastStage": "http",
+      "lastOk": false
     },
     {
       "name": "api.kudian70.com",
@@ -637,11 +651,25 @@
       "match": "",
       "from": "ghsearch",
       "seen": 5,
-      "failStreak": 1,
+      "failStreak": 2,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
       "lastStage": "http",
+      "lastOk": false
+    },
+    {
+      "name": "jkunzyapi.com",
+      "key": "jkunzy",
+      "api": "https://jkunzyapi.com/api.php/provide/vod/at/json",
+      "match": "",
+      "from": "ghsearch",
+      "seen": 5,
+      "failStreak": 3,
+      "cluster": "",
+      "mirrorOf": "",
+      "lastCheck": "2026-12-05T20:00:00.189Z",
+      "lastStage": "m3u8-dead:ts1-no-sync",
       "lastOk": false
     },
     {
@@ -811,43 +839,15 @@
       "lastCheck": "2026-12-04T20:50:00.258Z",
       "lastStage": "http",
       "lastOk": false
-    },
-    {
-      "name": "jkunzyapi.com",
-      "key": "jkunzy",
-      "api": "https://jkunzyapi.com/api.php/provide/vod/at/json",
-      "match": "",
-      "from": "ghsearch",
-      "seen": 5,
-      "failStreak": 2,
-      "cluster": "",
-      "mirrorOf": "",
-      "lastCheck": "2026-12-02T20:50:00.232Z",
-      "lastStage": "m3u8-dead:ts1-no-sync",
-      "lastOk": false
-    },
-    {
-      "name": "api.ykapi.net",
-      "key": "apiyka",
-      "api": "https://api.ykapi.net/api.php/provide/vod/at/json",
-      "match": "",
-      "from": "ghsearch",
-      "seen": 5,
-      "failStreak": 3,
-      "cluster": "",
-      "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:00:00.262Z",
-      "lastStage": "http",
-      "lastOk": false
     }
   ],
   "_diag": {
-    "updated": "2026-12-04T20:50:00.258Z",
+    "updated": "2026-12-05T20:00:00.189Z",
     "ghSearch": {
       "status": 200,
       "hits": 30,
-      "read": 28,
-      "hosts": 389
+      "read": 27,
+      "hosts": 358
     }
   }
 }
