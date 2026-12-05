@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-04T20:57:58Z",
- "checked": 1,
- "autoPass": 1,
+ "updated": "2026-12-05T20:54:49Z",
+ "checked": 0,
+ "autoPass": 0,
  "recheck": 0,
  "reject": 0,
  "error": 0,
- "promoted": [
-  "海南卫视"
- ],
+ "promoted": [],
  "rejectDetail": [],
  "recheckDetail": [],
  "sheet": "",
  "frames": [],
  "ocr": true,
  "unknown": 0,
- "seconds": 12
+ "seconds": 0
 }
