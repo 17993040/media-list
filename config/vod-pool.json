@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:00:00.198Z",
+  "updated": "2026-12-06T20:50:00.219Z",
   "note": "点播候选采集站池。云端每轮实测：测通即进（match 命中现有站名则视为换域名修复，否则追加新站）；连续多轮不通则停用。",
   "candidates": [
     {
@@ -637,10 +637,10 @@
       "match": "",
       "from": "ghsearch",
       "seen": 5,
-      "failStreak": 2,
+      "failStreak": 3,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-06T20:00:00.198Z",
+      "lastCheck": "2026-12-06T20:50:00.219Z",
       "lastStage": "http",
       "lastOk": false
     },
@@ -839,22 +839,10 @@
       "lastCheck": "2026-12-04T20:50:00.258Z",
       "lastStage": "http",
       "lastOk": false
-    },
-    {
-      "name": "最大资源",
-      "key": "apizui",
-      "api": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "match": "",
-      "from": "mirror",
-      "seen": 0,
-      "failStreak": 0,
-      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "mirrorName": "sdzyapi.com",
-      "cluster": "p:/yyv{n}/{n}/{n}/AYwRwAZSpL{n}/video/index.m{n}u{n}"
     }
   ],
   "_diag": {
-    "updated": "2026-12-06T20:00:00.198Z",
+    "updated": "2026-12-06T20:50:00.219Z",
     "ghSearch": {
       "status": 200,
       "hits": 30,
