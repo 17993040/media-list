@@ -1,30 +1,5 @@
 {
-  "updated": "2026-12-06T20:00:00.198Z",
-  "groups": [
-    {
-      "key": "p:/yyv{n}/{n}/{n}/AYwRwAZSpL{n}/video/index.m{n}u{n}",
-      "keep": {
-        "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-        "name": "sdzyapi.com",
-        "score": 9812,
-        "res": "864x486",
-        "bw": 404
-      },
-      "mirrors": [
-        {
-          "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-          "name": "最大资源"
-        }
-      ]
-    }
-  ],
-  "mirrors": [
-    {
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "name": "最大资源",
-      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "mirrorName": "sdzyapi.com",
-      "key": "p:/yyv{n}/{n}/{n}/AYwRwAZSpL{n}/video/index.m{n}u{n}"
-    }
-  ]
+  "updated": "2026-12-06T20:50:00.219Z",
+  "groups": [],
+  "mirrors": []
 }
