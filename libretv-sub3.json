@@ -4,18 +4,8 @@
   "exportedAt": 0,
   "sources": [
     {
-      "name": "www.mdzyapi.com",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
       "name": "aosikazy.com",
       "url": "https://aosikazy.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "155api.com",
-      "url": "https://155api.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -24,13 +14,18 @@
       "isAdult": false
     },
     {
-      "name": "fhapi9.com",
-      "url": "http://fhapi9.com/api.php/provide/vod/at/json",
+      "name": "www.mdzyapi.com",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "name": "155api.com",
+      "url": "https://155api.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "fhapi9.com",
+      "url": "http://fhapi9.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -61,6 +56,26 @@
     {
       "name": "iqiyizyapi.com",
       "url": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "sdzyapi.com",
+      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.niuniuzy.me",
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.ddapi.cc",
+      "url": "https://api.ddapi.cc/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
