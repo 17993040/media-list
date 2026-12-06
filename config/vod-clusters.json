@@ -1,52 +1,30 @@
 {
-  "updated": "2026-12-05T20:50:00.200Z",
+  "updated": "2026-12-06T20:00:00.198Z",
   "groups": [
     {
-      "key": "p:/yyv{n}/{n}/{n}/bZjiXN{n}Ah{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/AYwRwAZSpL{n}/video/index.m{n}u{n}",
       "keep": {
-        "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-        "name": "最大资源",
-        "score": 12151,
-        "res": "1280x720",
-        "bw": 397
+        "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+        "name": "sdzyapi.com",
+        "score": 9812,
+        "res": "864x486",
+        "bw": 404
       },
       "mirrors": [
         {
-          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-          "name": "sdzyapi.com"
-        },
-        {
-          "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
-          "name": "cj.yayazy.net"
-        },
-        {
-          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-          "name": "api.niuniuzy.me"
+          "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+          "name": "最大资源"
         }
       ]
     }
   ],
   "mirrors": [
     {
-      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "name": "sdzyapi.com",
-      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "mirrorName": "最大资源",
-      "key": "p:/yyv{n}/{n}/{n}/bZjiXN{n}Ah{n}/video/index.m{n}u{n}"
-    },
-    {
-      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
-      "name": "cj.yayazy.net",
-      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "mirrorName": "最大资源",
-      "key": "p:/yyv{n}/{n}/{n}/bZjiXN{n}Ah{n}/video/index.m{n}u{n}"
-    },
-    {
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "name": "api.niuniuzy.me",
-      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "mirrorName": "最大资源",
-      "key": "p:/yyv{n}/{n}/{n}/bZjiXN{n}Ah{n}/video/index.m{n}u{n}"
+      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "name": "最大资源",
+      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "mirrorName": "sdzyapi.com",
+      "key": "p:/yyv{n}/{n}/{n}/AYwRwAZSpL{n}/video/index.m{n}u{n}"
     }
   ]
 }
