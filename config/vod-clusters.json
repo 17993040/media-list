@@ -1,5 +1,30 @@
 {
-  "updated": "2026-12-06T20:50:00.219Z",
-  "groups": [],
-  "mirrors": []
+  "updated": "2026-12-07T20:00:00.221Z",
+  "groups": [
+    {
+      "key": "p:/yyv{n}/{n}/{n}/F{n}uZdpKTaM{n}/video/index.m{n}u{n}",
+      "keep": {
+        "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+        "name": "cj.yayazy.net",
+        "score": 15752,
+        "res": "1920x1080",
+        "bw": 404
+      },
+      "mirrors": [
+        {
+          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+          "name": "sdzyapi.com"
+        }
+      ]
+    }
+  ],
+  "mirrors": [
+    {
+      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "name": "sdzyapi.com",
+      "mirrorOf": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "mirrorName": "cj.yayazy.net",
+      "key": "p:/yyv{n}/{n}/{n}/F{n}uZdpKTaM{n}/video/index.m{n}u{n}"
+    }
+  ]
 }
