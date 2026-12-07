@@ -1,6 +1,6 @@
 # 影视源每日报告
 
-- 生成时间：2026-12-07 06:15:51 北京时间
+- 生成时间：2026-12-08 06:29:43 北京时间
 - 直播 77 台（有源 66 / 待补 11 / 华为云已测 60）
 - 清单条目：主线 77 条 / 全量 152 条
 
@@ -11,25 +11,21 @@
 - CHC电影：有源，备线 0 条，云端顶上
 - 梨园：有源，备线 0 条，戏曲·签名会过期
 
-## 点播站（15 个，通过 14）
-- OK aosikazy.com：m3u8-alive（已验证出片）
+## 点播站（14 个，通过 14）
 - OK slapibf：m3u8-alive（已验证出片）
 - OK www.mdzyapi.com：m3u8-alive（已验证出片）
+- OK cj.yayazy.net：m3u8-alive（已验证出片）
+- OK aosikazy.com：m3u8-alive（已验证出片）
 - OK 155api.com：m3u8-alive（已验证出片）
 - OK fhapi9.com：m3u8-alive（已验证出片）
 - OK api.wujinapi.me：m3u8-alive（已验证出片）
+- OK api.niuniuzy.me：m3u8-alive（已验证出片）
 - OK 建安采集：api-page
 - OK 天涯资源：m3u8-alive（已验证出片）
 - OK 百度资源：m3u8-alive（已验证出片）
 - OK ckzy.me：m3u8-alive（已验证出片）
 - OK iqiyizyapi.com：m3u8-alive（已验证出片）
-- OK sdzyapi.com：m3u8-alive（已验证出片）
-- OK cj.yayazy.net：m3u8-alive（已验证出片）
-- OK api.niuniuzy.me：m3u8-alive（已验证出片）
-- XX api.ddapi.cc：m3u8-dead:seg1-small
-
-### 本轮剔除
-https://api.ddapi.cc/api.php/provide/vod/at/json
+- OK api.ddapi.cc：m3u8-alive（已验证出片）
 
 ## 全部台状态
 - [央视台] CCTV-1：主线有，备线 2，cloud=ok
