@@ -1,31 +1,32 @@
 # live-cn-ok 国内出口测活结果
-# ts=2026-12-08 03:01:13 +0800
+# ts=2026-12-09 03:00:58 +0800
 # complete=1
-# total=1191 tested=1191 ok=15 failed=1012
+# total=1191 tested=1191 ok=16 failed=1011
 # home-skip=164 (家宽IPTV与IPv6不测、不判死，只由本地轮决定)
-# source=https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
-http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	99	1
-http://45.186.106.147:8880/play/a06f/index.m3u8	1265	1
-http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	368	1
-http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8	372	1
-http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8	367	1
-http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8	384	1
-http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8	391	1
-http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8	382	1
-http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8	422	1
-http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8	357	1
-http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8	357	1
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	464	1
-http://bp-resource-dfl.bestv.cn/134/3/video.m3u8	401	1
-http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	3785	1
-http://stream.lytv.net.cn/2/sd/live.m3u8	1095	1
+# source=https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
+http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	58	1
+http://45.186.106.147:8880/play/a06f/index.m3u8	1080	1
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	371	1
+http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8	380	1
+http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8	378	1
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8	379	1
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8	388	1
+http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8	393	1
+http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8	385	1
+http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8	360	1
+http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8	359	1
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	422	1
+http://bp-resource-dfl.bestv.cn/134/3/video.m3u8	419	1
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	1574	1
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	1598	1
+http://stream.lytv.net.cn/2/sd/live.m3u8	716	1
 ---failed---
 http://103.199.161.254/Content/bbcworld/Live/Channel(BBCworld)/index.m3u8	http0
 http://104.152.209.49:8181/720p/cctv2.m3u8	seg404
 http://104.152.209.49:8181/720p/cctv7.m3u8	seg404
 http://107.150.60.122/live/cctv2hd.m3u8	seg404
 http://107.150.60.122/live/cctv4hd.m3u8	seg404
-http://107.150.60.122/live/dnwshd.m3u8	http302
+http://107.150.60.122/live/dnwshd.m3u8	seg404
 http://107.150.60.122/live/hnwshd.m3u8	seg404
 http://107.167.5.66:80/mylive/102/2050/index.m3u8	http0
 http://107.167.5.66:80/mylive/102/2058/index.m3u8	http0
@@ -68,28 +69,28 @@ http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8	http0
 http://113.83.248.220:4200/udp/239.253.43.34:5146	http0
 http://113.83.248.220:4200/udp/239.77.0.250:5146	http0
 http://116.199.5.52:8114/00000000/index.m3u8?&Fsv_ctype=LIVES&Fsv_otype=1&FvSeid=5abd1660af1babb4&Fsv_filetype=1&Fsv_ctype=LIVES&Fsv_cid=0&Fsv_chan_hls_se_idx=188&Fsv_rate_id=1&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Provider_id=&Pcontent_id=&Fsv_CMSID=&Fsv_otype=1	http0
-http://116.28.124.155:5000/udp/239.77.0.168:5146	http404
-http://116.28.124.155:5000/udp/239.77.0.61:5146	http404
+http://116.28.124.155:5000/udp/239.77.0.168:5146	http0
+http://116.28.124.155:5000/udp/239.77.0.61:5146	http0
 http://117.156.28.119/270000001111/1110000001/index.m3u8	http0
 http://117.156.28.119/270000001111/1110000145/index.m3u8	http0
 http://117.156.28.119/270000001111/1110000147/index.m3u8	http0
-http://117.169.120.138:8080/live/fhchinese/.m3u8	http0
-http://117.169.120.138:8080/live/fhchinese/index.m3u8	http0
-http://117.169.120.138:8080/live/fhzixun/index.m3u8	http0
-http://117.169.120.140:8080/live/cctv-11/.m3u8	http0
-http://117.169.120.140:8080/live/cctv-13/.m3u8	http0
-http://117.169.120.140:8080/live/cctv-15/.m3u8	http0
-http://117.169.120.140:8080/live/cctv-4/.m3u8	http0
-http://117.169.120.140:8080/live/hdjiangsustv/.m3u8	http0
-http://117.169.120.140:8080/live/hdshandongstv/.m3u8	http0
-http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8	http0
-http://117.169.120.140:8080/live/hdtianjinstv/.m3u8	http0
-http://117.169.120.140:8080/live/jiangxistv/.m3u8	http0
-http://117.169.120.140:8080/live/neimenggustv/.m3u8	http0
-http://117.169.120.140:8080/live/ningxiastv/.m3u8	http0
-http://117.169.120.140:8080/live/xizangstv/.m3u8	http0
-http://117.169.120.160:8080/live/cctv-2/1.m3u8	http0
-http://117.169.120.160:8080/live/fhzixun/1.m3u8	http0
+http://117.169.120.138:8080/live/fhchinese/.m3u8	http404
+http://117.169.120.138:8080/live/fhchinese/index.m3u8	http404
+http://117.169.120.138:8080/live/fhzixun/index.m3u8	http404
+http://117.169.120.140:8080/live/cctv-11/.m3u8	http404
+http://117.169.120.140:8080/live/cctv-13/.m3u8	http404
+http://117.169.120.140:8080/live/cctv-15/.m3u8	http404
+http://117.169.120.140:8080/live/cctv-4/.m3u8	http404
+http://117.169.120.140:8080/live/hdjiangsustv/.m3u8	http404
+http://117.169.120.140:8080/live/hdshandongstv/.m3u8	http404
+http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8	http404
+http://117.169.120.140:8080/live/hdtianjinstv/.m3u8	http404
+http://117.169.120.140:8080/live/jiangxistv/.m3u8	http404
+http://117.169.120.140:8080/live/neimenggustv/.m3u8	http404
+http://117.169.120.140:8080/live/ningxiastv/.m3u8	http404
+http://117.169.120.140:8080/live/xizangstv/.m3u8	http404
+http://117.169.120.160:8080/live/cctv-2/1.m3u8	http404
+http://117.169.120.160:8080/live/fhzixun/1.m3u8	http404
 http://117.169.124.36:6610/ysten-businessmobile/live/cctv-3/1.m3u8	http0
 http://117.169.124.36:6610/ysten-businessmobile/live/cctv-6/1.m3u8	http0
 http://117.169.124.36:6610/ysten-businessmobile/live/cctv-8/1.m3u8	http0
@@ -328,127 +329,126 @@ http://cm-wshls.homecdn.com/live/8bb.m3u8	http0
 http://cm.wshls.homecdn.com/live/4abdf.m3u8	http0
 http://cqcbn1.live.cbncdn.cn:8090/__cl/cg:live/__c/mlzqHD/__op/default/__f/index.m3u8	http0
 http://dcunilive30-lh.akamaihd.net/i/dclive_1@535522/master.m3u8	http404
-http://donghai-tv-hls.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8	http404
+http://donghai-tv-hls.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8	http502
 http://dslive.grtn.cn/yfzh/sd/live.m3u8	http0
 http://dslive.grtn.cn/zszh/sd/live.m3u8	http0
 http://dstpush1.retalltech.com/app/stream1.m3u8	http0
 http://dstpush1.retalltech.com/app/stream2.m3u8	http0
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	seg0
 http://file.hhtv.cc/cms/videos/nmip-media/channellive/channel1/playlist.m3u8	http0
-http://ganyu-tv-hls.cm.jstv.com/ganyu-tv/ganyutv.m3u8	http0
-http://gaoyou-tv-hls.cm.jstv.com/gaoyou-tv/gaoyouxw.m3u8	http0
+http://ganyu-tv-hls.cm.jstv.com/ganyu-tv/ganyutv.m3u8	http404
+http://gaoyou-tv-hls.cm.jstv.com/gaoyou-tv/gaoyouxw.m3u8	http502
 http://gddb.chinashadt.com:1935/live/video1.stream_360p/playlist.m3u8	http0
 http://gddb.chinashadt.com:1935/live/video1.stream/playlist.m3u8	http0
 http://go.bkpcp.top/mg/bjws	http0
-http://gslbserv.itv.cmvideo.cn/1000000001000000515/1.m3u8?channel-id=ystenlive&Contentid=1000000001000000515&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000001000001910/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001910&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000001000003775/1.m3u8?channel-id=ystenlive&Contentid=1000000001000003775&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000001000006197/1.m3u8?channel-id=ystenlive&Contentid=1000000001000006197&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000001000009601/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009601&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000001000024621/1.m3u8?channel-id=ystenlive&Contentid=1000000001000024621&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000003000012426/1.m3u8?channel-id=ystenlive&Contentid=1000000003000012426&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000008284/1.m3u8?channel-id=ystenlive&Contentid=1000000004000008284&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000013730/1.m3u8?channel-id=ystenlive&Contentid=1000000004000013730&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000013968/1.m3u8?channel-id=ystenlive&Contentid=1000000004000013968&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000014634/1.m3u8?channel-id=ystenlive&Contentid=1000000004000014634&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000018653/1.m3u8?channel-id=ystenlive&Contentid=1000000004000018653&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000019008/1.m3u8?channel-id=ystenlive&Contentid=1000000004000019008&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000019624/1.m3u8?channel-id=ystenlive&Contentid=1000000004000019624&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000021734/1.m3u8?channel-id=ystenlive&Contentid=1000000004000021734&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000024282/1.m3u8?channel-id=ystenlive&Contentid=1000000004000024282&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000004000026167/1.m3u8?channel-id=ystenlive&Contentid=1000000004000026167&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265017/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265017&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265018/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265018&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265019/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265019&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265020/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265020&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265021/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265021&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265022/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265022&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265023/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265023&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265024/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265024&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265025/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265025&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265026/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265026&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265027/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265027&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265028/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265028&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265029/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265029&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265030/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265030&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265031/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265031&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265032/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265032&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265033/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265033&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000265034/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265034&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000266011/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266011&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000266012/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266012&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000005000266013/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266013&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000006000032327/1.m3u8?channel-id=ystenlive&Contentid=1000000006000032327&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000006000032328/1.m3u8?channel-id=ystenlive&Contentid=1000000006000032328&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000006000268002/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268002&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/1000000006000268003/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268003&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000002000000014/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000014&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000003/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000003&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000007&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000009/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000009&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000010/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000010&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000014/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000014&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000016/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000016&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000018/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000018&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000022/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000022&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/2000000003000000024/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000024&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/3000000010000005180/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/3000000010000015686/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000002000009455/1.m3u8?channel-id=bestzb&Contentid=5000000002000009455&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000002000019634/1.m3u8?channel-id=bestzb&Contentid=5000000002000019634&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000002000029972/1.m3u8?channel-id=bestzb&Contentid=5000000002000029972&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000004000006211/1.m3u8?channel-id=bestzb&Contentid=5000000004000006211&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000004000007275/1.m3u8?channel-id=bestzb&Contentid=5000000004000007275&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000004000010282/1.m3u8?channel-id=bestzb&Contentid=5000000004000010282&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000004000014098/1.m3u8?channel-id=bestzb&Contentid=5000000004000014098&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000007000010001/1.m3u8?channel-id=bestzb&Contentid=5000000007000010001&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000010000018926/1.m3u8?channel-id=bestzb&Contentid=5000000010000018926&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000010000030951/1.m3u8?channel-id=bestzb&Contentid=5000000010000030951&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000010000032212/1.m3u8?channel-id=bestzb&Contentid=5000000010000032212&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031110/1.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031111/1.m3u8?channel-id=bestzb&Contentid=5000000011000031111&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031113/1.m3u8?channel-id=bestzb&Contentid=5000000011000031113&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031114/1.m3u8?channel-id=bestzb&Contentid=5000000011000031114&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031118/1.m3u8?channel-id=bestzb&Contentid=5000000011000031118&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031121/1.m3u8?channel-id=bestzb&Contentid=5000000011000031121&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031203/1.m3u8?channel-id=bestzb&Contentid=5000000011000031203&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/5000000011000031206/1.m3u8?channel-id=bestzb&Contentid=5000000011000031206&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000002116/1.m3u8?channel-id=wasusyt&Contentid=6000000001000002116&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000004134/1.m3u8?channel-id=wasusyt&Contentid=6000000001000004134&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000009186/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009186&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000009954/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009954&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000014861/1.m3u8?channel-id=wasusyt&Contentid=6000000001000014861&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000015436/1.m3u8?channel-id=wasusyt&Contentid=6000000001000015436&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000016510/1.m3u8?channel-id=wasusyt&Contentid=6000000001000016510&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000018044/1.m3u8?channel-id=wasusyt&Contentid=6000000001000018044&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000001000031076/1.m3u8?channel-id=wasusyt&Contentid=6000000001000031076&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000002000003382/1.m3u8?channel-id=wasusyt&Contentid=6000000002000003382&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000002000010046/1.m3u8?channel-id=wasusyt&Contentid=6000000002000010046&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000002000032052/1.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000002000032344/1.m3u8?channel-id=wasusyt&Contentid=6000000002000032344&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000006000080630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000080630&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000006000230630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000230630&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000006000240630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000240630&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000006000280630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000280630&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/6000000006000290630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000290630&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/7114647837765104058/1.m3u8?channel-id=hnbblive&Contentid=7114647837765104058&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/7745129417417101820/1.m3u8?channel-id=hnbblive&Contentid=7745129417417101820&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/7851974109718180595/1.m3u8?channel-id=bestzb&Contentid=7851974109718180595&livemode=1&stbId=3	http0
-http://gslbserv.itv.cmvideo.cn/9001547084732463424/1.m3u8?channel-id=bestzb&Contentid=9001547084732463424&livemode=1&stbId=3	http0
-http://guangshui.live.tempsource.cjyun.org/videotmp/s10146-GSXW.m3u8	http0
-http://haian-tv-hls.cm.jstv.com/haian-tv/haaxwzh.m3u8	http0
+http://gslbserv.itv.cmvideo.cn/1000000001000000515/1.m3u8?channel-id=ystenlive&Contentid=1000000001000000515&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000001000001910/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001910&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000001000003775/1.m3u8?channel-id=ystenlive&Contentid=1000000001000003775&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000001000006197/1.m3u8?channel-id=ystenlive&Contentid=1000000001000006197&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000001000009601/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009601&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000001000024621/1.m3u8?channel-id=ystenlive&Contentid=1000000001000024621&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000003000012426/1.m3u8?channel-id=ystenlive&Contentid=1000000003000012426&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000008284/1.m3u8?channel-id=ystenlive&Contentid=1000000004000008284&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000013730/1.m3u8?channel-id=ystenlive&Contentid=1000000004000013730&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000013968/1.m3u8?channel-id=ystenlive&Contentid=1000000004000013968&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000014634/1.m3u8?channel-id=ystenlive&Contentid=1000000004000014634&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000018653/1.m3u8?channel-id=ystenlive&Contentid=1000000004000018653&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000019008/1.m3u8?channel-id=ystenlive&Contentid=1000000004000019008&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000019624/1.m3u8?channel-id=ystenlive&Contentid=1000000004000019624&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000021734/1.m3u8?channel-id=ystenlive&Contentid=1000000004000021734&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000024282/1.m3u8?channel-id=ystenlive&Contentid=1000000004000024282&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000004000026167/1.m3u8?channel-id=ystenlive&Contentid=1000000004000026167&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265017/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265017&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265018/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265018&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265019/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265019&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265020/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265020&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265021/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265021&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265022/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265022&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265023/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265023&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265024/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265024&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265025/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265025&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265026/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265026&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265027/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265027&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265028/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265028&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265029/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265029&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265030/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265030&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265031/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265031&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265032/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265032&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265033/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265033&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000265034/1.m3u8?channel-id=ystenlive&Contentid=1000000005000265034&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000266011/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266011&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000266012/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266012&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000005000266013/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266013&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000006000032327/1.m3u8?channel-id=ystenlive&Contentid=1000000006000032327&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000006000032328/1.m3u8?channel-id=ystenlive&Contentid=1000000006000032328&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000006000268002/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268002&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/1000000006000268003/1.m3u8?channel-id=ystenlive&Contentid=1000000006000268003&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000002000000014/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000014&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000003/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000003&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000007&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000009/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000009&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000010/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000010&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000014/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000014&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000016/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000016&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000018/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000018&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000022/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000022&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/2000000003000000024/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000024&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/3000000010000005180/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/3000000010000015686/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000002000009455/1.m3u8?channel-id=bestzb&Contentid=5000000002000009455&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000002000019634/1.m3u8?channel-id=bestzb&Contentid=5000000002000019634&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000002000029972/1.m3u8?channel-id=bestzb&Contentid=5000000002000029972&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000004000006211/1.m3u8?channel-id=bestzb&Contentid=5000000004000006211&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000004000007275/1.m3u8?channel-id=bestzb&Contentid=5000000004000007275&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000004000010282/1.m3u8?channel-id=bestzb&Contentid=5000000004000010282&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000004000014098/1.m3u8?channel-id=bestzb&Contentid=5000000004000014098&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000007000010001/1.m3u8?channel-id=bestzb&Contentid=5000000007000010001&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000010000018926/1.m3u8?channel-id=bestzb&Contentid=5000000010000018926&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000010000030951/1.m3u8?channel-id=bestzb&Contentid=5000000010000030951&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000010000032212/1.m3u8?channel-id=bestzb&Contentid=5000000010000032212&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031110/1.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031111/1.m3u8?channel-id=bestzb&Contentid=5000000011000031111&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031113/1.m3u8?channel-id=bestzb&Contentid=5000000011000031113&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031114/1.m3u8?channel-id=bestzb&Contentid=5000000011000031114&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031118/1.m3u8?channel-id=bestzb&Contentid=5000000011000031118&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031121/1.m3u8?channel-id=bestzb&Contentid=5000000011000031121&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031203/1.m3u8?channel-id=bestzb&Contentid=5000000011000031203&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/5000000011000031206/1.m3u8?channel-id=bestzb&Contentid=5000000011000031206&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000002116/1.m3u8?channel-id=wasusyt&Contentid=6000000001000002116&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000004134/1.m3u8?channel-id=wasusyt&Contentid=6000000001000004134&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000009186/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009186&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000009954/1.m3u8?channel-id=wasusyt&Contentid=6000000001000009954&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000014861/1.m3u8?channel-id=wasusyt&Contentid=6000000001000014861&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000015436/1.m3u8?channel-id=wasusyt&Contentid=6000000001000015436&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000016510/1.m3u8?channel-id=wasusyt&Contentid=6000000001000016510&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000018044/1.m3u8?channel-id=wasusyt&Contentid=6000000001000018044&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000001000031076/1.m3u8?channel-id=wasusyt&Contentid=6000000001000031076&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000002000003382/1.m3u8?channel-id=wasusyt&Contentid=6000000002000003382&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000002000010046/1.m3u8?channel-id=wasusyt&Contentid=6000000002000010046&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000002000032052/1.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000002000032344/1.m3u8?channel-id=wasusyt&Contentid=6000000002000032344&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000006000080630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000080630&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000006000230630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000230630&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000006000240630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000240630&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000006000280630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000280630&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/6000000006000290630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000290630&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/7114647837765104058/1.m3u8?channel-id=hnbblive&Contentid=7114647837765104058&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/7745129417417101820/1.m3u8?channel-id=hnbblive&Contentid=7745129417417101820&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/7851974109718180595/1.m3u8?channel-id=bestzb&Contentid=7851974109718180595&livemode=1&stbId=3	http403
+http://gslbserv.itv.cmvideo.cn/9001547084732463424/1.m3u8?channel-id=bestzb&Contentid=9001547084732463424&livemode=1&stbId=3	http403
+http://guangshui.live.tempsource.cjyun.org/videotmp/s10146-GSXW.m3u8	http503
+http://haian-tv-hls.cm.jstv.com/haian-tv/haaxwzh.m3u8	http404
 http://hbbz.chinashadt.com:2036/live/stream:bzgg.stream/playlist.m3u8	http0
-http://hefeng.live.tempsource.cjyun.org/videotmp/s10100-hftv.m3u8	http0
+http://hefeng.live.tempsource.cjyun.org/videotmp/s10100-hftv.m3u8	http503
 http://hls.jingchangkan.tv/jingchangkan/156722438_0HaM/index.m3u8	http0
-http://hls.nntv.cn/nnlive/NNTV_METRO_A.m3u8	http0
+http://hls.nntv.cn/nnlive/NNTV_METRO_A.m3u8	seg0
 http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8	seg0
 http://hls.nntv.cn/nnlive/NNTV_PUB_A.m3u8	seg0
 http://hls.nntv.cn/nnlive/NNTV_VOD_A.m3u8	seg0
 http://hplayer1.juyun.tv/camera/116587130.m3u8	seg0
 http://hplayer1.juyun.tv/camera/133635181.m3u8	seg0
-http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/huaiyinf.m3u8	http404
-http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/hyys.m3u8	http502
+http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/huaiyinf.m3u8	http502
+http://huaiyin-tv-hls.cm.jstv.com/huaiyin-tv/hyys.m3u8	http404
 http://hw-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8	http0
 http://hw-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8	http0
 http://hw-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8	http0
@@ -461,8 +461,8 @@ http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8	http0
 http://ivi.bupt.edu.cn/hls/btv1.m3u8	http0
 http://ivi.bupt.edu.cn/hls/btv5.m3u8	http0
 http://ivi.bupt.edu.cn/hls/btv8.m3u8	http0
-http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwly.m3u8	http502
-http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwxw.m3u8	http404
+http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwly.m3u8	http404
+http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwxw.m3u8	http502
 http://jzlive.jztvnews.com:90/live/jzgg.m3u8	http0
 http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?	seg0
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8	seg0
@@ -606,7 +606,7 @@ http://live.xtgdw.cn:1935/live/xtzh/playlist.m3u8	http0
 http://live.ybtvyun.com/video/s10006-1c8f0ebfee9f/index.m3u8	http0
 http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8	http0
 http://live.ybtvyun.com/video/s10006-9ccd00054351/index.m3u8	http0
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8	seg0
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8	http0
 http://live.zzyxxw.com:85/live/xwzh.m3u8	seg0
 http://live1.gatv.com.cn:85/live/GGPD.m3u8	seg0
 http://live1.gatv.com.cn:85/live/XWZH.m3u8	seg0
@@ -623,7 +623,7 @@ http://livealone302.iqilu.com/iqilu/yspd.m3u8	http403
 http://livealone302.iqilu.com/iqilu/zypd.m3u8	http403
 http://livear.cgtn.com/1000a/prog_index.m3u8	http0
 http://livejs1.newsjs.net/jspd/playlist.m3u8	http0
-http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=	http404
+http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=	seg0
 http://livepull-tcyzb.sztv.com.cn/live/dushi01.m3u8	http404
 http://lives.jnnews.tv/video/s10001-JNTV-1/index.m3u8	http0
 http://lives.jnnews.tv/video/s10001-SDTV/index.m3u8	http0
@@ -684,7 +684,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GR7E6CW6C7XSQL3R36FTRRWW
 http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8	http0
 http://sihong-tv-hls.cm.jstv.com/sihong-tv/sihongxinwenzonghe.m3u8	http404
 http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzh.m3u8	http502
-http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzx.m3u8	http404
+http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzx.m3u8	http502
 http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829325295495.m3u8	http0
 http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829349154529.m3u8	http0
 http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829358013848.m3u8	http0
@@ -704,7 +704,7 @@ http://stream.thmz.com/wxtv1/playlist.m3u8?_upt=261256421701502153	seg0
 http://stream.thmz.com/wxtv2/playlist.m3u8?_upt=d622d9e21701508679	seg0
 http://stream.thmz.com/wxtv3/playlist.m3u8?_upt=a295409f1701502125	seg0
 http://stream.thmz.com/wxtv4/playlist.m3u8?_upt=55be11481701504587	seg0
-http://stream.thmz.com/wxtv5/playlist.m3u8?_upt=dd9724531701502114	http0
+http://stream.thmz.com/wxtv5/playlist.m3u8?_upt=dd9724531701502114	seg0
 http://stream.zztvzd.com/3/sd/live.m3u8	http0
 http://stream1.jlntv.cn/dbxq/playlist.m3u8	http0
 http://stream1.jlntv.cn/dspd/playlist.m3u8	http0
@@ -714,9 +714,9 @@ http://stream1.jlntv.cn/jygw/playlist.m3u8	http0
 http://stream1.jlntv.cn/shpd/playlist.m3u8	http0
 http://stream1.jlntv.cn/xcpd/playlist.m3u8	http0
 http://stream1.jlntv.cn/yspd/playlist.m3u8	http0
-http://stream1.mytaizhou.net/jjsh/playlist.m3u8	http0
-http://stream1.mytaizhou.net/xwzh/playlist.m3u8?_upt=61cec7f51701567130	http0
-http://stream1.mytaizhou.net/ysyl/playlist.m3u8?_upt=9a31be2c1701567132	http0
+http://stream1.mytaizhou.net/jjsh/playlist.m3u8	http404
+http://stream1.mytaizhou.net/xwzh/playlist.m3u8?_upt=61cec7f51701567130	http404
+http://stream1.mytaizhou.net/ysyl/playlist.m3u8?_upt=9a31be2c1701567132	http404
 http://stream2.xiancity.cn/xatv1/playlist.m3u8	http0
 http://stream2.xiancity.cn/xatv2/playlist.m3u8	http0
 http://stream2.xiancity.cn/xatv3/playlist.m3u8	http0
@@ -724,28 +724,28 @@ http://stream2.xiancity.cn/xatv4/playlist.m3u8	http0
 http://stream2.xiancity.cn/xatv5/playlist.m3u8	http0
 http://stream2.xiancity.cn/xatv6/playlist.m3u8	http0
 http://stream4.liveyun.hoge.cn/ch01/sd/live.m3u8	http0
-http://suining-tv-hls.cm.jstv.com:80/suining-tv/suiningzh.m3u8	http0
-http://suining-tv-hls.cm.jstv.com/suining-tv/suiningsh.m3u8	http0
-http://suining-tv-hls.cm.jstv.com/suining-tv/suiningys.m3u8	http0
+http://suining-tv-hls.cm.jstv.com:80/suining-tv/suiningzh.m3u8	http502
+http://suining-tv-hls.cm.jstv.com/suining-tv/suiningsh.m3u8	http502
+http://suining-tv-hls.cm.jstv.com/suining-tv/suiningys.m3u8	http502
 http://tencentplay.gztv.com/live/fazhi.m3u8?txSecret=3e84cd8eba844b5dc2150612295c7a52&txTime=18d578f4493	http0
-http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4	http0
+http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4	seg0
 http://tencentplay.gztv.com/live/yingshi.m3u8?txSecret=1bd3a1082ab5b89f48c1bff9a3760da4&txTime=18d57929bd4	http0
-http://tmpstream.hyrtv.cn/hygg/sd/live.m3u8	http0
-http://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8	http0
+http://tmpstream.hyrtv.cn/hygg/sd/live.m3u8	http404
+http://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8	http404
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8	http0
 http://tvlive.ynradio.com/live/yunnandushi/chunks.m3u8	http0
 http://tvlive.ynradio.com/live/yunnangonggong/chunks.m3u8	http0
 http://tvlive.ynradio.com/live/yunnanguoji/chunks.m3u8	http0
 http://tvlive.ynradio.com/live/yunnanshaoer/chunks.m3u8	http0
 http://tvlive.ynradio.com/live/yunnanyule/chunks.m3u8	http0
-http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8	http0
-http://tvpull.dxhmt.cn:9081/tv/10327-1.m3u8	http0
-http://tvpull.dxhmt.cn:9081/tv/10482-2.m3u8	http0
-http://tvpull.dxhmt.cn/tv/10323-1.m3u8	http0
-http://tylive.kan0512.com/norecord/norecord_csztv1.m3u8	http0
-http://tylive.kan0512.com/norecord/norecord_csztv2.m3u8	http0
-http://tylive.kan0512.com/norecord/norecord_csztv3.m3u8	http0
-http://tylive.kan0512.com/norecord/norecord_csztv5.m3u8	http0
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8	seg0
+http://tvpull.dxhmt.cn:9081/tv/10327-1.m3u8	http404
+http://tvpull.dxhmt.cn:9081/tv/10482-2.m3u8	http404
+http://tvpull.dxhmt.cn/tv/10323-1.m3u8	http404
+http://tylive.kan0512.com/norecord/norecord_csztv1.m3u8	http404
+http://tylive.kan0512.com/norecord/norecord_csztv2.m3u8	http404
+http://tylive.kan0512.com/norecord/norecord_csztv3.m3u8	http404
+http://tylive.kan0512.com/norecord/norecord_csztv5.m3u8	http404
 http://uni6rtmp.tulix.tv:1935/vbstv/vbsabr.smil/chunklist_w1847269952_b204800.m3u8	http0
 http://uni6rtmp.tulix.tv:1935/vbstv/vbsabr.smil/chunklist_w439903609_b1228800.m3u8	http0
 http://v2h.jdshipin.com/enew/enew.stream/chunklist.m3u8	http0
