@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T20:00:00.608Z",
+  "updated": "2026-12-08T20:50:00.196Z",
   "rule": "list: 只出主线一条；backup: 备线池，单台≤3；标记只代表华为云测过且通过",
   "counts": {
     "央视台": 17,
@@ -26,7 +26,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -45,7 +45,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -63,7 +63,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -81,7 +81,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -98,7 +98,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -115,7 +115,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -133,7 +133,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -151,7 +151,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -169,7 +169,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -186,7 +186,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -207,7 +207,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -226,7 +226,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -246,7 +246,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -266,7 +266,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -284,7 +284,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -301,7 +301,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -316,7 +316,7 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "〔待补〕"
     },
     {
@@ -331,7 +331,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": null
     },
     {
@@ -348,7 +348,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -365,7 +365,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -380,7 +380,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-05T20:50:00.200Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": null
     },
     {
@@ -395,7 +395,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "华为云顶上｜待补"
     },
     {
@@ -413,7 +413,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -447,7 +447,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -465,7 +465,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -482,7 +482,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -499,7 +499,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -516,7 +516,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -564,7 +564,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -632,7 +632,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "实测改判"
     },
     {
@@ -667,7 +667,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "华为云顶上"
     },
     {
@@ -727,7 +727,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "〔待补〕"
     },
     {
@@ -759,7 +759,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -776,7 +776,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": ""
     },
     {
@@ -841,7 +841,7 @@
       "cloud": "ok",
       "must": false,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "华为云顶上",
       "failCount": 1
     },
@@ -856,7 +856,7 @@
       "cloud": "fail",
       "must": false,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "本次未通过，保留观察 1/3｜待补",
       "failCount": 1
     },
@@ -874,7 +874,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": null
     },
     {
@@ -889,7 +889,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": null
     },
     {
@@ -965,7 +965,7 @@
       "cloud": "ok",
       "must": false,
       "lastLocal": "",
-      "lastCloud": "2026-12-05T20:50:00.200Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "本次未通过，保留观察 1/3",
       "failCount": 1
     },
@@ -1025,7 +1025,7 @@
       "cloud": "fail",
       "must": false,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "本次未通过，保留观察 1/3｜待补",
       "failCount": 1
     },
@@ -1041,7 +1041,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "〔待补〕"
     },
     {
@@ -1217,7 +1217,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "云端顶上"
     },
     {
@@ -1235,7 +1235,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "少儿"
     },
     {
@@ -1253,7 +1253,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "少儿"
     },
     {
@@ -1268,7 +1268,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "云端顶上"
     },
     {
@@ -1283,7 +1283,7 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastCloud": "2026-12-08T20:00:00.608Z",
+      "lastCloud": "2026-12-08T20:50:00.196Z",
       "note": "戏曲·签名会过期"
     }
   ]
