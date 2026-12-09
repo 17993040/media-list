@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T20:50:00.196Z",
+  "updated": "2026-12-09T20:00:00.201Z",
   "groups": [
     {
-      "key": "p:/yyv{n}/{n}/{n}/FCmY{n}qFQr{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/{n}FcWWZCYiu{n}/video/index.m{n}u{n}",
       "keep": {
         "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
         "name": "cj.yayazy.net",
@@ -24,7 +24,7 @@
       "name": "sdzyapi.com",
       "mirrorOf": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "mirrorName": "cj.yayazy.net",
-      "key": "p:/yyv{n}/{n}/{n}/FCmY{n}qFQr{n}/video/index.m{n}u{n}"
+      "key": "p:/yyv{n}/{n}/{n}/{n}FcWWZCYiu{n}/video/index.m{n}u{n}"
     }
   ]
 }
