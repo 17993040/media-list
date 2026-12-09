@@ -9,13 +9,13 @@
       "isAdult": false
     },
     {
-      "name": "slapibf",
-      "url": "https://slapibf.com/api.php/provide/vod/at/json",
+      "name": "www.mdzyapi.com",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "www.mdzyapi.com",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+      "name": "slapibf",
+      "url": "https://slapibf.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -66,6 +66,11 @@
     {
       "name": "iqiyizyapi.com",
       "url": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.ddapi.cc",
+      "url": "https://api.ddapi.cc/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
