@@ -19,6 +19,11 @@
       "isAdult": false
     },
     {
+      "name": "sdzyapi.com",
+      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "isAdult": false
+    },
+    {
       "name": "155api.com",
       "url": "https://155api.com/api.php/provide/vod/at/json",
       "isAdult": false
@@ -61,11 +66,6 @@
     {
       "name": "iqiyizyapi.com",
       "url": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "sdzyapi.com",
-      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
       "isAdult": false
     }
   ],
