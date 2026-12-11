@@ -4,23 +4,23 @@
   "exportedAt": 0,
   "sources": [
     {
-      "name": "建安采集",
-      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "name": "www.mdzyapi.com",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "api.apibdzy.com",
-      "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "aosikazy.com",
+      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
       "name": "slapibf.com",
       "url": "https://slapibf.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "sdzyapi.com",
-      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
       "isAdult": false
     },
     {
@@ -34,8 +34,8 @@
       "isAdult": false
     },
     {
-      "name": "ckzy.me",
-      "url": "https://ckzy.me/api.php/provide/vod/at/json",
+      "name": "api.ddapi.cc",
+      "url": "https://api.ddapi.cc/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -44,28 +44,18 @@
       "isAdult": false
     },
     {
-      "name": "cj.yayazy.net",
-      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "name": "建安采集",
+      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "api.ddapi.cc",
-      "url": "https://api.ddapi.cc/api.php/provide/vod/at/json",
+      "name": "api.apibdzy.com",
+      "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
       "isAdult": false
     },
     {
-      "name": "www.mdzyapi.com",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "aosikazy.com",
-      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "api.niuniuzy.me",
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "ckzy.me",
+      "url": "https://ckzy.me/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
