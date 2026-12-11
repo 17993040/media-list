@@ -1,9 +1,17 @@
 #EXTM3U
-#EXTINF:-1 group-title="央视台",CCTV-5（备用）
-http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="央视台",CCTV-15（备用）
-http://120.40.39.246:352/newlive/live/hls/16/live.m3u8
-#EXTINF:-1 group-title="央视台",CCTV-11（备用）
-http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="央视台",CCTV-12（备用）
-http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视台",CCTV-17（备用）
+http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视台",CCTV-3（备用）
+http://222.223.41.27:8888/hls/3/index.m3u8
+#EXTINF:-1 group-title="卫视频道",吉林卫视（备用）
+http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视（备用）
+http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 group-title="卫视频道",河南卫视（备用）
+http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="卫视频道",西藏卫视（备用）
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="港澳台",台视新闻（备用）
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="港澳台",民视新闻台（备用）
+http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
