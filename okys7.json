@@ -32,16 +32,6 @@
       "ext": ""
     },
     {
-      "key": "sdzyap",
-      "name": "sdzyapi.com",
-      "type": 1,
-      "api": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "fhapi9",
       "name": "fhapi9.com",
       "type": 1,
@@ -116,16 +106,6 @@
       "name": "aosikazy.com",
       "type": 1,
       "api": "https://aosikazy.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "apiniu",
-      "name": "api.niuniuzy.me",
-      "type": 1,
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
