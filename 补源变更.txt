@@ -1,37 +1,45 @@
-﻿【本次补源报告】2026-12-11 19:03（北京时间）
-直播总数：97   （上轮 390）
-新增直播：0 条（新源 0 / 复活 0）    删除直播：0 条    换线：0 台    备用：74 条
-深测：国内分片深测通过 0 条    候选池未入库 0 条    网页版二合一 20 台
-对账：97 = 上轮 390 + 新增 0 - 删除 0 应为 390，实际差 -293 条（底稿与上轮不完全一致）
-国内判定：华为云结果已过期（上海(16h)、北京(111.7h)），本轮不用
-点播源：共 17 个    新增 0 个    剔除 0 个
+﻿【本次补源报告】2026-12-12 05:01（北京时间）
+直播总数：82   （上轮 97）
+新增直播：1 条（新源 1 / 复活 0）    删除直播：0 条    换线：4 台    备用：86 条
+深测：国内分片深测通过 10 条    候选池未入库 153 条    网页版二合一 22 台
+对账：82 = 上轮 97 + 新增 1 - 删除 0 应为 98，实际差 -16 条（底稿与上轮不完全一致）
+国内判定：多区投票（上海，最新 03:00）任一区通过 10 条 / 三区都判死 883 条 / 家宽源不判死 0 条
+候选池：153 条（本轮没测到，未入库；下一轮国内复检通过后才进）
+点播源：共 14 个    新增 3 个    剔除 6 个
 
-一、新增的直播频道（新源 0 条 + 复活 0 条）
-  （无）
+一、新增的直播频道（新源 1 条 + 复活 0 条）
+  1. 黑龙卫视   http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8
 
 二、删除的直播频道（两轮测活都不通）
   （无）
 
 三、新增的点播源
-  （无）
+  + FH采集  http://fhapi9.com/api.php/provide/vod
+  + 虎牙资源  https://www.huyaapi.com/api.php/provide/vod
+  + 红牛资源二  https://www.hongniuzy3.com/api.php/provide/vod
 
 四、剔除的点播源（ac=list 不通）
-  （无）
+  - 天涯资源   http://tyyszy.com/api.php/provide/vod/at/json
+  - 海外资源   https://api.haiwaiapi.com/api.php/provide/vod/at/json
+  - 天空资源   https://api.tiankongapi.com/api.php/provide/vod/at/json
+  - 快车资源   https://caiji.kuaichezy.com/api.php/provide/vod/at/json
+  - 卧龙资源   https://collect.wolongzyw.com/api.php/provide/vod/at/json
+  - 索尼资源   https://suoniapi.com/api.php/provide/vod/at/json
 
 五、分组
-  央视台 2 / 卫视频道 20 / 港澳台 9 / 湖北台 0 / 其他频道 66
+  央视台 24 / 卫视频道 39 / 港澳台 14 / 湖北台 4 / 其他频道 1
 
 六、订阅链接
 
 【LibreTV 数据源订阅（GitHub·点播+直播二合一）】
   加速（ghproxy）：https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/libretv-sub3.json
   直链（raw）：https://raw.githubusercontent.com/17993040/media-list/main/libretv-sub3.json
-  （内含 17 个点播源 + 97 频道/6 组直播源，LibreTV 网页版/桌面版导入这一条即可）
+  （内含 14 个点播源 + 82 频道/6 组直播源，LibreTV 网页版/桌面版导入这一条即可）
 
 【OK影视（GitHub·okys7）】
   加速（ghproxy）：https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/okys7.json
   直链（raw）：https://raw.githubusercontent.com/17993040/media-list/main/okys7.json
-  （内含 17 个点播接口 + 直播源，OK影视里填这一条即可）
+  （内含 14 个点播接口 + 直播源，OK影视里填这一条即可）
 
 【客户端刷新提示（重要）】
   桌面版 D:\LibreTV —— 订阅优先级最高，GitHub 推完它也不会自动变：
