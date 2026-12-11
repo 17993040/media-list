@@ -1,6 +1,6 @@
 # probe-queue 华为云测活队列：库里全部线路 + 本轮新候选
-# ts=2026-12-11 19:03:51 +0800
-# total=1134
+# ts=2026-12-12 05:00:51 +0800
+# total=1144
 http://0.0.0.0:1/void.m3u8
 http://1.24.190.98:10080/hls/39/index.m3u8
 http://1.24.39.180:9003/hls/3/index.m3u8
@@ -183,7 +183,7 @@ http://113.83.248.220:4200/udp/239.253.43.34:5146
 http://113.83.248.220:4200/udp/239.77.0.250:5146
 http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-http://113.96.132.25/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=5aaad164c70612563aabcc91e7683497&wsTime=1796997985&wsSession=b426b3b83725a1a2e94ac75a-179698358605384&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647829026346
+http://113.96.132.25/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=738f06b4d886a1e2d71a128eb4a1cf3c&wsTime=1797033983&wsSession=b426b3b83725a1a2e94ac75a-179701958434920&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647829026346
 http://116.1.184.56:8181/tsfile/live/1087_1.m3u8
 http://116.1.184.56:8181/tsfile/live/1089_1.m3u8
 http://116.199.5.52:8114/00000000/index.m3u8?&Fsv_ctype=LIVES&Fsv_otype=1&FvSeid=5abd1660af1babb4&Fsv_filetype=1&Fsv_ctype=LIVES&Fsv_cid=0&Fsv_chan_hls_se_idx=188&Fsv_rate_id=1&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Provider_id=&Pcontent_id=&Fsv_CMSID=&Fsv_otype=1
@@ -235,8 +235,22 @@ http://120.40.39.246:352/newlive/live/hls/16/live.m3u8
 http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
 http://120.40.39.246:352/newlive/live/hls/8/live.m3u8
 http://120.70.60.179:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.76.248.139/live/bfgd/4200000070.m3u8
+http://120.76.248.139/live/bfgd/4200000073.m3u8
+http://120.76.248.139/live/bfgd/4200000075.m3u8
+http://120.76.248.139/live/bfgd/4200000076.m3u8
+http://120.76.248.139/live/bfgd/4200000077.m3u8
+http://120.76.248.139/live/bfgd/4200000108.m3u8
 http://120.76.248.139/live/bfgd/4200000110.m3u8
+http://120.76.248.139/live/bfgd/4200000113.m3u8
+http://120.76.248.139/live/bfgd/4200000119.m3u8
+http://120.76.248.139/live/bfgd/4200000122.m3u8
+http://120.76.248.139/live/bfgd/4200000147.m3u8
+http://120.76.248.139/live/bfgd/4200000168.m3u8
+http://120.76.248.139/live/bfgd/4200000229.m3u8
+http://120.76.248.139/live/bfgd/4200000282.m3u8
 http://120.76.248.139/live/bfgd/4200000473.m3u8
+http://120.76.248.139/live/bfgd/4200000610.m3u8
 http://123.113.187.204:8000/udp/239.3.1.118:8000
 http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 http://123.146.162.24:8013/tslslive/noEX9SG/hls/live_sd.m3u8
@@ -249,7 +263,6 @@ http://123.160.173.129:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 http://123.160.173.129:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -332,7 +345,6 @@ http://183.207.249.7/PLTV/3/224/3221225949/index.m3u8
 http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
 http://190.2.133.47:8278/streams/d/Inews/playlist.m3u8
 http://192.151.150.154/live/cctv8k.m3u8
-http://192.151.150.154/live/gswshd.m3u8
 http://192.151.150.154/live/ssws.m3u8
 http://198.16.106.62:8278/streams/d/asiafood_zero/playlist.m3u8
 http://198.16.106.62:8278/streams/d/bbclifestyle_zero/playlist.m3u8
@@ -516,7 +528,6 @@ http://93.190.139.35:8278/streams/d/bbc1_antik/playlist.m3u8
 http://93.190.139.35:8278/streams/d/bbc2_antik/playlist.m3u8
 http://93.190.139.35:8278/streams/d/bbcworldnews_antik/playlist.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
-http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
 http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
@@ -588,7 +599,6 @@ http://gslbserv.itv.cmvideo.cn/5000000002000029972/1.m3u8?channel-id=bestzb&Cont
 http://gslbserv.itv.cmvideo.cn/5000000004000007275/1.m3u8?channel-id=bestzb&Contentid=5000000004000007275&livemode=1&stbId=3
 http://gslbserv.itv.cmvideo.cn/5000000004000010282/1.m3u8?channel-id=bestzb&Contentid=5000000004000010282&livemode=1&stbId=3
 http://gslbserv.itv.cmvideo.cn/5000000004000014098/1.m3u8?channel-id=bestzb&Contentid=5000000004000014098&livemode=1&stbId=3
-http://gslbserv.itv.cmvideo.cn/5000000006000040016/1.m3u8?channel-id=bestzb&Contentid=5000000006000040016&livemode=1&stbId=3
 http://gslbserv.itv.cmvideo.cn/5000000007000010001/1.m3u8?channel-id=bestzb&Contentid=5000000007000010001&livemode=1&stbId=3
 http://gslbserv.itv.cmvideo.cn/5000000010000018926/1.m3u8?channel-id=bestzb&Contentid=5000000010000018926&livemode=1&stbId=3
 http://gslbserv.itv.cmvideo.cn/5000000010000030951/1.m3u8?channel-id=bestzb&Contentid=5000000010000030951&livemode=1&stbId=3
@@ -785,7 +795,7 @@ http://lives.jnnews.tv/video/s10001-JNTV-1/index.m3u8
 http://lives.jnnews.tv/video/s10001-SDTV/index.m3u8
 http://liveshowbak2.kan0512.com/ksz-norecord/csztv4k_4k.m3u8
 http://livetv.wqwqwq.sbs/itv/5000000010000018926.m3u8?cdn=bestzb
-http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
+http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8
 http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd
 http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-p.m3u8
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
@@ -797,13 +807,13 @@ http://nlive.zjkgdcs.com:8091/live/zjktv2.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8
 http://palive.patv123.com:8091/live/xwpd_800K.m3u8
 http://peixian-tv-hls.cm.jstv.com/peixian-tv/pxzh.m3u8
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzAxMjA2MSZ1dWlkPTUwYWFiODc1YzVmODRhMDRhMmZiMGU5YmM5NzUxZTkyJnM9ZmM1OGVlNmYyNWQwNGQ1NjYxMGNmZDY1ZWU5MDEzYjYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDEyMDA0JnV1aWQ9M2M0ZmQ0NTFhYWRiNDJlNjlkZjYwODM4NmQ3OTgxMzMmcz01ZDE1ZGViNDgzOTQ0OTQ1NDMyM2Q5NTE1MjE0YmY1ZSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDEyMDEyJnV1aWQ9ZDFiODI3MDg4Zjk0NDdjMTkzZWRhZDU0MjEzMzZmMDImcz01YjM4NjdhOWY4ZmNhY2E3NDQ4ZDk2NjM0NDQ4ZjEzMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDEyMDI5JnV1aWQ9MDkyZDUwMjcxZDgyNGI4MTkyZTgyYmI0ZWY1MThhOGImcz1iZDNkMjkzMjFkZjE5NWJhZDc4MDYwNDdiMjQyNmRmYSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDEyMDIxJnV1aWQ9YTA1M2Y1Y2Q4NmZkNDgyNGE0ZTYyNTFjNTJjMWMwY2Imcz1kM2Q5OGMxMTI1NWRhMjJlZjk3NjJlZmI1NGJmNDI1MSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDEyMDUzJnV1aWQ9MjEyNWZlYzUwMDg4NDI2NzllMDI0MjQ0NTA2MDRhYjEmcz1lZjYzZWQwNWNhMDYyNzY2Y2JiYTg4ZGMxMDZmM2M4ZSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzAxMjA2OSZ1dWlkPWY4OWM3NDdiN2YwMzRhZTViZWJmOTczYzIyNmVkNmUwJnM9MjJjMjA1MjEwYzBlMGYxNDE1NWQwMjljMWU4MjcxZmEmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzA0ODA2MiZ1dWlkPWQ5YTdjYzU5NDM2NjQzMDY4YWJkMGQ0OWM3OGM4YzY2JnM9NDdhMjAxZTMzY2RlOTFiYjc0MDQ4N2Q0NmZlNzhiMDAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDQ4MDcwJnV1aWQ9MGEwNDA1YTExZmVmNGEzOGE2YTBjNjk0ZDZjZGIyYTgmcz05M2U2MTc1NGEwNzgxMzNkN2VlOGI3NDhkZTZiYmU1ZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDQ4MDEzJnV1aWQ9MGJlMTk3ZDJiZWQzNDQ3NThlZTc1OGZlNWU5Yjc3YWEmcz1mZjlmY2FjOWQwMTM0ZTgwNDQxNDZiMmU0ZWFmYTQ2MSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MDQ4MDU0JnV1aWQ9Zjc2MzRlOGM3NmU1NGRjNDlkZTdmYWUwYTJhZmMwMGMmcz1kNGM1Y2UwY2UzODllODk0YWUxM2FmZjI2MjE2YmM1YyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
+http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTcwNDgwMjkmdXVpZD0wMmE2ODcwOTUxMjI0OWQxYjBjODgwNDQ0MzAyNTk4NSZzPTNlYWM5Yzg3ZWQxZjQzNjhhNmM3MDEyMjZjZGVkZDI5JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNJSMPP360.m3u8
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzA0ODAwNCZ1dWlkPTYwNDZkYjM2OTk2MDQ3ZTg4Yjk4YTFhNzg1ZjM0MDM3JnM9OThiZDQxZDNkZGJmZGU0ZjUzNGJkZDdkMDcyYzcwZTMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzA0ODAyMSZ1dWlkPTg0ODQyNmJjMWM3ZDQwOGJiYWUzMWRkYTllY2E4ZTY0JnM9NWUxZWFmNGJmODk1YmUxOGMxYTJmMGMwYjcyOTQyMDMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8
 http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 http://pluslive.zunyifb.com/dspd/playlist.m3u8?_upt=8b3883701701518254
 http://pluslive.zunyifb.com/ggpd/playlist.m3u8?_upt=ca78b9ef1701518262
