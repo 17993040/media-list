@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:50:00.173Z",
+  "updated": "2026-12-11T20:00:00.609Z",
   "note": "点播候选采集站池。云端每轮实测：测通即进（match 命中现有站名则视为换域名修复，否则追加新站）；连续多轮不通则停用。",
   "candidates": [
     {
@@ -40,7 +40,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-10T20:00:00.363Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -82,7 +82,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T09:01:45.624Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -113,6 +113,20 @@
       "lastCheck": "2026-12-03T20:00:00.210Z",
       "lastStage": "m3u8-dead:ts1-no-sync",
       "lastOk": false
+    },
+    {
+      "name": "api.apibdzy.com",
+      "key": "apiapi",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
+      "match": "",
+      "from": "ghsearch",
+      "seen": 11,
+      "failStreak": 0,
+      "cluster": "",
+      "mirrorOf": "",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
+      "lastStage": "m3u8-alive",
+      "lastOk": true
     },
     {
       "name": "suoniapi.com",
@@ -166,7 +180,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T09:01:45.624Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -180,7 +194,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T09:01:45.624Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -292,7 +306,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-02T20:00:00.189Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -306,7 +320,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-10T20:50:00.173Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -320,7 +334,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-09T20:00:00.201Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -418,7 +432,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T20:50:00.411Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -612,7 +626,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-11-30T20:50:00.411Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -626,7 +640,21 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-10T20:50:00.173Z",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
+      "lastStage": "m3u8-alive",
+      "lastOk": true
+    },
+    {
+      "name": "slapibf.com",
+      "key": "slapib",
+      "api": "https://slapibf.com/api.php/provide/vod/at/json",
+      "match": "",
+      "from": "ghsearch",
+      "seen": 5,
+      "failStreak": 0,
+      "cluster": "",
+      "mirrorOf": "",
+      "lastCheck": "2026-12-11T20:00:00.609Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -813,36 +841,32 @@
       "lastOk": false
     },
     {
-      "name": "naixxzy.com",
-      "key": "naixxz",
-      "api": "https://naixxzy.com/api.php/provide/vod/at/json",
+      "name": "FH采集",
+      "key": "fhapi9",
+      "api": "http://fhapi9.com/api.php/provide/vod",
       "match": "",
-      "from": "ghsearch",
-      "seen": 5,
-      "failStreak": 3,
-      "cluster": "",
-      "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
-      "lastStage": "http",
-      "lastOk": false
+      "from": "mirror",
+      "seen": 0,
+      "failStreak": 0,
+      "mirrorOf": "http://fhapi9.com/api.php/provide/vod/at/json",
+      "mirrorName": "fhapi9.com",
+      "cluster": "p:/{n}/ZoWZ{n}k/index.m{n}u{n}"
     },
     {
-      "name": "a.uezy.pw",
-      "key": "auezyp",
-      "api": "https://a.uezy.pw/api.php/provide/vod/at/json",
+      "name": "最大资源",
+      "key": "apizui",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "match": "",
-      "from": "ghsearch",
-      "seen": 5,
-      "failStreak": 3,
-      "cluster": "",
-      "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
-      "lastStage": "http",
-      "lastOk": false
+      "from": "mirror",
+      "seen": 0,
+      "failStreak": 0,
+      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "mirrorName": "sdzyapi.com",
+      "cluster": "p:/yyv{n}/{n}/{n}/gar{n}UJrvRj{n}/video/index.m{n}u{n}"
     }
   ],
   "_diag": {
-    "updated": "2026-12-10T20:50:00.173Z",
+    "updated": "2026-12-11T20:00:00.609Z",
     "ghSearch": {
       "status": 200,
       "hits": 30,
