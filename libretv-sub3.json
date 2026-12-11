@@ -1,26 +1,46 @@
 {
-  "name": "陈焕龙 影音源总包 v6（4 源 · 真搜索实测可用）",
+  "name": "陈焕龙 影音源总包 v7（8 源 · 真搜索实测可用）",
   "version": 2,
   "exportedAt": 0,
   "sources": [
     {
       "name": "建安采集",
-      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
+      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "非凡资源",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "360资源",
-      "url": "https://360zy.com/api.php/provide/vod/at/json",
+      "name": "FH采集",
+      "url": "http://fhapi9.com/api.php/provide/vod",
       "isAdult": false
     },
     {
       "name": "虎牙资源",
-      "url": "https://www.huyaapi.com/api.php/provide/vod/at/json",
+      "url": "https://www.huyaapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "红牛资源二",
+      "url": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/provide/vod",
       "isAdult": false
     }
   ],
