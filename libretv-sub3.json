@@ -1,5 +1,5 @@
 {
-  "name": "陈焕龙 影音源总包 v5（6 组 97 频道 · 逐条测活）",
+  "name": "陈焕龙 影音源总包 v6（4 源 · 真搜索实测可用）",
   "version": 2,
   "exportedAt": 0,
   "sources": [
@@ -9,18 +9,8 @@
       "isAdult": false
     },
     {
-      "name": "电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
       "name": "非凡资源",
-      "url": "http://cj.ffzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "天涯资源",
-      "url": "http://tyyszy.com/api.php/provide/vod/at/json",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -29,58 +19,8 @@
       "isAdult": false
     },
     {
-      "name": "光速资源",
-      "url": "https://api.guangsuapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "海外资源",
-      "url": "https://api.haiwaiapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "天空资源",
-      "url": "https://api.tiankongapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "快车资源",
-      "url": "https://caiji.kuaichezy.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "量子资源",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "卧龙资源",
-      "url": "https://collect.wolongzyw.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "极速资源",
-      "url": "https://jszyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "红牛资源",
-      "url": "https://www.hongniuzy2.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
