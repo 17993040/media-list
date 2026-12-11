@@ -142,16 +142,6 @@
       "ext": ""
     },
     {
-      "key": "snzy",
-      "name": "索尼资源",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "hnzy",
       "name": "红牛资源",
       "type": 1,
