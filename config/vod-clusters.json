@@ -1,53 +1,41 @@
 {
-  "updated": "2026-12-11T20:00:00.609Z",
+  "updated": "2026-12-11T20:50:00.274Z",
   "groups": [
     {
-      "key": "p:/{n}/ZoWZ{n}k/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/cSEnufri{n}/video/index.m{n}u{n}",
       "keep": {
-        "url": "http://fhapi9.com/api.php/provide/vod/at/json",
-        "name": "fhapi9.com",
-        "score": 13642,
-        "res": "1280x720",
-        "bw": 1500000
-      },
-      "mirrors": [
-        {
-          "url": "http://fhapi9.com/api.php/provide/vod",
-          "name": "FH采集"
-        }
-      ]
-    },
-    {
-      "key": "p:/yyv{n}/{n}/{n}/gar{n}UJrvRj{n}/video/index.m{n}u{n}",
-      "keep": {
-        "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-        "name": "sdzyapi.com",
-        "score": 15735,
+        "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+        "name": "cj.yayazy.net",
+        "score": 15752,
         "res": "1920x1080",
         "bw": 404
       },
       "mirrors": [
         {
-          "url": "https://api.zuidapi.com/api.php/provide/vod",
-          "name": "最大资源"
+          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+          "name": "sdzyapi.com"
+        },
+        {
+          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+          "name": "api.niuniuzy.me"
         }
       ]
     }
   ],
   "mirrors": [
     {
-      "url": "http://fhapi9.com/api.php/provide/vod",
-      "name": "FH采集",
-      "mirrorOf": "http://fhapi9.com/api.php/provide/vod/at/json",
-      "mirrorName": "fhapi9.com",
-      "key": "p:/{n}/ZoWZ{n}k/index.m{n}u{n}"
+      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "name": "sdzyapi.com",
+      "mirrorOf": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "mirrorName": "cj.yayazy.net",
+      "key": "p:/yyv{n}/{n}/{n}/cSEnufri{n}/video/index.m{n}u{n}"
     },
     {
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
-      "name": "最大资源",
-      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "mirrorName": "sdzyapi.com",
-      "key": "p:/yyv{n}/{n}/{n}/gar{n}UJrvRj{n}/video/index.m{n}u{n}"
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "api.niuniuzy.me",
+      "mirrorOf": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "mirrorName": "cj.yayazy.net",
+      "key": "p:/yyv{n}/{n}/{n}/cSEnufri{n}/video/index.m{n}u{n}"
     }
   ]
 }
