@@ -1,1 +1,1 @@
-# 2026-12-12 03:20:06 +0800 urls all=1134 mine=1134 out=live-cn-ok-bj.txt
+# 2026-12-12 03:22:16 +0800 write code=0 err=neterr:dns-timeout tested=1134 ok=14
