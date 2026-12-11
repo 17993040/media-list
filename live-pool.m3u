@@ -121,7 +121,7 @@ https://event.pull.hebtv.com:443/live/live101.m3u8
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 #EXTINF:-1 group-title="库·库·其他频道",亳州农村
 http://zbbf2.ahbztv.com/live/418.m3u8
-#EXTINF:-1 group-title="库·卫视频道",重庆卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",重庆卫视
 http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",河北都市
 https://radio.pull.hebtv.com/live/hebnczx.m3u8
@@ -205,7 +205,7 @@ https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",江津经济生活
 http://222.179.155.21:1935/ch0.m3u8
-#EXTINF:-1 group-title="库·卫视频道",湖南卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",湖南卫视
 http://124.90.45.52:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",绍兴公共
 http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
@@ -225,7 +225,7 @@ http://123.160.173.129:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 group-title="库·其他频道",Now70s
 https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="库·港澳台",TVBS亚洲台[华为云已测]
+#EXTINF:-1 group-title="库·港澳台",TVBS亚洲台
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 #EXTINF:-1 group-title="库·其他频道",东方卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
@@ -233,13 +233,13 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
 http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·备用线路",江西卫视
 http://36.136.38.87:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="库·卫视频道",四川卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",四川卫视
 http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·备用线路",浙江民生休闲
 http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
 #EXTINF:-1 group-title="库·备用线路",浙江民生休闲
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-#EXTINF:-1 group-title="库·卫视频道",内蒙古卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",内蒙古卫视
 http://120.76.248.139/live/bfgd/4200000110.m3u8
 #EXTINF:-1 group-title="库·其他频道",河北卫视
 http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -287,7 +287,7 @@ https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",新昌休闲影视
 https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-#EXTINF:-1 group-title="库·卫视频道",北京卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",北京卫视
 http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",磐石
 http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
@@ -335,9 +335,9 @@ http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid
 http://222.179.155.21:1935/ch1.m3u8?zzhongqd
 #EXTINF:-1 group-title="库·库·其他频道",余姚姚江文化
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
-#EXTINF:-1 group-title="库·港澳台",三立戏剧台〔待补〕
+#EXTINF:-1 group-title="库·港澳台",三立戏剧台
 http://61.221.215.25:8800/hls/41/index.m3u8
-#EXTINF:-1 group-title="库·体育娱乐",金鹰卡通[华为云已测]
+#EXTINF:-1 group-title="库·体育娱乐",金鹰卡通
 http://112.27.5.218:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·其他频道",CCTV-9
 http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -457,7 +457,7 @@ http://112.46.105.20:8009/hls/20/index.m3u8
 https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
 #EXTINF:-1 group-title="库·其他频道",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 group-title="库·卫视频道",青海卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",青海卫视
 http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",浙江数码时代
 http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
@@ -467,19 +467,19 @@ http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
 http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",璧山综合
 http://222.179.42.129:8181/hls1.m3u8
-#EXTINF:-1 group-title="库·卫视频道",广东卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",广东卫视
 http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",CBSNewsMiami
 https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",金川乡村
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-#EXTINF:-1 group-title="库·卫视频道",天津卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",天津卫视
 http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",名山综合
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-#EXTINF:-1 group-title="库·卫视频道",吉林卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",吉林卫视
 http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="库·卫视频道",西藏卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",乌海新闻综合
 http://live.wuhainews.org.cn/xwzh/playlist.m3u8
@@ -557,7 +557,7 @@ https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",晋江电视台
 http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
-#EXTINF:-1 group-title="库·卫视频道",江苏卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",江苏卫视
 http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·其他频道",新疆卫视
 http://123.160.173.129:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -587,23 +587,23 @@ http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 http://bp-resource-dfl.bestv.cn/141/3/video.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",俄·IGITV
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
-#EXTINF:-1 group-title="库·卫视频道",山西卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",山西卫视
 http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 #EXTINF:-1 group-title="库·库·其他频道",MBCYeosu
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-#EXTINF:-1 group-title="库·港澳台",民视新闻台[华为云已测]
+#EXTINF:-1 group-title="库·港澳台",民视新闻台
 http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",青川新闻综合
 http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-#EXTINF:-1 group-title="库·港澳台",台视新闻[华为云已测]
+#EXTINF:-1 group-title="库·港澳台",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",苍南新闻综合
 https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",余杭未来E
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
-#EXTINF:-1 group-title="库·卫视频道",辽宁卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",辽宁卫视
 http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",无锡生活频道
 http://stream.thmz.com/wxtv4/playlist.m3u8?_upt=55be11481701504587
@@ -613,11 +613,11 @@ http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",FoxSport2
 https://www.livedoomovie.com/02_FoxSport2_TH_720p/chunklist.m3u8
-#EXTINF:-1 group-title="库·卫视频道",新疆卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",新疆卫视
 http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="库·其他频道",武汉新闻综合
 https://ls.qingting.fm/live/20198/64k.m3u8
-#EXTINF:-1 group-title="库·卫视频道",浙江卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",SBSCJB
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
@@ -627,7 +627,7 @@ http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",MBCChungbuk
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 group-title="库·港澳台",东森美洲〔待补〕
+#EXTINF:-1 group-title="库·港澳台",东森美洲
 http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",兰溪新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
@@ -639,7 +639,7 @@ http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 http://112.46.105.20:8009/hls/18/index.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",邯郸新闻综合
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="库·卫视频道",云南卫视〔待补〕
+#EXTINF:-1 group-title="库·卫视频道",云南卫视
 http://101.66.194.29:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="库·其他频道",荆门公共
 http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
@@ -675,8 +675,6 @@ http://123.160.173.129:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·备用线路",CCTV-13
 http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="库·备用线路",CCTV-13
-http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·其他频道",荆门新闻综合
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",余姚综合
@@ -701,15 +699,15 @@ http://live.wuhainews.org.cn/dssh/playlist.m3u8
 http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",常熟民生
 http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
-#EXTINF:-1 group-title="库·港澳台",翡翠台[华为云已测]
+#EXTINF:-1 group-title="库·港澳台",翡翠台
 http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv
-#EXTINF:-1 group-title="库·港澳台",中视[华为云已测]
+#EXTINF:-1 group-title="库·港澳台",中视
 http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
 #EXTINF:-1 group-title="库·其他频道",北京卫视
 http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",长白山电视台
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
-#EXTINF:-1 group-title="库·港澳台",无线新闻台〔待补〕
+#EXTINF:-1 group-title="库·港澳台",无线新闻台
 http://0.0.0.0:1/void.m3u8
 #EXTINF:-1 group-title="库·库·备用线路",衢江新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
@@ -725,7 +723,7 @@ http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 group-title="库·备用线路",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
-#EXTINF:-1 group-title="库·卫视频道",东方卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",东方卫视
 http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",北京新闻
 https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
@@ -763,7 +761,7 @@ http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 http://120.40.39.246:352/newlive/live/hls/16/live.m3u8
 #EXTINF:-1 group-title="库·备用线路",CCTV-15
 http://49.70.189.149:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="库·港澳台",东森超视[华为云已测]
+#EXTINF:-1 group-title="库·港澳台",东森超视
 http://38.64.72.148/hls/modn/list/2013/playlist.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8
@@ -834,8 +832,6 @@ http://stream5.jlntv.cn/wq/playlist.m3u8
 #EXTINF:-1 group-title="库·其他频道",CCTV-1
 http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·备用线路",CCTV-1
-http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="库·备用线路",CCTV-1
 http://222.223.41.27:8888/hls/1/index.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",菏泽一套新闻综合频道
 http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
@@ -853,13 +849,13 @@ https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="库·其他频道",CGTN-阿语
 https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 group-title="库·其他频道",CHC电影[华为云已测]
+#EXTINF:-1 group-title="库·其他频道",CHC电影
 http://120.70.60.179:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="库·库·其他频道",夹江新闻综合
 http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
 #EXTINF:-1 group-title="库·库·其他频道",CNBC
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="库·卫视频道",海南卫视[华为云已测]
+#EXTINF:-1 group-title="库·卫视频道",海南卫视
 http://120.76.248.139/live/bfgd/4200000473.m3u8
 #EXTINF:-1 group-title="库·其他频道",CCTV-11
 http://120.40.39.246:352/newlive/live/hls/12/live.m3u8
@@ -901,7 +897,7 @@ http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",江夏新闻综合
 http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
-#EXTINF:-1 group-title="库·体育娱乐",黑龙江少儿频道[华为云已测]
+#EXTINF:-1 group-title="库·体育娱乐",黑龙江少儿频道
 https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",SBSJTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
@@ -1033,5 +1029,3 @@ http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 #EXTINF:-1 group-title="库·库·其他频道",哈尔滨资讯
 http://stream.hrbtv.net/zxpd/sd/live.m3u8
-#EXTINF:-1 group-title="库·卫视频道",广东卫视
-http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
