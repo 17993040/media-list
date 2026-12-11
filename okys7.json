@@ -1,210 +1,89 @@
 {
-  "wallpaper": "",
-  "sites": [
-    {
-      "key": "jianan",
-      "name": "建安采集",
-      "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "tyys",
-      "name": "天涯资源",
-      "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "bdzy",
-      "name": "百度资源",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "slap",
-      "name": "slapibf",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "fhapi9",
-      "name": "fhapi9.com",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "155api",
-      "name": "155api.com",
-      "type": 1,
-      "api": "https://155api.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "ckzyme",
-      "name": "ckzy.me",
-      "type": 1,
-      "api": "https://ckzy.me/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "iqiyiz",
-      "name": "iqiyizyapi.com",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "mdzyap",
-      "name": "www.mdzyapi.com",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "aosika",
-      "name": "aosikazy.com",
-      "type": 1,
-      "api": "https://aosikazy.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "apiwuj",
-      "name": "api.wujinapi.me",
-      "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "apidda",
-      "name": "api.ddapi.cc",
-      "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "sdzyap",
-      "name": "sdzyapi.com",
-      "type": 1,
-      "api": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    }
-  ],
-  "parses": [
-    {
-      "name": "聚合解析1",
-      "type": 1,
-      "url": "https://jx.xmflv.com/?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "qiyi",
-          "youku",
-          "mgtv"
-        ]
-      }
-    },
-    {
-      "name": "聚合解析2",
-      "type": 1,
-      "url": "https://jx.playerjy.com/?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "qiyi",
-          "youku",
-          "mgtv"
-        ]
-      }
-    },
-    {
-      "name": "聚合解析3",
-      "type": 1,
-      "url": "https://jx.parwix.com:4433/?url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "qiyi",
-          "youku",
-          "mgtv"
-        ]
-      }
-    }
-  ],
-  "flags": [],
-  "ijk": [],
-  "spider": "",
-  "ads": [],
-  "lives": [
-    {
-      "name": "IPTV全量131条(可切线路)",
-      "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3-full.m3u",
-      "playerType": 1,
-      "ua": "VLC/3.0.16 LibVLC/3.0.16"
-    },
-    {
-      "name": "IPTV总包74台(每台1条)",
-      "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
-      "playerType": 1,
-      "ua": "VLC/3.0.16 LibVLC/3.0.16"
-    },
-    {
-      "name": "IPTV总包74台(raw备用)",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
-      "playerType": 1,
-      "ua": "VLC/3.0.16 LibVLC/3.0.16"
-    },
-    {
-      "name": "网页直连13",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/17993040/media-list/main/live-web.m3u",
-      "playerType": 1,
-      "ua": "VLC/3.0.16 LibVLC/3.0.16"
-    }
-  ]
+    "wallpaper":  "",
+    "sites":  [
+                  {
+                      "key":  "mdzy",
+                      "name":  "魔都资源（直链）",
+                      "type":  1,
+                      "api":  "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+                      "searchable":  1,
+                      "quickSearch":  1,
+                      "filterable":  1,
+                      "ext":  ""
+                  }
+              ],
+    "parses":  [
+                   {
+                       "name":  "聚合解析1",
+                       "type":  1,
+                       "url":  "https://jx.xmflv.com/?url=",
+                       "ext":  {
+                                   "flag":  [
+                                                "qq",
+                                                "qiyi",
+                                                "youku",
+                                                "mgtv"
+                                            ]
+                               }
+                   },
+                   {
+                       "name":  "聚合解析2",
+                       "type":  1,
+                       "url":  "https://jx.playerjy.com/?url=",
+                       "ext":  {
+                                   "flag":  [
+                                                "qq",
+                                                "qiyi",
+                                                "youku",
+                                                "mgtv"
+                                            ]
+                               }
+                   },
+                   {
+                       "name":  "聚合解析3",
+                       "type":  1,
+                       "url":  "https://jx.parwix.com:4433/?url=",
+                       "ext":  {
+                                   "flag":  [
+                                                "qq",
+                                                "qiyi",
+                                                "youku",
+                                                "mgtv"
+                                            ]
+                               }
+                   }
+               ],
+    "flags":  [
+
+              ],
+    "ijk":  [
+
+            ],
+    "spider":  "",
+    "ads":  [
+
+            ],
+    "lives":  [
+                  {
+                      "name":  "IPTV总包8",
+                      "type":  0,
+                      "url":  "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
+                      "playerType":  1,
+                      "ua":  "VLC/3.0.16 LibVLC/3.0.16"
+                  },
+                  {
+                      "name":  "IPTV总包8(raw备用)",
+                      "type":  0,
+                      "url":  "https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
+                      "playerType":  1,
+                      "ua":  "VLC/3.0.16 LibVLC/3.0.16"
+                  },
+                  {
+                      "name":  "网页直连0",
+                      "type":  0,
+                      "url":  "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-web.m3u",
+                      "playerType":  1,
+                      "ua":  "VLC/3.0.16 LibVLC/3.0.16"
+                  }
+              ]
 }
