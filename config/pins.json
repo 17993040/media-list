@@ -5,6 +5,17 @@
   "updated": "2026-12-12 12:40",
   "pins": [
     {
+      "name": "CCTV-17",
+      "group": "央视台",
+      "url": "http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0",
+      "backups": [
+        "http://59.39.89.130:60901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "verifiedBy": "local",
+      "verifiedAt": "2026-12-12",
+      "note": "原 1.24.39.180:9003/hls/61 整站已死（家宽下拒绝连接）；0019_2 与 59.39.89.130 的 0019_1 均实测可拉流，台标待抽帧确认"
+    },
+    {
       "name": "CCTV-5",
       "group": "央视台",
       "url": "http://59.39.89.130:60901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -102,6 +113,9 @@
       "name": "足球频道",
       "note": "epg.pw 的流只出「扫码下载 APP」占位页，无电视画面"
     }
+  ],
+  "dropHosts": [
+    "1.24.39.180:9003"
   ],
   "dropUrls": [
     {
