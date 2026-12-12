@@ -181,11 +181,3 @@ https://liveout.xntv.tv/a65jur/96iln2.m3u8
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 #EXTINF:-1 group-title="卫视频道",黑龙卫视
 http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8
-#EXTINF:-1 group-title="武汉台",荆门科教文旅
-http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
-#EXTINF:-1 group-title="武汉台",荆门公共
-http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
-#EXTINF:-1 group-title="武汉台",武汉新闻综合
-https://ls.qingting.fm/live/20198/64k.m3u8
-#EXTINF:-1 group-title="武汉台",荆门新闻综合
-http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
