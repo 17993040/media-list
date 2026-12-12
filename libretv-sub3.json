@@ -19,11 +19,6 @@
       "isAdult": false
     },
     {
-      "name": "FH采集",
-      "url": "http://fhapi9.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "360资源",
       "url": "https://360zy.com/api.php/provide/vod/at/json",
       "isAdult": false
