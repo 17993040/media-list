@@ -14,6 +14,12 @@ if (-not (Test-Path $outDir)) { New-Item -ItemType Directory -Path $outDir -Forc
 if (-not (Test-Path -LiteralPath $cfgPath)) { throw "找不到 $cfgPath" }
 $cfg = Get-Content -LiteralPath $cfgPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $chs = $cfg.channels
+
+# 【人工确认主线】家宽 IPTV 源在云端机房永远测不通，云端会把它标成 fail，
+# 发布时会拿（通常也是死的）备线顶上。这里列出的台，直接钉死在实测能看的线上。
+$HomeMain = @{
+  'CCTV-5' = 'http://59.39.89.130:60901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0'
+}
 if (-not $chs) { throw 'channels.json 缺少 channels 字段' }
 
 # ---------- 1. 读上一版清单，用于算新增 / 删除 / 换线 ----------
@@ -39,7 +45,6 @@ function Get-Label($c) {
   $hasBackup = @($c.backup | Where-Object { $_ }).Count -gt 0
   if (-not $c.main -and -not $hasBackup) { return ($c.name + '〔待补〕') }
   if (($c.cloud -eq 'fail' -or ($c.note -match '待补')) -and -not $hasBackup) { return ($c.name + '〔待补〕') }
-  if ($c.cloud -eq 'ok') { return ($c.name + '[华为云已测]') }
   return $c.name
 }
 
@@ -56,10 +61,15 @@ foreach ($c in $chs) {
   # 主线选线：main 有就用；main 空则拿第一条备线顶上，避免清单里出现死条目
   $liveUrl = $null
   if ($c.main) { $liveUrl = [string]$c.main }
+  # 家宽形态的主线：机房永远测不通，cloud=fail 也不换线，否则天天把能看的换成死源
+  $homeForm = ($c.main -and ([string]$c.main -match '/tsfile/live/|/newlive/live/hls/|/hls/\d+/'))
   # 云端判死的主线：发布时直接用第一条备线顶上，别把死链放进主清单
-  if ((-not $c.main) -or ($c.cloud -eq 'fail')) {
+  if ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm)) {
     foreach ($b in @($c.backup)) { if ($b) { $liveUrl = [string]$b; break } }
   }
+
+  # 人工确认主线：家宽台在机房永远判死，这里写死的地址优先级最高
+  if ($script:HomeMain.ContainsKey($c.name)) { $liveUrl = $script:HomeMain[$c.name] }
 
   $label = Get-Label $c
   $uMain = if ($liveUrl) { $liveUrl } else { 'http://0.0.0.0:1/void.m3u8' }
