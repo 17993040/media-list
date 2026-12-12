@@ -1,6 +1,6 @@
 # probe-queue 华为云测活队列：库里全部线路 + 本轮新候选
-# ts=2026-12-12 13:13:45 +0800
-# total=272
+# ts=2026-12-12 13:16:45 +0800
+# total=270
 http://1.24.190.98:10080/hls/39/index.m3u8
 http://101.66.194.151:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.151:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -237,12 +237,10 @@ http://59.173.243.210:9901/tsfile/live/1040_1.m3u8
 http://59.39.89.130:60901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 http://59.39.89.130:60901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
-http://60.251.59.179:8502/http/192.168.77.7:8088/hls/104/startwest89.m3u8 TLC旅游生活,http://60.251.59.179:8504/http/192.168.77.7:8088/hls/104/startwest89.m3u8
 http://61.138.99.166:10080/hls/99/index.m3u8
 http://61.173.144.157:9901/tsfile/live/1005_1.m3u8
 http://61.221.215.25:8800/hls/41/index.m3u8
 http://61.221.215.25:8800/hls/9/index.m3u8
-http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 http://avd.iptviptv.site:9694/hls/1005/index.m3u8
 http://bva.iptviptv.site:9694/hls/916/index.m3u8
