@@ -129,6 +129,8 @@ $sbFull = New-Object System.Text.StringBuilder
 $newMap = @{}
 $relinked = @()
 $fullLines = 0
+$mainLines = 0
+$noSrc = 0
 $multiLineChs = 0
 foreach ($c in $chs) {
   # 主线选线：main 有就用；main 空则拿第一条备线顶上，避免清单里出现死条目
@@ -158,9 +160,14 @@ foreach ($c in $chs) {
     if ($alt) { $gateSwapped += $c.name; $liveUrl = $alt } else { $gateBlocked += $c.name }
   }
 
+
+  if (-not $liveUrl) {
+    # 无源台不入清单（2026-12-12 用户要求）：避免客户端出现打不开的 void 条目
+    $noSrc++; $newMap[$c.name] = '' ; continue
+  }
   $label = Get-Label $c
-  $uMain = if ($liveUrl) { $liveUrl } else { 'http://0.0.0.0:1/void.m3u8' }
-  [void]$sbMain.Append("#EXTINF:-1 group-title=`"$($c.group)`",$label`n$uMain`n")
+  [void]$sbMain.Append("#EXTINF:-1 group-title=`"$($c.group)`",$label`n$liveUrl`n"); $mainLines++
+
 
   $newMap[$c.name] = [string]$liveUrl
   if ($prevMap.ContainsKey($c.name) -and $liveUrl -and $prevMap[$c.name] -ne [string]$liveUrl) {
@@ -321,7 +328,7 @@ if (-not $vodTotal) {
 $sbNote = New-Object System.Text.StringBuilder
 $runNote = if ($env:PUBLISH_NOTE) { "（$($env:PUBLISH_NOTE)）" } else { '' }
 [void]$sbNote.Append("【本次补源报告】$($nowBj.ToString('yyyy-MM-dd HH:mm'))（北京时间）$runNote`n")
-[void]$sbNote.Append("直播总数：$total 台（有源 $hasSrc / 待补 $pending）`n")
+[void]$sbNote.Append("直播总数：$total 台（有源 $hasSrc / 待补 $pending，无源未入清单 $noSrc）`n")
 [void]$sbNote.Append("新增直播：$($addedNames.Count) 条  删除直播：$($removedNames.Count) 条  换线 $($relinked.Count) 台`n")
 $gateTxt = if (-not $gateFresh) { '测活结果不新鲜，本次不做判死替换' }
            elseif ($gateSwapped.Count -eq 0 -and $gateBlocked.Count -eq 0) { '无死链，未改动' }
@@ -419,8 +426,8 @@ foreach ($k in @('央视台', '卫视频道', '港澳台', '体育娱乐')) {
 $sbRep = New-Object System.Text.StringBuilder
 [void]$sbRep.Append("# 影视源每日报告`n`n")
 [void]$sbRep.Append("- 生成时间：$($nowBj.ToString('yyyy-MM-dd HH:mm:ss')) 北京时间`n")
-[void]$sbRep.Append("- 直播 $total 台（有源 $hasSrc / 待补 $pending / 华为云已测 $markedOk）`n")
-[void]$sbRep.Append("- 清单条目：主线 $(@($chs).Count) 条 / 全量 $fullLines 条`n`n")
+[void]$sbRep.Append("- 直播 $total 台（有源 $hasSrc / 待补 $pending / 华为云已测 $markedOk，无源未入清单 $noSrc）`n")
+[void]$sbRep.Append("- 清单条目：主线 $mainLines 条 / 全量 $fullLines 条（无源未入清单 $noSrc 台）`n`n")
 
 if ($addedNames.Count) { [void]$sbRep.Append("## 新增直播`n" + ($addedNames -join '、') + "`n`n") }
 if ($removedNames.Count) { [void]$sbRep.Append("## 删除直播`n" + ($removedNames -join '、') + "`n`n") }
