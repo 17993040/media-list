@@ -15,10 +15,67 @@ if (-not (Test-Path -LiteralPath $cfgPath)) { throw "找不到 $cfgPath" }
 $cfg = Get-Content -LiteralPath $cfgPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $chs = $cfg.channels
 
-# 【人工确认主线】家宽 IPTV 源在云端机房永远测不通，云端会把它标成 fail，
-# 发布时会拿（通常也是死的）备线顶上。这里列出的台，直接钉死在实测能看的线上。
-$HomeMain = @{
-  'CCTV-5' = 'http://59.39.89.130:60901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0'
+# 【钉线表】唯一的"人工确认主线"来源就是 config/pins.json，本文件不再写死任何地址。
+# pins 每台可带 backups[] 与 mustKeep；mustKeep 的台被判死也不许自动换线，只报警。
+$PinMap = @{}; $PinBak = @{}; $MustKeep = @{}
+$pinsPath = Join-Path $Root 'config/pins.json'
+if (Test-Path -LiteralPath $pinsPath) {
+  try {
+    $pinsObj = Get-Content -LiteralPath $pinsPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    foreach ($p in @($pinsObj.pins)) {
+      if (-not $p.name -or -not $p.url) { continue }
+      $PinMap[[string]$p.name] = [string]$p.url
+      if ($p.backups) { $PinBak[[string]$p.name] = @($p.backups | Where-Object { $_ }) }
+      if ($p.mustKeep) { $MustKeep[[string]$p.name] = $true }
+    }
+    Write-Host ("pins.json 已加载：钉住 " + $PinMap.Count + " 台 / mustKeep " + $MustKeep.Count + " 台")
+  } catch { Write-Host ("pins.json 解析失败，按无钉线发布：" + $_.Exception.Message) }
+} else { Write-Host "pins.json 不存在，按无钉线发布" }
+
+# ---------- 0. 发布前 Gate：公网形态被判死的线不许进清单 ----------
+# 家宽形态（/tsfile/live/、/newlive/live/hls/、/hls/数字/）在机房永远判死，这里一律不采信；
+# 判定只用 8 小时内新鲜的那份测活结果，过期就当没测过，宁可不换线。
+$DeadSet = @{}
+$BlackSet = @{}
+$OkSet = @{}
+$gateFresh = $false
+$gateSwapped = @()
+$gateBlocked = @()
+$okFile = Join-Path $Root 'live-cn-ok.txt'
+if (Test-Path -LiteralPath $okFile) {
+  $txt = Get-Content -LiteralPath $okFile -Raw -Encoding UTF8
+  if ($txt -match '# ts=(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})') {
+    $tsG = [datetime]::ParseExact($Matches[1], 'yyyy-MM-dd HH:mm:ss', $null)
+    $ageH = (([datetime]::UtcNow.AddHours(8)) - $tsG).TotalHours
+    if ($ageH -ge -0.5 -and $ageH -le 8) { $gateFresh = $true }
+  }
+  if ($gateFresh) {
+    $sec = 'ok'
+    foreach ($ln in ($txt -split "`n")) {
+      $t = $ln.Trim()
+      if ($t -eq '---failed---') { $sec = 'failed'; continue }
+      if (-not $t -or $t.StartsWith('#')) { continue }
+      if (-not $t.StartsWith('http')) { continue }
+      $u = ($t -split "`t")[0]
+      if ($sec -eq 'ok') { $OkSet[$u] = $true } else { $DeadSet[$u] = $true }
+    }
+  }
+}
+# pins.json 里的 dropUrls 是永久拉黑地址，跟测活新不新鲜无关，一律不许进清单
+$blackN = 0
+if ($pinsObj -and @($pinsObj.dropUrls).Count -gt 0) {
+  foreach ($d in @($pinsObj.dropUrls)) {
+    $du = if ($d -is [string]) { $d } else { $d.url }
+    if ($du) { $DeadSet[[string]$du] = $true; $BlackSet[[string]$du] = $true; $blackN++ }
+  }
+}
+Write-Host ("发布前 Gate：" + $(if ($gateFresh) { "生效，判死 " + $DeadSet.Count + " 条" } else { "测活结果不新鲜，本次不做判死替换" }) + $(if ($blackN) { " / 拉黑地址 " + $blackN + " 条" } else { "" }))
+function Test-HomeForm([string]$u) { return [bool]($u -and ($u -match '/tsfile/live/|/newlive/live/hls/|/hls/\d+/')) }
+# 该地址是否不许发布：拉黑地址永远拦；其余只有「非家宽形态 + 被判死」才拦
+function Test-Blocked([string]$u) {
+  if (-not $u) { return $false }
+  if ($BlackSet.ContainsKey([string]$u)) { return $true }
+  return (-not (Test-HomeForm ([string]$u)) -and $DeadSet.ContainsKey([string]$u))
 }
 if (-not $chs) { throw 'channels.json 缺少 channels 字段' }
 
@@ -60,14 +117,28 @@ foreach ($c in $chs) {
   $liveUrl = $null
   if ($c.main) { $liveUrl = [string]$c.main }
   # 家宽形态的主线：机房永远测不通，cloud=fail 也不换线，否则天天把能看的换成死源
-  $homeForm = ($c.main -and ([string]$c.main -match '/tsfile/live/|/newlive/live/hls/|/hls/\d+/'))
-  # 云端判死的主线：发布时直接用第一条备线顶上，别把死链放进主清单
+  $homeForm = Test-HomeForm ([string]$c.main)
   if ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm)) {
     foreach ($b in @($c.backup)) { if ($b) { $liveUrl = [string]$b; break } }
   }
 
-  # 人工确认主线：家宽台在机房永远判死，这里写死的地址优先级最高
-  if ($script:HomeMain.ContainsKey($c.name)) { $liveUrl = $script:HomeMain[$c.name] }
+  # 钉线优先（pins.json）。钉线被判死也不自动换，只记入 Gate 报警
+  if ($PinMap.ContainsKey($c.name)) {
+    $liveUrl = $PinMap[$c.name]
+    if (Test-Blocked ([string]$liveUrl)) {
+      $gateBlocked += $c.name
+    }
+  } elseif ($gateFresh -and $liveUrl -and (Test-Blocked ([string]$liveUrl))) {
+    # 公网主线被判死：换成没被判死的备线，绝不把死链塞进主清单
+    $alt = $null
+    $bakAll = @($c.backup) + $(if ($PinBak.ContainsKey($c.name)) { $PinBak[$c.name] } else { @() })
+    foreach ($b in $bakAll) {
+      if (-not $b) { continue }
+      if (Test-Blocked ([string]$b)) { continue }
+      $alt = [string]$b; break
+    }
+    if ($alt) { $gateSwapped += $c.name; $liveUrl = $alt } else { $gateBlocked += $c.name }
+  }
 
   $label = Get-Label $c
   $uMain = if ($liveUrl) { $liveUrl } else { 'http://0.0.0.0:1/void.m3u8' }
@@ -85,11 +156,14 @@ foreach ($c in $chs) {
   foreach ($b in @($c.backup)) {
     if (-not $b) { continue }
     if ($urls.Count -ge 5) { break }
+    if (Test-Blocked ([string]$b)) { continue }
     $urls += [string]$b
   }
   # 主线被判死、备线顶上时，旧主线也留在全量里当一条备选（总上限 5 条）
   if ($c.main -and $c.main -ne $liveUrl -and $urls.Count -lt 5) {
-    $urls += [string]$c.main
+    if (-not (Test-Blocked ([string]$c.main))) {
+      $urls += [string]$c.main
+    }
   }
   $seen = @{}
   $uniq = @()
@@ -196,6 +270,10 @@ $runNote = if ($env:PUBLISH_NOTE) { "（$($env:PUBLISH_NOTE)）" } else { '' }
 [void]$sbNote.Append("【本次补源报告】$($nowBj.ToString('yyyy-MM-dd HH:mm'))（北京时间）$runNote`n")
 [void]$sbNote.Append("直播总数：$total 台（有源 $hasSrc / 待补 $pending）`n")
 [void]$sbNote.Append("新增直播：$($addedNames.Count) 条  删除直播：$($removedNames.Count) 条  换线 $($relinked.Count) 台`n")
+$gateTxt = if (-not $gateFresh) { '测活结果不新鲜，本次不做判死替换' }
+           elseif ($gateSwapped.Count -eq 0 -and $gateBlocked.Count -eq 0) { '无死链，未改动' }
+           else { "替换 $(@($gateSwapped).Count) 台$(if(@($gateSwapped).Count){'（'+((@($gateSwapped) | Select-Object -First 5) -join '、')+'）'}) / 钉线被判死保留 $(@($gateBlocked).Count) 台$(if(@($gateBlocked).Count){'（'+((@($gateBlocked) | Select-Object -First 5) -join '、')+'）'})" }
+[void]$sbNote.Append("发布前 Gate：$gateTxt`n")
 $vodDelTxt = ''
 if ($vodDeleted.Count -gt 0) {
   $dl = @($vodDeleted | Select-Object -First 3)
