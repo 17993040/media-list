@@ -1574,71 +1574,7 @@
       "cloud": "ok",
       "backup": [],
       "lastPublish": "2026-12-12 12:18"
-    },
-    {
-      "seq": 96,
-      "group": "武汉台",
-      "gid": "wh",
-      "name": "荆门科教文旅",
-      "main": "http://stream.jmtv.com.cn/ggsh/sd/live.m3u8",
-      "local": "untested",
-      "must": false,
-      "failCount": 0,
-      "lastLocal": "",
-      "lastCloud": "",
-      "note": "",
-      "cloud": "ok",
-      "backup": [],
-      "lastPublish": "2026-12-12 12:18"
-    },
-    {
-      "seq": 97,
-      "group": "武汉台",
-      "gid": "wh",
-      "name": "荆门公共",
-      "main": "http://stream.jmtv.com.cn/ngpd/sd/live.m3u8",
-      "local": "untested",
-      "must": false,
-      "failCount": 0,
-      "lastLocal": "",
-      "lastCloud": "",
-      "note": "",
-      "cloud": "ok",
-      "backup": [],
-      "lastPublish": "2026-12-12 12:18"
-    },
-    {
-      "seq": 99,
-      "group": "武汉台",
-      "gid": "wh",
-      "name": "武汉新闻综合",
-      "main": "https://ls.qingting.fm/live/20198/64k.m3u8",
-      "local": "untested",
-      "must": false,
-      "failCount": 0,
-      "lastLocal": "",
-      "lastCloud": "",
-      "note": "",
-      "cloud": "ok",
-      "backup": [],
-      "lastPublish": "2026-12-12 12:18"
-    },
-    {
-      "seq": 100,
-      "group": "武汉台",
-      "gid": "wh",
-      "name": "荆门新闻综合",
-      "main": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
-      "local": "untested",
-      "must": false,
-      "failCount": 0,
-      "lastLocal": "",
-      "lastCloud": "",
-      "note": "",
-      "cloud": "ok",
-      "backup": [],
-      "lastPublish": "2026-12-12 12:18"
     }
   ],
-  "updated": "2026-12-12 12:18"
+  "updated": "2026-12-12 12:25:14"
 }
