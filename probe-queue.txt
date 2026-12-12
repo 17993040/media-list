@@ -1,5 +1,5 @@
 # probe-queue 华为云测活队列：当日候选（队首）+ 台表线路 + 库内线路
-# ts=2026-12-12 14:21:21 +0800
+# ts=2026-12-12 14:33:05 +0800
 # total=327
 http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
