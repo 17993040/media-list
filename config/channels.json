@@ -1228,8 +1228,8 @@
       "lastLocal": "",
       "lastCloud": "",
       "note": "无可用源",
-      "main": "http://0.0.0.0:1/void.m3u8",
-      "cloud": "ok",
+      "main": "",
+      "cloud": "untested",
       "backup": [],
       "lastPublish": "2026-12-12 12:31"
     },
@@ -1577,5 +1577,5 @@
       "lastPublish": "2026-12-12 12:31"
     }
   ],
-  "updated": "2026-12-12 12:31"
+  "updated": "2026-12-12 12:32:35"
 }
