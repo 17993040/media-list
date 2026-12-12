@@ -1,5 +1,5 @@
 # probe-queue 华为云测活队列：库里全部线路 + 本轮新候选
-# ts=2026-12-12 13:16:45 +0800
+# ts=2026-12-12 13:52:56 +0800
 # total=270
 http://1.24.190.98:10080/hls/39/index.m3u8
 http://101.66.194.151:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
