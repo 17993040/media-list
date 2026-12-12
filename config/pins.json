@@ -1,0 +1,121 @@
+{
+  "_说明": "钉线表（唯一正本，media-list/config/pins.json）。maintain.ps1 与 publish.ps1 都只读这一份，代码里不许再写死地址。pins 里的主线路优先级最高，上游源覆盖不掉；mustKeep=true 的台，即使被云端判死也不许自动换线，只报警。backups 进全量清单的「备用线路」组；drop 按台名整台剔除；dropUrls 按地址永久拉黑。",
+  "_字段": "pins[].name 必须与库里台名完全一致；group 用于分组校正；backups[] 按优先级排列；verifiedBy=local|cloud，verifiedAt=日期；selfcheck.strict=true 时自检失败会让 Actions 红灯。",
+  "version": 2,
+  "updated": "2026-12-12 12:40",
+  "pins": [
+    {
+      "name": "CCTV-5",
+      "group": "央视台",
+      "url": "http://59.39.89.130:60901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "backups": [
+        "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8"
+      ],
+      "mustKeep": true,
+      "verifiedBy": "local",
+      "verifiedAt": "2026-12-11",
+      "note": "用户家里 2026-12-11 实测能看。1.24.39.180:9003/hls/5 已死（12-12 黑屏元凶）；112.123.243.37 云端 fail。这是家宽形态，机房判死不采信，只认本地实测。"
+    },
+    {
+      "name": "CCTV-1",
+      "group": "央视台",
+      "url": "http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "mustKeep": true,
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "抽帧台标核验 CCTV-1 综合"
+    },
+    {
+      "name": "CCTV-5+",
+      "group": "央视台",
+      "url": "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "backups": [
+        "http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "mustKeep": true,
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "1018 抽帧确认是 CCTV-5+，曾被上游错标成 CCTV-5"
+    },
+    {
+      "name": "CCTV-13",
+      "group": "央视台",
+      "url": "http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "抽帧台标核验 CCTV-13 新闻"
+    },
+    {
+      "name": "CCTV-14",
+      "group": "央视台",
+      "url": "http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "原 event.pull.hebtv.com/jishi/cp2.m3u8 抽帧是彩条测试卡，换 1012 少儿频道"
+    },
+    {
+      "name": "湖北卫视",
+      "group": "卫视频道",
+      "url": "http://221.7.175.154:8445/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "原 119.62.24.75:50085 的 0132 点开实际播广东卫视；0132 抽帧确认青蓝 S 标湖北卫视"
+    },
+    {
+      "name": "广东卫视",
+      "group": "卫视频道",
+      "url": "http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "原 119.62.24.75:50085 的 0135 实际播北京卫视；0125 抽帧确认广东卫视"
+    },
+    {
+      "name": "贵州卫视",
+      "group": "卫视频道",
+      "url": "http://221.7.175.154:8445/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "verifiedBy": "local",
+      "verifiedAt": "2026-11-19",
+      "note": "原 119.62.24.75:50085 的 0126 实际播深圳卫视；0120 抽帧确认贵州卫视"
+    }
+  ],
+  "backups": [
+    {
+      "name": "CCTV-5",
+      "url": "http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8"
+    },
+    {
+      "name": "CCTV-5+",
+      "url": "http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    }
+  ],
+  "drop": [
+    {
+      "name": "CCTV-16",
+      "note": "无可用源：219.147.245.238:25480 的 hls/17 是 CCTV-17、hls/16 是 CCTV-15；74.91.26.218 cctv16hd 是保健品广告；cmvideo 两路全 403"
+    },
+    {
+      "name": "NewTV精品体育",
+      "note": "epg.pw 的流只出「扫码下载 APP」占位页，无电视画面"
+    },
+    {
+      "name": "足球频道",
+      "note": "epg.pw 的流只出「扫码下载 APP」占位页，无电视画面"
+    }
+  ],
+  "dropUrls": [
+    {
+      "url": "http://1.24.39.180:9003/hls/5/index.m3u8",
+      "note": "2026-12-12 CCTV-5 黑屏元凶，实测已死，任何台都不许再用"
+    }
+  ],
+  "selfcheck": {
+    "enabled": true,
+    "groups": ["央视台", "卫视频道"],
+    "expect": {
+      "央视台": 3,
+      "卫视频道": 15
+    },
+    "strict": false
+  }
+}
