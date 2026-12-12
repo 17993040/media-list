@@ -38,16 +38,15 @@
       "local": "ok",
       "must": true,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "",
       "cloud": "ok",
+      "lastPublish": "2026-12-12 15:13",
       "backup": [
-        "http://116.128.243.121:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://58.54.146.106:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:19"
     },
     {
       "seq": 3,
@@ -270,15 +269,14 @@
       "cloud": "ok",
       "must": true,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "",
+      "lastPublish": "2026-12-12 15:13",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://116.128.243.121:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:19"
     },
     {
       "seq": 15,
@@ -897,16 +895,16 @@
       "group": "港澳台",
       "gid": "hmt",
       "name": "TVBS新闻台",
-      "main": "http://61.221.215.25:8800/hls/9/index.m3u8",
       "local": "fail",
       "must": false,
-      "lastLocal": "",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "本次未通过，保留观察 1/3｜待补",
       "failCount": 1,
       "cloud": "ok",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "",
       "backup": [],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:19"
     },
     {
       "seq": 51,
@@ -1074,16 +1072,16 @@
       "group": "港澳台",
       "gid": "hmt",
       "name": "三立戏剧台",
-      "main": "http://61.221.215.25:8800/hls/41/index.m3u8",
       "local": "fail",
       "must": false,
-      "lastLocal": "",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "本次未通过，保留观察 1/3｜待补",
       "failCount": 1,
       "cloud": "ok",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "",
       "backup": [],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:19"
     },
     {
       "seq": 62,
@@ -1272,14 +1270,11 @@
       "cloud": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "云端顶上",
-      "backup": [
-        "http://116.128.243.121:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://183.237.95.108:9901/tsfile/live/1099_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastPublish": "2026-12-12 15:13",
+      "backup": [],
+      "lastLocal": "2026-12-12 21:19"
     },
     {
       "seq": 77,
@@ -1576,5 +1571,5 @@
       "lastPublish": "2026-12-12 15:13"
     }
   ],
-  "updated": "2026-12-12 20:55:40"
+  "updated": "2026-12-12 21:19"
 }
