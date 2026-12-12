@@ -32,16 +32,6 @@
       "ext": ""
     },
     {
-      "key": "fhapi",
-      "name": "FH采集",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "360zy",
       "name": "360资源",
       "type": 1,
@@ -216,5 +206,6 @@
       "playerType": 1,
       "ua": "VLC/3.0.16 LibVLC/3.0.16"
     }
-  ]
+  ],
+  "updated": "2026-12-12 21:37"
 }
