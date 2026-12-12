@@ -1,4 +1,4 @@
-﻿# publish.ps1
+# publish.ps1
 # 每日 5:00 发布：把 channels.json 变成 App 订阅的两份清单，并生成微信摘要
 # 只改 live-all3.m3u / live-all3-full.m3u，不碰两个点播 JSON（点播由云端维护）
 
@@ -42,9 +42,7 @@ if (Test-Path -LiteralPath $prevPath) {
 # 主清单：每台 1 条，只放当前能用的（main 优先，main 空则拿第一条备线顶上）
 # 全量清单：同名同 tvg-id 多线路（1 主 + 最多 2 备），供 OK影视 聚合切线路
 function Get-Label($c) {
-  $hasBackup = @($c.backup | Where-Object { $_ }).Count -gt 0
-  if (-not $c.main -and -not $hasBackup) { return ($c.name + '〔待补〕') }
-  if (($c.cloud -eq 'fail' -or ($c.note -match '待补')) -and -not $hasBackup) { return ($c.name + '〔待补〕') }
+  # 台名一律干净输出，不带任何内部标记（[华为云已测]/〔待补〕都不许进 m3u）
   return $c.name
 }
 
