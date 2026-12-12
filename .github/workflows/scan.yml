@@ -1,4 +1,7 @@
 name: 每日扫源
+
+# 班次（2026-12-12 起）：03:00 采集（本文件）→ 候选并入 probe-queue → 03:30 华为云探活测这份队列
+#   → 04:00 每日补源 → 台标鉴定 → 每日发布。候选当天就进队列，不再等次日才被云端测到。
 on:
   schedule:
     # 北京 03:00（UTC 19:00 前一天）
@@ -48,6 +51,48 @@ jobs:
             echo "无变更"
           else
             git commit -m "scan: $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git push
+          fi
+
+      - name: 本轮候选并入测活队列（当天就能被华为云测到）
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, datetime
+          q = pathlib.Path("probe-queue.txt")
+          cj = pathlib.Path("out/candidates.json")
+          if not q.exists() or not cj.exists():
+              print("缺文件，跳过")
+              raise SystemExit(0)
+          d = json.loads(cj.read_text(encoding="utf-8"))
+          cand = [x.get("url", "").strip() for x in d.get("candidates", []) if x.get("url")]
+          priv = re.compile(r'^https?://(127\.|localhost[:/]|10\.|192\.168\.|169\.254\.|\[::1\])|^https?://172\.(1[6-9]|2\d|3[01])\.')
+          lines = q.read_text(encoding="utf-8").splitlines()
+          head = [l for l in lines if l.startswith("#")]
+          urls = [l.strip() for l in lines if l.strip() and not l.startswith("#")]
+          have = set(urls)
+          added = 0
+          for u in cand:
+              if not u.startswith("http") or priv.match(u) or u in have:
+                  continue
+              urls.append(u)
+              have.add(u)
+              added += 1
+              if added >= 300:
+                  break
+          ts = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S")
+          head = [l for l in head if not l.startswith("# total=") and not l.startswith("# ts=")]
+          head.append("# ts=" + ts + " +0800")
+          head.append("# total=" + str(len(urls)))
+          q.write_text("\n".join(head + urls) + "\n", encoding="utf-8")
+          print("并入候选 %d 条，队列共 %d 条" % (added, len(urls)))
+          PY
+          git config user.name "live-scan-bot"
+          git config user.email "live-scan-bot@users.noreply.github.com"
+          git add probe-queue.txt
+          if git diff --cached --quiet; then
+            echo "队列无变化"
+          else
+            git commit -m "scan: 候选并入测活队列 $(date -u '+%Y-%m-%d %H:%M') UTC"
             git push
           fi
 
