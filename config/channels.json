@@ -1572,7 +1572,22 @@
       "cloud": "ok",
       "backup": [],
       "lastPublish": "2026-12-12 15:13"
+    },
+    {
+      "group": "卫视频道",
+      "gid": "ws",
+      "name": "东森美洲卫视",
+      "main": "https://epg.pw/stream/568e26b29122e84e3527b97eca553332274777bdf39873fb234fb6581a3f6a59.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 96
     }
   ],
-  "updated": "2026-12-12 15:13"
+  "updated": "2026-12-12 20:53:48"
 }
