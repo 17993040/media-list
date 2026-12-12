@@ -16,6 +16,18 @@ if (-not (Test-Path -LiteralPath $cfgPath)) { throw "找不到 $cfgPath" }
 $cfg = Get-Content -LiteralPath $cfgPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $chs = $cfg.channels
 
+# 台表钉死四组（2026-12-12 用户要求）：只允许 央视台 / 卫视频道 / 港澳台 / 体育娱乐，
+# 出现别的分组一律归到体育娱乐并告警，清单里永远不会冒出第五组。
+$groupAllow = @('央视台', '卫视频道', '港澳台', '体育娱乐')
+$groupFixed = 0
+foreach ($c in @($chs)) {
+  if ($groupAllow -notcontains [string]$c.group) {
+    Write-Host "警告：$($c.name) 的分组「$($c.group)」不在四组内，已归到体育娱乐"
+    $c.group = '体育娱乐'; $c.gid = 'ent'; $groupFixed++
+  }
+}
+if ($groupFixed -gt 0) { Write-Host "分组校正：$groupFixed 台归到体育娱乐" }
+
 # 【钉线表】唯一的"人工确认主线"来源就是 config/pins.json，本文件不再写死任何地址。
 # pins 每台可带 backups[] 与 mustKeep；mustKeep 的台被判死也不许自动换线，只报警。
 $PinMap = @{}; $PinBak = @{}; $MustKeep = @{}; $DropHosts = @()
@@ -390,7 +402,7 @@ if (Test-Path -LiteralPath $unkPath) {
 }
 
 $gLine = @()
-foreach ($k in @('央视台', '卫视频道', '港澳台', '武汉台', '体育娱乐')) {
+foreach ($k in @('央视台', '卫视频道', '港澳台', '体育娱乐')) {
   if ($g.ContainsKey($k)) { $gLine += "$k $($g[$k])" }
 }
 [void]$sbNote.Append("分组：" + ($gLine -join ' / ') + "`n")
