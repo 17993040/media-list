@@ -1,0 +1,101 @@
+{
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "jianan",
+      "name": "建安采集",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiapi",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "cjyaya",
+      "name": "cj.yayazy.net",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiniu",
+      "name": "api.niuniuzy.me",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "apiwuj",
+      "name": "api.wujinapi.me",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    }
+  ],
+  "parses": [
+    {
+      "name": "聚合解析1",
+      "type": 1,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": ["qq", "qiyi", "youku", "mgtv"]
+      }
+    },
+    {
+      "name": "聚合解析2",
+      "type": 1,
+      "url": "https://jx.playerjy.com/?url=",
+      "ext": {
+        "flag": ["qq", "qiyi", "youku", "mgtv"]
+      }
+    },
+    {
+      "name": "聚合解析3",
+      "type": 1,
+      "url": "https://jx.parwix.com:4433/?url=",
+      "ext": {
+        "flag": ["qq", "qiyi", "youku", "mgtv"]
+      }
+    }
+  ],
+  "flags": [],
+  "ijk": [],
+  "ads": [],
+  "lives": [
+    {
+      "name": "IPTV 全量（可切线路）",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3-full.m3u",
+      "playerType": 1,
+      "ua": "VLC/3.0.16 LibVLC/3.0.16"
+    },
+    {
+      "name": "IPTV 总包（每台 1 条）",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
+      "playerType": 1,
+      "ua": "VLC/3.0.16 LibVLC/3.0.16"
+    }
+  ],
+  "updated": "2026-12-13T01:10:00Z"
+}
