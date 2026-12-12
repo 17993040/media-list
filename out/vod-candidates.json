@@ -1,0 +1,246 @@
+{
+  "generated": "2026-12-12T06:33:03.7048091Z",
+  "configs": {
+    "tried": 16,
+    "ok": 12,
+    "fail": 4
+  },
+  "total": 47,
+  "hosts": [
+    {
+      "host": "bfzyapi.com",
+      "count": 5,
+      "api": "https://bfzyapi.com/api.php/provide/vod"
+    },
+    {
+      "host": "suoniapi.com",
+      "count": 5,
+      "api": "https://suoniapi.com/api.php/provide/vod"
+    },
+    {
+      "host": "cj.lziapi.com",
+      "count": 5,
+      "api": "https://cj.lziapi.com/api.php/provide/vod"
+    },
+    {
+      "host": "caiji.dyttzyapi.com",
+      "count": 4,
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "cj.ffzyapi.com",
+      "count": 3,
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod"
+    },
+    {
+      "host": "m3u8.apiyhzy.com",
+      "count": 3,
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/"
+    },
+    {
+      "host": "cj.yayazy.net",
+      "count": 2,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/"
+    },
+    {
+      "host": "api.apibdzy.com",
+      "count": 2,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/"
+    },
+    {
+      "host": "hhzyapi.com",
+      "count": 2,
+      "api": "https://hhzyapi.com/api.php/provide/vod"
+    },
+    {
+      "host": "api.wwzy.tv",
+      "count": 2,
+      "api": "https://api.wwzy.tv/api.php/provide/vod/"
+    },
+    {
+      "host": "360zy.com",
+      "count": 2,
+      "api": "https://360zy.com/api.php/provide/vod/"
+    },
+    {
+      "host": "caiji.maotaizy.cc",
+      "count": 2,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn/"
+    },
+    {
+      "host": "haiwaikan.com",
+      "count": 2,
+      "api": "https://haiwaikan.com/api.php/provide/vod"
+    },
+    {
+      "host": "subocaiji.com",
+      "count": 2,
+      "api": "https://subocaiji.com/api.php/provide/vod/"
+    },
+    {
+      "host": "jszyapi.com",
+      "count": 2,
+      "api": "https://jszyapi.com/api.php/provide/vod"
+    },
+    {
+      "host": "sdzyapi.com",
+      "count": 2,
+      "api": "http://sdzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "ikunzyapi.com",
+      "count": 2,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "api.guangsuapi.com",
+      "count": 2,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "caiji.dbzy5.com",
+      "count": 2,
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/josn/"
+    },
+    {
+      "host": "api.zuidapi.com",
+      "count": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/"
+    },
+    {
+      "host": "tyyszy.com",
+      "count": 1,
+      "api": "http://tyyszy.com/api.php/provide/vod"
+    },
+    {
+      "host": "api.ukuapi88.com",
+      "count": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/"
+    },
+    {
+      "host": "api.wujinapi.com",
+      "count": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "www.hongniuzy2.com",
+      "count": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/"
+    },
+    {
+      "host": "pg.fenwe078.cf",
+      "count": 1,
+      "api": "https://pg.fenwe078.cf/api.php/provide/vod/"
+    },
+    {
+      "host": "api.niuniuzy.me",
+      "count": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/"
+    },
+    {
+      "host": "caiji.moduapi.cc",
+      "count": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/"
+    },
+    {
+      "host": "zy.jinchancaiji.com",
+      "count": 1,
+      "api": "https://zy.jinchancaiji.com/api.php/provide/vod/"
+    },
+    {
+      "host": "cj.rycjapi.com",
+      "count": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "www.caiji.cyou",
+      "count": 1,
+      "api": "http://www.caiji.cyou/api.php/provide/vod/"
+    },
+    {
+      "host": "api.okzyw.net",
+      "count": 1,
+      "api": "https://api.okzyw.net/api.php/provide/vod/"
+    },
+    {
+      "host": "jyzyapi.com",
+      "count": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "tyyszyapi.com",
+      "count": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "www.lovedan.net",
+      "count": 1,
+      "api": "https://www.lovedan.net/api.php/provide/vod/"
+    },
+    {
+      "host": "mtzy.me",
+      "count": 1,
+      "api": "https://mtzy.me/api.php/provide/vod/"
+    },
+    {
+      "host": "caiji.kczyapi.com",
+      "count": 1,
+      "api": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/"
+    },
+    {
+      "host": "ffzy.tv",
+      "count": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/"
+    },
+    {
+      "host": "api.kuaifan.tv",
+      "count": 1,
+      "api": "https://api.kuaifan.tv/api.php/provide/vod"
+    },
+    {
+      "host": "api.wujinapi.net",
+      "count": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod/"
+    },
+    {
+      "host": "json02.heimuer.xyz",
+      "count": 1,
+      "api": "https://json02.heimuer.xyz/api.php/provide/vod/"
+    },
+    {
+      "host": "caiji.qhzyapi.com",
+      "count": 1,
+      "api": "https://caiji.qhzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "api.maoyanapi.top",
+      "count": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/"
+    },
+    {
+      "host": "www.huyaapi.com",
+      "count": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/"
+    },
+    {
+      "host": "www.ahjiuman.com",
+      "count": 1,
+      "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json"
+    },
+    {
+      "host": "collect.wolongzyw.com",
+      "count": 1,
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod/"
+    },
+    {
+      "host": "p2100.net",
+      "count": 1,
+      "api": "https://p2100.net/api.php/provide/vod/"
+    },
+    {
+      "host": "iqiyizyapi.com",
+      "count": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/"
+    }
+  ]
+}
