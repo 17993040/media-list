@@ -20,14 +20,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 2,
@@ -39,14 +39,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-12-12 21:19",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://58.54.146.106:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 3,
@@ -58,14 +58,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 4,
@@ -77,14 +77,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 5,
@@ -96,14 +96,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 6,
@@ -115,14 +115,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 7,
@@ -134,14 +134,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 8,
@@ -153,14 +153,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 9,
@@ -172,14 +172,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 10,
@@ -191,14 +191,14 @@
       "failCount": 0,
       "main": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://121.9.14.195:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 11,
@@ -210,7 +210,6 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
@@ -218,7 +217,8 @@
         "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv",
         "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 12,
@@ -230,7 +230,6 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
@@ -238,7 +237,8 @@
         "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 13,
@@ -250,7 +250,6 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
@@ -258,7 +257,8 @@
         "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv",
         "http://121.9.14.195:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 14,
@@ -270,14 +270,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-12-12 21:19",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 15,
@@ -289,14 +289,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://121.9.14.195:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 16,
@@ -308,13 +308,13 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 17,
@@ -326,13 +326,13 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/11/2026 20:50:00",
       "note": "",
       "backup": [
         "http://59.39.89.130:60901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 18,
@@ -344,13 +344,13 @@
       "failCount": 0,
       "main": "http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 19,
@@ -362,13 +362,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 20,
@@ -380,13 +380,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 21,
@@ -401,10 +401,10 @@
       "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": null,
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 22,
@@ -416,11 +416,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "华为云顶上｜待补"
+      "note": "华为云顶上｜待补",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 23,
@@ -432,14 +432,14 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 24,
@@ -454,11 +454,11 @@
       "note": "",
       "main": "http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 25,
@@ -470,14 +470,14 @@
       "failCount": 0,
       "main": "http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
         "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 26,
@@ -489,14 +489,14 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 27,
@@ -508,13 +508,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 28,
@@ -526,13 +526,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 29,
@@ -544,13 +544,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 30,
@@ -565,10 +565,10 @@
       "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://101.66.199.181:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 31,
@@ -584,7 +584,7 @@
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
       "backup": [],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 32,
@@ -596,14 +596,14 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://219.145.59.166:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 33,
@@ -618,10 +618,10 @@
       "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://101.66.199.181:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 34,
@@ -639,7 +639,7 @@
       "backup": [
         "http://112.27.5.218:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 35,
@@ -651,14 +651,14 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.27.5.218:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 36,
@@ -670,7 +670,6 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "实测改判",
@@ -678,7 +677,8 @@
         "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv",
         "http://153.0.171.163:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 37,
@@ -690,13 +690,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "实测改判",
       "backup": [
         "http://112.27.5.218:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 38,
@@ -711,11 +711,11 @@
       "note": "华为云顶上",
       "main": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://175.8.214.163:9002/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://fuxin.yunjifei.top:999/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 39,
@@ -727,13 +727,13 @@
       "failCount": 0,
       "main": "http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 40,
@@ -745,11 +745,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "华为云顶上"
+      "note": "华为云顶上",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 41,
@@ -765,7 +765,7 @@
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
       "backup": [],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 42,
@@ -777,13 +777,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 43,
@@ -795,13 +795,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 44,
@@ -819,7 +819,7 @@
       "backup": [
         "http://112.27.5.218:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 45,
@@ -831,13 +831,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://219.145.59.166:8888/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 46,
@@ -855,7 +855,7 @@
       "backup": [
         "http://112.27.5.218:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 47,
@@ -867,14 +867,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
-        "http://120.76.248.139/live/bfgd/4200000118.m3u8",
         "http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 48,
@@ -886,11 +885,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 49,
@@ -902,13 +901,13 @@
       "must": false,
       "lastLocal": "",
       "failCount": 1,
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "华为云顶上",
       "backup": [
         "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 50,
@@ -918,13 +917,13 @@
       "local": "fail",
       "must": false,
       "failCount": 1,
-      "lastPublish": "2026-12-12 15:13",
-      "backup": [],
       "lastLocal": "2026-12-12 21:19",
       "main": "http://61.221.215.25:8800/hls/9/index.m3u8",
       "cloud": "ok",
       "lastCloud": "12/11/2026 20:50:00",
-      "note": "本次未通过，保留观察 1/3"
+      "note": "本次未通过，保留观察 1/3",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 51,
@@ -936,13 +935,13 @@
       "failCount": 0,
       "main": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
       "lastLocal": "2026-12-12 21:24",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 52,
@@ -954,13 +953,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
-      "backup": [
-        "https://epg.pw/stream/568e26b29122e84e3527b97eca553332274777bdf39873fb234fb6581a3f6a59.m3u8"
-      ]
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 53,
@@ -987,11 +984,11 @@
       "must": false,
       "lastLocal": "",
       "failCount": 1,
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "本次未通过，保留观察 1/3"
+      "note": "本次未通过，保留观察 1/3",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 55,
@@ -1021,11 +1018,11 @@
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "华为云顶上",
       "failCount": 1,
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
         "http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 57,
@@ -1040,10 +1037,10 @@
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "本次未通过，保留观察 1/3",
       "failCount": 1,
-      "lastPublish": "2026-12-12 21:30",
       "backup": [
         "http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 58,
@@ -1098,13 +1095,13 @@
       "local": "fail",
       "must": false,
       "failCount": 1,
-      "lastPublish": "2026-12-12 15:13",
-      "backup": [],
       "lastLocal": "2026-12-12 21:19",
       "main": "http://61.221.215.25:8800/hls/41/index.m3u8",
       "cloud": "ok",
       "lastCloud": "12/11/2026 20:50:00",
-      "note": "本次未通过，保留观察 1/3"
+      "note": "本次未通过，保留观察 1/3",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 62,
@@ -1116,11 +1113,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/11/2026 20:50:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 63,
@@ -1138,7 +1135,7 @@
       "backup": [
         "http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv"
       ],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 64,
@@ -1154,7 +1151,7 @@
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
       "backup": [],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 65,
@@ -1185,7 +1182,7 @@
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
       "backup": [],
-      "lastPublish": "2026-12-12 21:30"
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 67,
@@ -1197,16 +1194,15 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "华为云顶上",
       "backup": [
         "http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+        "http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 68,
@@ -1294,11 +1290,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-12-12 21:19",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "云端顶上"
+      "note": "云端顶上",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 77,
@@ -1310,14 +1306,14 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "少儿",
       "backup": [
         "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
         "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 78,
@@ -1329,14 +1325,14 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "少儿",
       "backup": [
         "http://120.70.60.179:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 79,
@@ -1348,13 +1344,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "云端顶上",
       "backup": [
         "http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 80,
@@ -1366,29 +1362,27 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "戏曲·签名会过期"
+      "note": "戏曲·签名会过期",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 81,
       "group": "央视台",
       "gid": "cctv",
       "name": "CCTV+",
-      "main": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
+      "main": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
       "local": "untested",
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastPublish": "2026-12-12 21:30",
-      "backup": [
-        "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8"
-      ],
       "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "〔待补〕"
+      "note": "〔待补〕",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 82,
@@ -1400,11 +1394,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 83,
@@ -1416,11 +1410,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 84,
@@ -1432,11 +1426,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
-      "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "〔待补〕"
+      "note": "〔待补〕",
+      "cloud": "ok",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 85,
@@ -1448,11 +1442,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
-      "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "〔待补〕"
+      "note": "〔待补〕",
+      "cloud": "ok",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 86,
@@ -1464,11 +1458,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 87,
@@ -1480,11 +1474,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
-      "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "〔待补〕"
+      "note": "〔待补〕",
+      "cloud": "ok",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 88,
@@ -1496,11 +1490,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 89,
@@ -1512,11 +1506,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 90,
@@ -1528,11 +1522,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 91,
@@ -1544,11 +1538,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": ""
+      "note": "",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 92,
@@ -1560,11 +1554,11 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "〔待补〕"
+      "note": "〔待补〕",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 93,
@@ -1576,13 +1570,13 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "lastPublish": "2026-12-12 21:30",
       "cloud": "ok",
       "lastCloud": "12/12/2026 20:00:00",
       "note": "",
       "backup": [
         "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u"
-      ]
+      ],
+      "lastPublish": "2026-12-13 05:37"
     },
     {
       "seq": 95,
@@ -1594,12 +1588,12 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "",
-      "backup": [],
-      "lastPublish": "2026-12-12 21:30",
-      "cloud": "fail",
       "lastCloud": "12/12/2026 20:00:00",
-      "note": "〔待补〕"
+      "note": "〔待补〕",
+      "cloud": "ok",
+      "backup": [],
+      "lastPublish": "2026-12-13 05:37"
     }
   ],
-  "updated": "2026-12-13 04:56:39"
+  "updated": "2026-12-13 05:37"
 }
