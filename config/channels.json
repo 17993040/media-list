@@ -940,8 +940,10 @@
       "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": null,
-      "backup": [],
-      "lastPublish": "2026-12-12 12:15"
+      "lastPublish": "2026-12-12 12:15",
+      "backup": [
+        "https://epg.pw/stream/568e26b29122e84e3527b97eca553332274777bdf39873fb234fb6581a3f6a59.m3u8"
+      ]
     },
     {
       "seq": 53,
@@ -1558,22 +1560,6 @@
       "lastPublish": "2026-12-12 12:15"
     },
     {
-      "seq": 94,
-      "group": "卫视频道",
-      "gid": "ws",
-      "name": "东森美洲卫视",
-      "main": "https://epg.pw/stream/568e26b29122e84e3527b97eca553332274777bdf39873fb234fb6581a3f6a59.m3u8",
-      "local": "untested",
-      "must": false,
-      "failCount": 0,
-      "lastLocal": "",
-      "lastCloud": "",
-      "note": "",
-      "cloud": "ok",
-      "backup": [],
-      "lastPublish": "2026-12-12 12:15"
-    },
-    {
       "seq": 95,
       "group": "卫视频道",
       "gid": "ws",
@@ -1654,5 +1640,5 @@
       "lastPublish": "2026-12-12 12:15"
     }
   ],
-  "updated": "2026-12-12 12:15"
+  "updated": "2026-12-12 12:15:40"
 }
