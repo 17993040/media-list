@@ -3,7 +3,8 @@
 # 只改 live-all3.m3u / live-all3-full.m3u，不碰两个点播 JSON（点播由云端维护）
 
 param(
-  [string]$Root = (Split-Path $PSScriptRoot -Parent)
+  [string]$Root = (Split-Path $PSScriptRoot -Parent),
+  [switch]$NoWriteBack
 )
 
 $ErrorActionPreference = 'Stop'
@@ -17,7 +18,7 @@ $chs = $cfg.channels
 
 # 【钉线表】唯一的"人工确认主线"来源就是 config/pins.json，本文件不再写死任何地址。
 # pins 每台可带 backups[] 与 mustKeep；mustKeep 的台被判死也不许自动换线，只报警。
-$PinMap = @{}; $PinBak = @{}; $MustKeep = @{}
+$PinMap = @{}; $PinBak = @{}; $MustKeep = @{}; $DropHosts = @()
 $pinsPath = Join-Path $Root 'config/pins.json'
 if (Test-Path -LiteralPath $pinsPath) {
   try {
@@ -28,6 +29,7 @@ if (Test-Path -LiteralPath $pinsPath) {
       if ($p.backups) { $PinBak[[string]$p.name] = @($p.backups | Where-Object { $_ }) }
       if ($p.mustKeep) { $MustKeep[[string]$p.name] = $true }
     }
+    if ($pinsObj.dropHosts) { $DropHosts = @($pinsObj.dropHosts | Where-Object { $_ }) }
     Write-Host ("pins.json 已加载：钉住 " + $PinMap.Count + " 台 / mustKeep " + $MustKeep.Count + " 台")
   } catch { Write-Host ("pins.json 解析失败，按无钉线发布：" + $_.Exception.Message) }
 } else { Write-Host "pins.json 不存在，按无钉线发布" }
@@ -75,6 +77,7 @@ function Test-HomeForm([string]$u) { return [bool]($u -and ($u -match '/tsfile/l
 function Test-Blocked([string]$u) {
   if (-not $u) { return $false }
   if ($BlackSet.ContainsKey([string]$u)) { return $true }
+  foreach ($hp in $DropHosts) { if ($u -like "*$hp*") { return $true } }
   return (-not (Test-HomeForm ([string]$u)) -and $DeadSet.ContainsKey([string]$u))
 }
 if (-not $chs) { throw 'channels.json 缺少 channels 字段' }
@@ -183,6 +186,33 @@ if ($chs.Count -lt 70) { throw ("台数异常（$($chs.Count) 台，低于 70）
 
 [IO.File]::WriteAllText((Join-Path $Root 'live-all3.m3u'), $sbMain.ToString(), [Text.UTF8Encoding]::new($false))
 [IO.File]::WriteAllText((Join-Path $Root 'live-all3-full.m3u'), $sbFull.ToString(), [Text.UTF8Encoding]::new($false))
+
+# ---------- 2b. 回写 channels.json：本次实际发布的线写回主线，第二天不用再猜 ----------
+# 只改 main / backup / lastPublish，其余字段（seq/group/must/note…）原样保留。
+if (-not $NoWriteBack) {
+  $nowWb = [datetime]::UtcNow.AddHours(8)
+  $wbChg = 0
+  foreach ($c in $chs) {
+    $u = [string]$newMap[$c.name]
+    if (-not $u) { continue }
+    if ([string]$c.main -ne $u) { $c.main = $u; $wbChg++ }
+    $bk = @()
+    $candB = @($c.backup) + $(if ($PinBak.ContainsKey($c.name)) { $PinBak[$c.name] } else { @() })
+    foreach ($b in $candB) {
+      if (-not $b) { continue }
+      if ([string]$b -eq $u) { continue }
+      if (Test-Blocked ([string]$b)) { continue }
+      if ($bk -contains [string]$b) { continue }
+      $bk += [string]$b
+      if ($bk.Count -ge 3) { break }
+    }
+    $c | Add-Member -NotePropertyName backup -NotePropertyValue $bk -Force
+    $c | Add-Member -NotePropertyName lastPublish -NotePropertyValue $nowWb.ToString('yyyy-MM-dd HH:mm') -Force
+  }
+  $cfg | Add-Member -NotePropertyName updated -NotePropertyValue $nowWb.ToString('yyyy-MM-dd HH:mm') -Force
+  [IO.File]::WriteAllText((Join-Path $Root 'config/channels.json'), (($cfg | ConvertTo-Json -Depth 10) + "`n"), [Text.UTF8Encoding]::new($false))
+  Write-Host "channels.json 已回写：$wbChg 台主线变更"
+}
 
 # ---------- 3. 统计 ----------
 $total = $chs.Count
