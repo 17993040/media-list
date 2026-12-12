@@ -218,6 +218,11 @@ if (-not $NoWriteBack) {
   $cfg | Add-Member -NotePropertyName updated -NotePropertyValue $nowWb.ToString('yyyy-MM-dd HH:mm') -Force
   [IO.File]::WriteAllText((Join-Path $Root 'config/channels.json'), (($cfg | ConvertTo-Json -Depth 10) + "`n"), [Text.UTF8Encoding]::new($false))
   Write-Host "channels.json 已回写：$wbChg 台主线变更"
+  # 工作流的 git add 列表里没有这个文件（改 workflow 要 workflow scope，本机没有），
+  # 这里自己把它放进暂存区，后面工作流的 commit 就会一并提交。本机没装 git 就跳过。
+  try {
+    if (Get-Command git -ErrorAction SilentlyContinue) { & git -C $Root add 'config/channels.json' 2>$null }
+  } catch { Write-Host "暂存 channels.json 失败（不影响清单发布）：$($_.Exception.Message)" }
 }
 
 # ---------- 3. 统计 ----------
