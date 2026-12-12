@@ -1,8 +1,8 @@
 {
   "site": [
     {
-      "id": "239aa4a0-5933-4c12-9f2d-30b6309d1c91",
-      "key": "af58b4c5-a0ff-46b4-8ff6-90858a89ad41",
+      "id": "d893eed9-b56e-42d0-a970-b3dbfec8a300",
+      "key": "51555bcd-be68-461d-888c-ccf51a3b3374",
       "name": "建安采集",
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
       "playUrl": "",
@@ -12,12 +12,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "147063be-a89f-4d32-9fd6-101564366edd",
-      "key": "dec9a996-b3a8-40dd-89c8-f9efe4a4866f",
+      "id": "c523fb44-4de1-46a4-864f-54bd78ae4aed",
+      "key": "179bbb54-644a-45fd-b474-19f1c401c2a6",
       "name": "电影天堂",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -27,12 +27,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "d2cff9f5-9348-4e36-bbbc-619b1c2031fc",
-      "key": "d9ebe5a4-cd41-4201-b1f3-1b47e31156ab",
+      "id": "6c0032b6-562e-4d54-a560-0e1dc8d22535",
+      "key": "4aec3814-7313-4071-a216-687875452617",
       "name": "非凡资源",
       "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -42,12 +42,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "14a1bb4a-156f-49ba-b6f8-5b9e4fd9e4ce",
-      "key": "ca77a508-15e8-4c8e-a4e8-8734e0d1a33c",
+      "id": "f8a745be-1e0f-4aa1-94fd-a970f3af5ade",
+      "key": "1fa255ec-9c70-48d4-8441-277ff10a38e9",
       "name": "360资源",
       "api": "https://360zy.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -57,12 +57,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "b1585c8b-87ba-48e2-883e-ec1ba7f4f850",
-      "key": "d8bf734e-8e33-4b8c-b439-2669edcdcff4",
+      "id": "21c66445-552d-409a-b2de-32cccd21ea2d",
+      "key": "06f45a76-b2bc-40fb-975c-0e4eee8d2dcf",
       "name": "光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -72,12 +72,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "90b197d4-8c90-4c67-9616-22114fd90ba1",
-      "key": "95e444d5-9b37-455a-999c-988930c3e565",
+      "id": "5e0d9adc-005d-4e70-9d8d-125373eb4564",
+      "key": "f326408c-b2d1-415d-878b-60c6e6637503",
       "name": "最大资源",
       "api": "https://api.zuidapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -87,12 +87,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "cc47a219-5e0f-4e9d-8f00-c374b78e3749",
-      "key": "caf19c01-b902-4b45-be40-09f30c643154",
+      "id": "89157d4d-2ffe-4783-bb3d-820f937b5d62",
+      "key": "4f44e20b-f447-41cc-a578-9ea047827871",
       "name": "暴风资源",
       "api": "https://bfzyapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -102,12 +102,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "9b6cc854-99af-4439-a915-71140e3bd30b",
-      "key": "d0d45955-d860-4122-9596-0e3120905d63",
+      "id": "1b280350-21a2-4929-bce0-8475113a042a",
+      "key": "b14351ea-fee4-447e-b9bd-81a4282e2c8f",
       "name": "量子资源",
       "api": "https://cj.lziapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -117,12 +117,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "e27cbc58-080f-4159-b145-f7b713b73f4d",
-      "key": "f5a6896a-068a-439a-9c8e-c7a259a1cacb",
+      "id": "5c0c9c13-180c-4601-8a5a-eb8e63375f1a",
+      "key": "157d4f86-9cb5-434a-a60b-8ccd00ee8fcb",
       "name": "极速资源",
       "api": "https://jszyapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -132,12 +132,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "34fd25d6-3e1f-423a-8318-06584f6e138a",
-      "key": "8dff2e95-89eb-442a-b4b8-3f8d99ac44b1",
+      "id": "d942e4a8-829c-40bb-b9a7-9de1ec1958a0",
+      "key": "f282910a-7305-41ba-9a8b-f68cb5dbe38a",
       "name": "红牛资源",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -147,12 +147,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "c6347110-3e11-4dad-ba45-317b781eb6aa",
-      "key": "3d7fca9b-ab9e-4f39-bfd0-7fd6cac0fe1e",
+      "id": "e35d6f2d-fd06-485c-ab2a-ae427a28879b",
+      "key": "b2365343-be41-42f0-833c-b9cd47eed6f0",
       "name": "红牛资源二",
       "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "playUrl": "",
@@ -162,12 +162,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "89f2141d-82b4-47ac-b88c-dca78b6c6218",
-      "key": "a24f9603-d113-4153-9da7-3a32aee7ec81",
+      "id": "1d283060-a831-48a3-9970-ee0e5c657835",
+      "key": "0d2f6f89-66bb-48e3-8ee6-fd52a34d789a",
       "name": "虎牙资源",
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "playUrl": "",
@@ -177,12 +177,12 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "a0d74b4c-e916-471a-afca-b26a8a45379e",
-      "key": "78a665b5-4cfc-4299-9a4a-cdc256a785fd",
+      "id": "a9c9434f-4107-41ec-9e33-b99d68f7f2a3",
+      "key": "732fa27d-3ac7-4857-91f4-b7294e0507b0",
       "name": "魔都资源（直链）",
       "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "playUrl": "",
@@ -192,14 +192,14 @@
       "ext": "",
       "categories": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     }
   ],
   "analyze": [
     {
-      "id": "c0b25ccc-fe89-4808-8e85-5e90d7cf9609",
-      "key": "ed73763a-2bcb-4868-9595-15a5279a0443",
+      "id": "32192319-7708-40ed-be66-f633fc591a71",
+      "key": "51b4fa56-32fa-4a86-bc4a-13a0fead54d8",
       "name": "聚合解析1",
       "api": "https://jx.xmflv.com/?url=",
       "type": 1,
@@ -207,12 +207,12 @@
       "headers": {},
       "script": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "0e12d46b-2ecc-467f-818a-207e13ab4cb6",
-      "key": "d13b456c-f5b0-4425-931e-8e85b6efd599",
+      "id": "27ced232-753d-4e0f-b74c-46816cb5b5fb",
+      "key": "fda3d048-8fcb-4fcb-a2fb-b51f286bba50",
       "name": "聚合解析2",
       "api": "https://jx.playerjy.com/?url=",
       "type": 1,
@@ -220,12 +220,12 @@
       "headers": {},
       "script": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "823cef5c-4ef7-4d2e-833c-9eff67ab7006",
-      "key": "20367dbb-94c2-4168-b6a7-895dbfc1be00",
+      "id": "5c542d5f-2823-4ed5-a3c4-51a1e09ccadd",
+      "key": "b8aa6819-a233-4e54-b37e-cb59dc35a573",
       "name": "聚合解析3",
       "api": "https://jx.parwix.com:4433/?url=",
       "type": 1,
@@ -233,36 +233,62 @@
       "headers": {},
       "script": "",
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     }
   ],
   "iptv": [
     {
-      "id": "760f25d9-757d-4e66-9a3f-107e06709f23",
-      "key": "6585c0bd-3e3f-4946-9d81-f63925999dd9",
-      "name": "IPTV 总包（78台）",
+      "id": "cf4c4c69-c54a-41cf-ae26-9a4bc9d70961",
+      "key": "3aae2c2d-8399-4baf-9d42-78ea62b85ca6",
+      "name": "直播-加速1",
       "api": "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
       "type": 1,
       "epg": "https://epg.112114.eu.org/?ch={name}&date={date}",
       "logo": "https://epg.112114.eu.org/logo/{name}.png",
       "headers": {},
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     },
     {
-      "id": "fb66e51c-b1ea-4f20-9d2e-c8081706a2c9",
-      "key": "0d4b1de2-97b6-4c5f-9c49-4ee11453de56",
-      "name": "IPTV 全量（可切线路）",
+      "id": "030714aa-f407-412c-a22d-9c4040be1b63",
+      "key": "fa7eed8f-63a8-44a1-8960-6401a5caf815",
+      "name": "直播-直连",
+      "api": "https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
+      "type": 1,
+      "epg": "https://epg.112114.eu.org/?ch={name}&date={date}",
+      "logo": "https://epg.112114.eu.org/logo/{name}.png",
+      "headers": {},
+      "isActive": true,
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
+    },
+    {
+      "id": "741ad91b-5583-4f66-8159-d44d3dc0c687",
+      "key": "e6412104-6645-41b8-bbe5-b4f1fd4cac10",
+      "name": "直播-全量",
       "api": "https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/live-all3-full.m3u",
       "type": 1,
       "epg": "https://epg.112114.eu.org/?ch={name}&date={date}",
       "logo": "https://epg.112114.eu.org/logo/{name}.png",
       "headers": {},
       "isActive": true,
-      "createdAt": 1797085670781,
-      "updatedAt": 1797085670781
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
+    },
+    {
+      "id": "3de5c837-a6a3-4410-b14a-95dc454c17ff",
+      "key": "7505e5f7-a6fd-47ba-8b48-304ce426ce30",
+      "name": "直播-备用",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/17993040/media-list/main/live-all3.m3u",
+      "type": 1,
+      "epg": "https://epg.112114.eu.org/?ch={name}&date={date}",
+      "logo": "https://epg.112114.eu.org/logo/{name}.png",
+      "headers": {},
+      "isActive": true,
+      "createdAt": 1797086177898,
+      "updatedAt": 1797086177898
     }
   ]
 }
