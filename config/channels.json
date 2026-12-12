@@ -186,18 +186,18 @@
       "group": "央视台",
       "gid": "cctv",
       "name": "CCTV-9",
-      "main": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
       "local": "ok",
       "must": true,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "",
       "cloud": "ok",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
       "backup": [
         "http://121.9.14.195:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 11,
@@ -338,16 +338,16 @@
       "group": "卫视频道",
       "gid": "sat",
       "name": "北京卫视",
-      "main": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
       "local": "ok",
       "cloud": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": null,
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
       "backup": [],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 19,
@@ -441,36 +441,36 @@
       "group": "卫视频道",
       "gid": "sat",
       "name": "吉林卫视",
-      "main": "http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
       "local": "ok",
       "cloud": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
       "backup": [
         "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 25,
       "group": "卫视频道",
       "gid": "sat",
       "name": "黑龙江卫视",
-      "main": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
       "local": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": "",
       "cloud": "ok",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8",
       "backup": [
         "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 26,
@@ -691,34 +691,34 @@
       "group": "卫视频道",
       "gid": "sat",
       "name": "海南卫视",
-      "main": "http://fuxin.yunjifei.top:999/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
       "local": "untested",
       "cloud": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "",
       "lastCloud": "2026-12-10T20:50:00.173Z",
       "note": "华为云顶上",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
       "backup": [
         "http://175.8.214.163:9002/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 39,
       "group": "卫视频道",
       "gid": "sat",
       "name": "重庆卫视",
-      "main": "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
       "local": "ok",
       "cloud": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:00:00.609Z",
       "note": "",
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
       "backup": [],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 40,
@@ -911,18 +911,18 @@
       "group": "港澳台",
       "gid": "hmt",
       "name": "东森超视",
-      "main": "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
       "local": "ok",
       "cloud": "ok",
       "must": false,
       "failCount": 0,
-      "lastLocal": "2026-11-20 16:44:20",
       "lastCloud": "2026-12-11T20:50:00.274Z",
       "note": null,
+      "lastPublish": "2026-12-12 15:13",
+      "main": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
       "backup": [
         "http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8"
       ],
-      "lastPublish": "2026-12-12 15:13"
+      "lastLocal": "2026-12-12 21:24"
     },
     {
       "seq": 52,
@@ -1571,5 +1571,5 @@
       "lastPublish": "2026-12-12 15:13"
     }
   ],
-  "updated": "2026-12-12 21:19"
+  "updated": "2026-12-12 21:24"
 }
