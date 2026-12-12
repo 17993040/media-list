@@ -92,6 +92,24 @@ function Test-Blocked([string]$u) {
   foreach ($hp in $DropHosts) { if ($u -like "*$hp*") { return $true } }
   return (-not (Test-HomeForm ([string]$u)) -and $DeadSet.ContainsKey([string]$u))
 }
+# 永久拉黑（dropUrls / dropHosts）不参与"本地优先"，本地也翻不了案
+function Test-HardBlocked([string]$u) {
+  if (-not $u) { return $false }
+  if ($BlackSet.ContainsKey([string]$u)) { return $true }
+  foreach ($hp in $DropHosts) { if ($u -like "*$hp*") { return $true } }
+  return $false
+}
+# 本地结论优先（2026-12-12）：台表 lastLocal 比 lastCloud 新，说明这台是本地在家里
+# 实测并改过线的，机房结论（cloud=fail / gate 判死）不能反过来把它换掉，只报警。
+function Test-LocalNewer($c) {
+  $ll = [string]$c.lastLocal; $lc = [string]$c.lastCloud
+  if (-not $ll) { return $false }
+  if (-not $lc) { return $true }
+  $a = [datetime]::MinValue; $b = [datetime]::MinValue
+  if (-not [datetime]::TryParse($ll, [ref]$a)) { return $false }
+  if (-not [datetime]::TryParse($lc, [ref]$b)) { return $true }
+  return ($a -gt $b)
+}
 if (-not $chs) { throw 'channels.json 缺少 channels 字段' }
 $missP = @()
 foreach ($k in $PinMap.Keys) { if (-not (@($chs | Where-Object { $_.name -eq $k }).Count)) { $missP += $k } }
@@ -137,8 +155,10 @@ foreach ($c in $chs) {
   $liveUrl = $null
   if ($c.main) { $liveUrl = [string]$c.main }
   # 家宽形态的主线：机房永远测不通，cloud=fail 也不换线，否则天天把能看的换成死源
+  # 本地结论更新（lastLocal > lastCloud）时同样不换：本地是在家里实测过的，机房判死不作数
   $homeForm = Test-HomeForm ([string]$c.main)
-  if ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm)) {
+  $localNewer = Test-LocalNewer $c
+  if ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm -and -not $localNewer)) {
     foreach ($b in @($c.backup)) { if ($b -and -not (Test-Blocked ([string]$b))) { $liveUrl = [string]$b; break } }
   }
 
@@ -148,8 +168,9 @@ foreach ($c in $chs) {
     if (Test-Blocked ([string]$liveUrl)) {
       $gateBlocked += $c.name
     }
-  } elseif ($gateFresh -and $liveUrl -and (Test-Blocked ([string]$liveUrl))) {
+  } elseif ($gateFresh -and $liveUrl -and (Test-Blocked ([string]$liveUrl)) -and ((-not $localNewer) -or (Test-HardBlocked ([string]$liveUrl)))) {
     # 公网主线被判死：换成没被判死的备线，绝不把死链塞进主清单
+    # 例外：本地结论更新且不是永久拉黑 → 以本地为准，不换线（只记一条提示）
     $alt = $null
     $bakAll = @($c.backup) + $(if ($PinBak.ContainsKey($c.name)) { $PinBak[$c.name] } else { @() })
     foreach ($b in $bakAll) {
@@ -219,7 +240,9 @@ if (-not $NoWriteBack) {
     if (-not $u) { continue }
     if ([string]$c.main -ne $u) { $c.main = $u; $wbChg++ }
     if (-not ($gateBlocked -contains $c.name)) {
-      if ([string]$c.cloud -ne 'ok') { $c | Add-Member -NotePropertyName cloud -NotePropertyValue 'ok' -Force }
+      # 不再强贴 cloud='ok'（2026-12-12）：发布不等于测活，贴 ok 会把云端 fail 洗成假 ok。
+      # 只有探活结果里真有这条、确实判活的，才把 cloud 置 ok。
+      if ([string]$c.cloud -ne 'ok' -and $OkSet.ContainsKey([string]$u)) { $c | Add-Member -NotePropertyName cloud -NotePropertyValue 'ok' -Force }
     }
     $bk = @()
     $candB = @($c.backup) + $(if ($PinBak.ContainsKey($c.name)) { $PinBak[$c.name] } else { @() })
