@@ -19,8 +19,8 @@
       "isAdult": false
     },
     {
-      "name": "api.niuniuzy.me",
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -36,11 +36,6 @@
     {
       "name": "百度资源",
       "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "cj.yayazy.net",
-      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
