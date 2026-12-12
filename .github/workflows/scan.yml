@@ -1,11 +1,9 @@
-name: 每日扫源
+name: 每日扫源（已迁华为云）
 
-# 班次（2026-12-12 起）：03:00 采集（本文件）→ 候选并入 probe-queue → 03:30 华为云探活测这份队列
-#   → 04:00 每日补源 → 台标鉴定 → 每日发布。候选当天就进队列，不再等次日才被云端测到。
+# 2026-12-12 起：扫源主链路在华为云上海函数 scan-cn（TIMER 每日 02:30，出口能进国内运营商 EPG）。
+# GitHub runner 出口扫国内源恒为 0（实测 913 个编号 alive=0），本文件只留 workflow_dispatch 手动排障入口，
+# 定时与“候选并入测活队列”逻辑已删除（建队改由 media-maintain/scripts/build-queue.ps1 统一负责）。
 on:
-  schedule:
-    # 北京 03:00（UTC 19:00 前一天）
-    - cron: '0 19 * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,87 +17,21 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    env:
-      MIN_ALIVE: '20'
     steps:
       - name: 取仓库
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: 探接口扫源
+      - name: 探接口扫源（GitHub 出口，仅排障用）
         shell: pwsh
         run: |
           ./scripts/cloud/scan_sources.ps1 -Throttle 6
 
-      - name: 零结果保护 + 提交产物
-        run: |
-          ALIVE=0
-          if [ -f out/candidates.json ]; then
-            ALIVE=$(python3 -c "import json;print(int(json.load(open('out/candidates.json')).get('alive') or 0))")
-          fi
-          echo "本轮存活数: $ALIVE (阈值 $MIN_ALIVE)"
-          if [ "$ALIVE" -lt "$MIN_ALIVE" ]; then
-            echo "::warning::GitHub 出口探不到国内源（alive=$ALIVE），保留上一版候选池，不覆盖"
-            git checkout -- out/candidates.json out/pending.m3u 2>/dev/null || true
-            exit 0
-          fi
-          git config user.name "live-scan-bot"
-          git config user.email "live-scan-bot@users.noreply.github.com"
-          git add out/candidates.json out/pending.m3u || true
-          if git diff --cached --quiet; then
-            echo "无变更"
-          else
-            git commit -m "scan: $(date -u '+%Y-%m-%d %H:%M') UTC"
-            git push
-          fi
-
-      - name: 本轮候选并入测活队列（当天就能被华为云测到）
-        run: |
-          python3 - <<'PY'
-          import json, pathlib, re, datetime
-          q = pathlib.Path("probe-queue.txt")
-          cj = pathlib.Path("out/candidates.json")
-          if not q.exists() or not cj.exists():
-              print("缺文件，跳过")
-              raise SystemExit(0)
-          d = json.loads(cj.read_text(encoding="utf-8"))
-          cand = [x.get("url", "").strip() for x in d.get("candidates", []) if x.get("url")]
-          priv = re.compile(r'^https?://(127\.|localhost[:/]|10\.|192\.168\.|169\.254\.|\[::1\])|^https?://172\.(1[6-9]|2\d|3[01])\.')
-          lines = q.read_text(encoding="utf-8").splitlines()
-          head = [l for l in lines if l.startswith("#")]
-          urls = [l.strip() for l in lines if l.strip() and not l.startswith("#")]
-          have = set(urls)
-          added = 0
-          for u in cand:
-              if not u.startswith("http") or priv.match(u) or u in have:
-                  continue
-              urls.append(u)
-              have.add(u)
-              added += 1
-              if added >= 300:
-                  break
-          ts = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S")
-          head = [l for l in head if not l.startswith("# total=") and not l.startswith("# ts=")]
-          head.append("# ts=" + ts + " +0800")
-          head.append("# total=" + str(len(urls)))
-          q.write_text("\n".join(head + urls) + "\n", encoding="utf-8")
-          print("并入候选 %d 条，队列共 %d 条" % (added, len(urls)))
-          PY
-          git config user.name "live-scan-bot"
-          git config user.email "live-scan-bot@users.noreply.github.com"
-          git add probe-queue.txt
-          if git diff --cached --quiet; then
-            echo "队列无变化"
-          else
-            git commit -m "scan: 候选并入测活队列 $(date -u '+%Y-%m-%d %H:%M') UTC"
-            git push
-          fi
-
       - name: 摘要
         if: always()
         run: |
-          echo "### 扫源结果" >> $GITHUB_STEP_SUMMARY
+          echo "扫源主链路在华为云 scan-cn（02:30）；本处结果仅排障，不写回仓库。" >> $GITHUB_STEP_SUMMARY
           if [ -f out/candidates.json ]; then
             python3 - <<'PY' >> $GITHUB_STEP_SUMMARY
           import json
@@ -109,6 +41,4 @@ jobs:
           print("- 认出: %d" % len(d.get('candidates', [])))
           print("- 待认: %d" % len(d.get('pending', [])))
           PY
-          else
-            echo "- 无产物" >> $GITHUB_STEP_SUMMARY
           fi
