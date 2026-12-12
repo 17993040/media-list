@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-12T15:46:20.561Z",
+  "updated": "2026-12-12T15:50:39.679Z",
   "groups": [
     {
       "key": "p:/yyv{n}/{n}/{n}/zWaAqEymrd{n}/video/index.m{n}u{n}",
       "keep": {
         "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
         "name": "api.niuniuzy.me",
-        "score": 15750,
+        "score": 15747,
         "res": "1920x1080",
         "bw": 404
       },
       "mirrors": [
         {
-          "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-          "name": "最大资源"
+          "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+          "name": "鸭鸭资源"
         },
         {
           "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
@@ -24,8 +24,8 @@
   ],
   "mirrors": [
     {
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "name": "最大资源",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "name": "鸭鸭资源",
       "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
       "mirrorName": "api.niuniuzy.me",
       "key": "p:/yyv{n}/{n}/{n}/zWaAqEymrd{n}/video/index.m{n}u{n}"
