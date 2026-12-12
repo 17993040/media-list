@@ -81,6 +81,9 @@ function Test-Blocked([string]$u) {
   return (-not (Test-HomeForm ([string]$u)) -and $DeadSet.ContainsKey([string]$u))
 }
 if (-not $chs) { throw 'channels.json 缺少 channels 字段' }
+$missP = @()
+foreach ($k in $PinMap.Keys) { if (-not (@($chs | Where-Object { $_.name -eq $k }).Count)) { $missP += $k } }
+if ($missP.Count -gt 0) { Write-Host ("警告：pins 里的台在 channels.json 找不到，钉线已失效：" + ($missP -join '、')) }
 
 # ---------- 1. 读上一版清单，用于算新增 / 删除 / 换线 ----------
 $prevMap = @{}
@@ -122,7 +125,7 @@ foreach ($c in $chs) {
   # 家宽形态的主线：机房永远测不通，cloud=fail 也不换线，否则天天把能看的换成死源
   $homeForm = Test-HomeForm ([string]$c.main)
   if ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm)) {
-    foreach ($b in @($c.backup)) { if ($b) { $liveUrl = [string]$b; break } }
+    foreach ($b in @($c.backup)) { if ($b -and -not (Test-Blocked ([string]$b))) { $liveUrl = [string]$b; break } }
   }
 
   # 钉线优先（pins.json）。钉线被判死也不自动换，只记入 Gate 报警
@@ -196,6 +199,9 @@ if (-not $NoWriteBack) {
     $u = [string]$newMap[$c.name]
     if (-not $u) { continue }
     if ([string]$c.main -ne $u) { $c.main = $u; $wbChg++ }
+    if (-not ($gateBlocked -contains $c.name)) {
+      if ([string]$c.cloud -ne 'ok') { $c | Add-Member -NotePropertyName cloud -NotePropertyValue 'ok' -Force }
+    }
     $bk = @()
     $candB = @($c.backup) + $(if ($PinBak.ContainsKey($c.name)) { $PinBak[$c.name] } else { @() })
     foreach ($b in $candB) {
@@ -304,6 +310,9 @@ $gateTxt = if (-not $gateFresh) { '测活结果不新鲜，本次不做判死替
            elseif ($gateSwapped.Count -eq 0 -and $gateBlocked.Count -eq 0) { '无死链，未改动' }
            else { "替换 $(@($gateSwapped).Count) 台$(if(@($gateSwapped).Count){'（'+((@($gateSwapped) | Select-Object -First 5) -join '、')+'）'}) / 钉线被判死保留 $(@($gateBlocked).Count) 台$(if(@($gateBlocked).Count){'（'+((@($gateBlocked) | Select-Object -First 5) -join '、')+'）'})" }
 [void]$sbNote.Append("发布前 Gate：$gateTxt`n")
+$crit = @($gateBlocked | Where-Object { $MustKeep.ContainsKey([string]$_) })
+if ($crit.Count -gt 0) { [void]$sbNote.Append("【严重】关键台被判死、按钉线保留未换：$($crit -join '、')（请本地实测后改 pins.json）`n") }
+if ($missP.Count -gt 0) { [void]$sbNote.Append("【警告】pins 里的台在 channels.json 找不到：$($missP -join '、')`n") }
 $vodDelTxt = ''
 if ($vodDeleted.Count -gt 0) {
   $dl = @($vodDeleted | Select-Object -First 3)
