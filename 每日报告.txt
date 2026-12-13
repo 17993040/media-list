@@ -1,8 +1,8 @@
 # 影视源每日报告
 
-- 生成时间：2026-12-13 07:53:14 北京时间
-- 直播 91 台（有源 80 / 待补 11 / 华为云已测 77，无源未入清单 11）
-- 清单条目：主线 80 条 / 全量 165 条（无源未入清单 11 台）
+- 生成时间：2026-12-14 05:25:59 北京时间
+- 直播 91 台（有源 81 / 待补 10 / 华为云已测 79，无源未入清单 10）
+- 清单条目：主线 81 条 / 全量 170 条（无源未入清单 10 台）
 
 ## 新增直播
 东森新闻、中天新闻、华视、公视、三立新闻、Now90s、明珠台、无线新闻台、ViuTV、HOY TV、澳视
@@ -14,22 +14,24 @@
 - CHC电影：有源，备线 1 条，云端顶上
 - 梨园：有源，备线 0 条，戏曲·签名会过期
 
-## 点播站（9 个，通过 9）
-- OK 奥斯卡资源网：m3u8-alive（已验证出片）
-- OK SL资源：m3u8-alive（已验证出片）
-- OK www.mdzyapi.com：m3u8-alive（已验证出片）
-- OK cj.yayazy.net：m3u8-alive（已验证出片）
-- OK 155资源站：m3u8-alive（已验证出片）
-- OK 建安采集：api-page
-- OK 百度资源：m3u8-alive（已验证出片）
+## 点播站（11 个，通过 11）
+- OK slapibf.com：m3u8-alive（已验证出片）
+- OK 魔都资源：m3u8-alive（已验证出片）
 - OK api.niuniuzy.me：m3u8-alive（已验证出片）
+- OK aosikazy.com：m3u8-alive（已验证出片）
+- OK 155api.com：m3u8-alive（已验证出片）
+- OK 最大资源：m3u8-alive（已验证出片）
 - OK api.wujinapi.me：m3u8-alive（已验证出片）
+- OK 建安采集：api-page
+- OK api.apibdzy.com：m3u8-alive（已验证出片）
+- OK sdzyapi.com：m3u8-alive（已验证出片）
+- OK cj.yayazy.net：m3u8-alive（已验证出片）
 
 ## 全部台状态
 - [央视台] CCTV-1：主线有，备线 2，cloud=ok
 - [央视台] CCTV-2：主线有，备线 2，cloud=ok
 - [央视台] CCTV-3：主线有，备线 2，cloud=ok
-- [央视台] CCTV-4：主线有，备线 2，cloud=ok
+- [央视台] CCTV-4：主线有，备线 3，cloud=ok
 - [央视台] CCTV-5：主线有，备线 2，cloud=ok
 - [央视台] CCTV-5+：主线有，备线 2，cloud=ok
 - [央视台] CCTV-6：主线有，备线 2，cloud=ok
@@ -41,7 +43,7 @@
 - [央视台] CCTV-12：主线有，备线 3，cloud=ok
 - [央视台] CCTV-13：主线有，备线 2，cloud=ok
 - [央视台] CCTV-14：主线有，备线 2，cloud=ok
-- [央视台] CCTV-15：主线有，备线 1，cloud=ok
+- [央视台] CCTV-15：主线有，备线 2，cloud=ok
 - [央视台] CCTV-17：主线有，备线 1，cloud=ok
 - [卫视频道] 北京卫视：主线有，备线 1，cloud=ok
 - [卫视频道] 天津卫视：主线有，备线 1，cloud=ok
@@ -73,7 +75,7 @@
 - [卫视频道] 甘肃卫视：主线有，备线 1，cloud=ok
 - [卫视频道] 青海卫视：主线有，备线 1，cloud=ok
 - [卫视频道] 宁夏卫视：主线有，备线 1，cloud=ok
-- [卫视频道] 新疆卫视：主线有，备线 0，cloud=ok
+- [卫视频道] 新疆卫视：主线有，备线 1，cloud=ok
 - [港澳台] TVBS亚洲台：主线有，备线 1，cloud=ok，华为云顶上
 - [港澳台] TVBS新闻台：主线有，备线 0，cloud=ok，本次未通过，保留观察 1/3
 - [港澳台] 东森超视：主线有，备线 1，cloud=ok
@@ -83,7 +85,7 @@
 - [港澳台] 中天新闻：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] 台视新闻：主线有，备线 2，cloud=ok，华为云顶上
 - [港澳台] 民视新闻台：主线有，备线 1，cloud=ok，本次未通过，保留观察 1/3
-- [港澳台] 华视：主线无，备线 0，cloud=untested，无可用源
+- [港澳台] 华视：主线有，备线 0，cloud=ok，华为云顶上
 - [港澳台] 公视：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] 三立新闻：主线无，备线 0，cloud=untested，无可用源
 - [港澳台] 三立戏剧台：主线有，备线 0，cloud=ok，本次未通过，保留观察 1/3
@@ -103,17 +105,17 @@
 - [体育娱乐] 黑龙江少儿频道：主线有，备线 2，cloud=ok，少儿
 - [体育娱乐] CHC电影：主线有，备线 1，cloud=ok，云端顶上
 - [体育娱乐] 梨园：主线有，备线 0，cloud=ok，戏曲·签名会过期
-- [央视台] CCTV+：主线有，备线 0，cloud=fail，〔待补〕
+- [央视台] CCTV+：主线有，备线 0，cloud=ok
 - [央视台] CCTV-世界地理：主线有，备线 0，cloud=ok
 - [央视台] CGTN英语：主线有，备线 0，cloud=ok
-- [央视台] CGTN-纪录：主线有，备线 0，cloud=ok，〔待补〕
-- [央视台] CGTN-西语：主线有，备线 0，cloud=ok，〔待补〕
+- [央视台] CGTN-纪录：主线有，备线 0，cloud=ok
+- [央视台] CGTN-西语：主线有，备线 0，cloud=ok
 - [央视台] CGTN-法语：主线有，备线 0，cloud=ok
-- [央视台] CGTN-阿语：主线有，备线 0，cloud=ok，〔待补〕
+- [央视台] CGTN-阿语：主线有，备线 0，cloud=ok
 - [卫视频道] 东方卫视4K：主线有，备线 0，cloud=ok
 - [卫视频道] 深圳卫视：主线有，备线 0，cloud=ok
 - [卫视频道] 延边卫视：主线有，备线 0，cloud=ok
 - [卫视频道] 三沙卫视：主线有，备线 0，cloud=ok
 - [卫视频道] 安多卫视：主线有，备线 0，cloud=fail，〔待补〕
 - [卫视频道] 人间卫视：主线有，备线 1，cloud=ok
-- [卫视频道] 黑龙卫视：主线有，备线 0，cloud=ok，〔待补〕
+- [卫视频道] 黑龙卫视：主线有，备线 0，cloud=ok
