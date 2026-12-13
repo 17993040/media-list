@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:00:00.197Z",
+  "updated": "2026-12-13T06:03:25.289Z",
   "note": "点播候选采集站池。云端每轮实测：测通即进（match 命中现有站名则视为换域名修复，否则追加新站）；连续多轮不通则停用。",
   "candidates": [
     {
@@ -40,7 +40,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-12T20:00:00.197Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -124,7 +124,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-11T20:00:00.609Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -180,7 +180,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-11T20:00:00.609Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -306,7 +306,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-12T15:53:53.627Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -320,7 +320,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-12T16:03:06.016Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -626,7 +626,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-11T20:00:00.609Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -640,7 +640,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-12T15:46:20.561Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -654,7 +654,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-11T20:00:00.609Z",
+      "lastCheck": "2026-12-13T06:03:25.289Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -842,12 +842,12 @@
     }
   ],
   "_diag": {
-    "updated": "2026-12-12T20:00:00.197Z",
+    "updated": "2026-12-13T06:03:25.289Z",
     "ghSearch": {
       "status": 200,
       "hits": 30,
-      "read": 28,
-      "hosts": 331
+      "read": 24,
+      "hosts": 326
     }
   }
 }
