@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T06:03:25.289Z",
+  "updated": "2026-12-13T06:05:40.352Z",
   "groups": [
     {
       "key": "p:/yyv{n}/{n}/{n}/G{n}yfyWr{n}P{n}/video/index.m{n}u{n}",
       "keep": {
         "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
         "name": "最大资源",
-        "score": 13111,
+        "score": 13010,
         "res": "1920x816",
         "bw": 404
       },
