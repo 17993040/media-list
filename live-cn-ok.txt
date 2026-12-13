@@ -1,50 +1,49 @@
 # live-cn-ok 国内出口测活结果
-# ts=2026-12-13 03:30:43 +0800
+# ts=2026-12-14 03:30:19 +0800
 # complete=1
-# total=334 tested=334 ok=35 failed=8
-# home-skip=291 (家宽IPTV与IPv6不测、不判死，只由本地轮决定)
-# source=https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
-http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	206	1
-https://idclive.hljtv.com:4430/live/hljws_own.m3u8	327	1
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8	184	1
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	284	1
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd	800	1
-https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8	2499	1
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8	3222	1
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8	3253	1
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?	1929	1
-http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1912	1
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1936	1
-https://idclive.hljtv.com:4430/live/hljse_hd.m3u8	2006	1
-http://45.186.106.147:8880/play/a06f/index.m3u8	1041	1
-https://0472.org/hls/cgtnd.m3u8	2782	1
-https://0472.org/hls/cgtnx.m3u8	2698	1
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	2143	1
-https://0472.org/hls/cgtna.m3u8	2716	1
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8	2158	1
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#	2222	1
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8	2424	1
-http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	56	1
-http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8	803	1
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzEwNTY2MiZ1dWlkPTJmNGQ1OGJhYjZlYzQyZWJiY2FkNTU4MDdhMDY2OTI0JnM9Y2ZjM2ZkZTBkNmE0OTAzMWU1MWY1MTVmNGMwZDVjOWUmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8	771	1
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTA1NjcwJnV1aWQ9ZGViMGFmYzAwYmUyNGU2YWIzZDM2MzVlMTU3OGRmYjUmcz1kYzY1YjhmMmNkNTI1ZjY4MTg2MzAxM2QyOWE1YzNlMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8	866	1
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTA1NjEyJnV1aWQ9NWM4MmRiMzA4YzQ4NDc4N2I3YTJhNDk4M2E0NTMwNmMmcz00NzFiMmE5NTU2NWE5YjI3NDY3NjBmYzYwOWRmYzU2ZSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8	805	1
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTA1NjI5JnV1aWQ9OTg4Y2U0MDNmYzFkNDEwMTg1Y2UxNzkyNGJlOWM3MjQmcz05MGRiMzdmZDZhM2UxZmJiMTAzYzlhMTk0MjUzOWM2OCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8	788	1
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTA1NjIxJnV1aWQ9ZjFhM2M0ZmZjOTBlNGJhNTg5ZTkwZmM3YzQ2YmExZmYmcz1kNDVkYzA5ZWRlNGU4ZTU1MzNhN2U3NzE0N2UzMjBlMCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8	772	1
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTA1NjU0JnV1aWQ9OTFkMzc4ODM5Njg0NDNlZGFjYTY0YWU2YzFkOTBkMDQmcz1iMzcxZjhmODA0YTk1MzlmYTIzMGFhYWY5NjU1NDUyMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8	805	1
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzEwNTYwNCZ1dWlkPWEzYzRkZTQxNDdiOTQ5NTJhYjI5YTlmNTNhM2NhMWM0JnM9MDNhMGNmZDUzMzFiZTRlNzVjMjFlZWE5NzcyM2QwMzEmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8	995	1
-http://stream.jmtv.com.cn/ggsh/sd/live.m3u8	830	1
-http://stream.jmtv.com.cn/ngpd/sd/live.m3u8	824	1
-http://stream.jmtv.com.cn/xwzh/sd/live.m3u8	835	1
-http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend	878	1
-https://AMChls.wns.live/hls/stream.m3u8	2039	1
-https://ls.qingting.fm/live/20198/64k.m3u8	1576	1
+# total=329 tested=329 ok=31 failed=11
+# home-skip=287 (家宽IPTV与IPv6不测、不判死，只由本地轮决定)
+# source=https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	227	1
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8	321	1
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8	204	1
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	217	1
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd	1499	1
+https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8	1884	1
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8	2891	1
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8	2726	1
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?	1197	1
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1168	1
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1203	1
+https://idclive.hljtv.com:4430/live/hljse_hd.m3u8	1271	1
+https://0472.org/hls/cgtnd.m3u8	1748	1
+https://0472.org/hls/cgtnx.m3u8	1544	1
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	1190	1
+https://0472.org/hls/cgtna.m3u8	2264	1
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8	1202	1
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#	1222	1
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8	1890	1
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u	307	1
+http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	86	1
+http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8	636	1
+http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8	631	1
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed	631	1
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed	663	1
+http://stream.jmtv.com.cn/ggsh/sd/live.m3u8	645	1
+http://stream.jmtv.com.cn/ngpd/sd/live.m3u8	652	1
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8	651	1
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend	638	1
+https://AMChls.wns.live/hls/stream.m3u8	2907	1
+https://ls.qingting.fm/live/20198/64k.m3u8	1517	1
 ---failed---
-http://120.76.248.139/live/bfgd/4200000110.m3u8	seg0
-http://120.76.248.139/live/bfgd/4200000118.m3u8	seg0
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549	seg0
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8	http0
-https://liveout.xntv.tv/a65jur/96iln2.m3u8	http0
-https://epg.pw/stream/568e26b29122e84e3527b97eca553332274777bdf39873fb234fb6581a3f6a59.m3u8	http0
-http://120.76.248.139/live/bfgd/4200000473.m3u8	seg0
-https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
+http://45.186.106.147:8880/play/a06f/index.m3u8	http0
+http://113.96.132.20/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=4792df5aca5dd29ac5cd1ef4a38b268a&wsTime=1797120378&wsSession=dd38bbdd272c0a95a7abed74-179710597887556&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675	http403
+http://120.76.248.139/live/bfgd/4200000480.m3u8	seg0
+http://120.76.248.139/live/bfgd/4200000481.m3u8	seg0
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzEzNDQ2MiZ1dWlkPTVlYzRjYWZiOWZlZDRjNWQ4MjU1NzE2MTU3MjZjZWY2JnM9MWI5ZDI2ZjIzNzdkM2FlMjgxNzM2NTAxYTkxNDFjYzUmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8	http410
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTM0NDA0JnV1aWQ9MGU1MTc4NWE0MWIxNDc1NGEwODBiMjNmYzNmMGNkOGUmcz1iNjM4YWQ2YWYyMDNkMzZjMWQ2MzFmMWNhNzVjMjA4NSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8	http410
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTM0NDcxJnV1aWQ9NWZlODA0NGVhYTg0NDA2MWI3ODE2NmIzOTQ1ODlkZjAmcz1iMTYwODI2YjE4YzViZjgyNWU4N2M5NWQ2MjA2ZTM0OSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8	http410
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTM0NDI5JnV1aWQ9OGE3OTg2MWE2ZDFlNDQ2ODg3ZmQxZGQ4ZWJjZTE2OGEmcz01YTFmMTEyOTBkMDE2MjA1NGIyYWE1M2EyNjdkNzNkOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8	http410
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTM0NDIxJnV1aWQ9Yjg2ZTc4YzBjN2ZmNDllNGJmMjk1YTg1MDAyYTgxMjAmcz1kYTIwNjZkNzEwZjY3YTM1MDYyYmFjN2MwOTU2MzFmOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8	http410
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MTM0NDU0JnV1aWQ9ZjYxMTlhNmYyMjZmNDZkMDk5MmNmOGFjZTJiMjA4ZGMmcz1kMmJlYzk5MmUwYjczMDAwN2IxOWExZmRjOGE3ZmVhNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8	http410
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzEzNDQxMyZ1dWlkPTgzMGYwY2FjOTc5YjRjZDA4NDlhMmY5YzY3NjQ0ZmI0JnM9ZTBhYzZhZjNmYmU1N2I4N2ZkM2RlNzJiZDc4YmQ5M2YmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8	http403
