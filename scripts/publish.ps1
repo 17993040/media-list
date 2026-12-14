@@ -365,8 +365,16 @@ if ($vodDeleted.Count -gt 0) {
   $dl = @($vodDeleted | Select-Object -First 3)
   $vodDelTxt = '（' + ($dl -join '、') + $(if ($vodDeleted.Count -gt 3) { '…' } else { '' }) + '）'
 }
+$vodPackTxt = '本轮未产出'
+if ($rep -and $rep.vod -and $rep.vod.pack) {
+  $pkSites = @($rep.vod.pack.sites)
+  if ($rep.vod.pack.ok -and $rep.vod.pack.file) { $vodPackTxt = "$($rep.vod.pack.file)（$($pkSites.Count) 站）" }
+  elseif ($pkSites.Count -gt 0) { $vodPackTxt = "无可用，沿用上一份（$($pkSites.Count) 站）" }
+  else { $vodPackTxt = '无可用，沿用上一份' }
+}
 $vodAliveTxt = if ($vodTotal -gt 0) { "存活 $vodPass 个" } else { '存活 未测' }
 [void]$sbNote.Append("点播源：共 $vodTotal 个    $vodAliveTxt    剔除 $($vodDeleted.Count) 个$vodDelTxt`n")
+[void]$sbNote.Append("点播整包：$vodPackTxt`n")
 
 if ($rep -and $cloudFresh) {
   $cloudFail = [int]$rep.scanned - [int]$rep.pass
