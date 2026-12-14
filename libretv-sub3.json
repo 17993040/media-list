@@ -14,6 +14,11 @@
       "isAdult": false
     },
     {
+      "name": "cj.yayazy.net",
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
       "name": "aosikazy.com",
       "url": "https://aosikazy.com/api.php/provide/vod/at/json",
       "isAdult": false
@@ -41,11 +46,6 @@
     {
       "name": "api.apibdzy.com",
       "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "cj.yayazy.net",
-      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
