@@ -4,23 +4,18 @@
   "exportedAt": 0,
   "sources": [
     {
-      "name": "魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
       "name": "最大资源",
       "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "cj.yayazy.net",
-      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "name": "aosikazy.com",
+      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
-      "name": "aosikazy.com",
-      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "name": "魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -49,8 +44,8 @@
       "isAdult": false
     },
     {
-      "name": "api.niuniuzy.me",
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "sdzyapi.com",
+      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
       "isAdult": false
     }
   ],
