@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-13T21:25:36Z",
- "count": 43,
+ "updated": "2026-12-14T22:07:06Z",
+ "count": 49,
  "items": [
-  {
-   "name": "CCTV-1",
-   "url": "http://121.9.14.195:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "suspect",
-   "reason": "OCR未命中:重播|CCD重播",
-   "tried": "sdt+frame+ocr",
-   "host": "121.9.14.195:50085",
-   "code": "0001"
-  },
   {
    "name": "CCTV-2",
    "url": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -21,19 +12,55 @@
    "code": "0002"
   },
   {
-   "name": "CCTV-3",
-   "url": "http://121.9.14.195:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "name": "CCTV-4",
+   "url": "http://121.9.14.195:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CGV3|CGIV3|综艺",
+   "reason": "OCR未命中:CCTV|中文国际",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
-   "code": "0003"
+   "code": "0004"
+  },
+  {
+   "name": "CCTV-4",
+   "url": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:CCTV|中文国际",
+   "tried": "sdt+frame+ocr",
+   "host": "119.39.9.8:9901",
+   "code": "0004"
+  },
+  {
+   "name": "CCTV-4",
+   "url": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:CCTV|中文国际",
+   "tried": "sdt+frame+ocr",
+   "host": "119.39.9.8:9901",
+   "code": "0004"
+  },
+  {
+   "name": "CCTV-5",
+   "url": "http://59.39.89.130:60901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:IPS|体育|tr|CCM|英超第了轮集锦",
+   "tried": "sdt+frame+ocr",
+   "host": "59.39.89.130:60901",
+   "code": "0005"
+  },
+  {
+   "name": "CCTV-5",
+   "url": "http://121.9.14.195:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:IPS|体育|tr|CCM|英超第了轮集锦",
+   "tried": "sdt+frame+ocr",
+   "host": "121.9.14.195:50085",
+   "code": "0005"
   },
   {
    "name": "CCTV-6",
    "url": "http://121.9.14.195:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:1080/501|CCTAV7|CCTV|2.0|5.0|10.015.0MHz|18.0|21.0",
+   "reason": "OCR未命中:CGTV",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0007"
@@ -42,7 +69,7 @@
    "name": "CCTV-7",
    "url": "http://121.9.14.195:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV 8|电视剧|CCTVS|CCTV",
+   "reason": "OCR未命中:CCTV 8|电视剧",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0008"
@@ -51,43 +78,61 @@
    "name": "CCTV-8",
    "url": "http://121.9.14.195:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV9",
+   "reason": "OCR未命中:纪绿",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0009"
   },
   {
    "name": "CCTV-9",
+   "url": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:什么都没读到",
+   "tried": "sdt+frame+ocr",
+   "host": "119.39.9.8:9901",
+   "code": "0009"
+  },
+  {
+   "name": "CCTV-9",
    "url": "http://121.9.14.195:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:1080/501|CCTV.10|CCTV|5.0|2.0|10.015.0MHz|18.0|21.",
+   "reason": "OCR未命中:什么都没读到",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0010"
   },
   {
    "name": "CCTV-11",
-   "url": "http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "url": "http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:1080/501|CCTAV12|CCTV|5.0|2.0|10.015.0MHz|18:0|21.",
+   "reason": "OCR未命中:CCTV12|社会与法",
    "tried": "sdt+frame+ocr",
-   "host": "221.7.175.154:8445",
+   "host": "153.0.171.163:9901",
    "code": "1010"
   },
   {
    "name": "CCTV-11",
    "url": "http://121.9.14.195:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:1080/501|CCTAV12|CCTV|5.0|2.0|10.015.0MHz|18:0|21.",
+   "reason": "OCR未命中:CCTV12|社会与法",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0012"
   },
   {
    "name": "CCTV-12",
+   "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:28|CGTV|C20",
+   "tried": "sdt+frame+ocr",
+   "host": "124.165.251.82:85",
+   "code": "0012"
+  },
+  {
+   "name": "CCTV-12",
    "url": "http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV13",
+   "reason": "OCR未命中:28|CGTV|C20",
    "tried": "sdt+frame+ocr",
    "host": "183.223.157.123:85",
    "code": "0012"
@@ -96,7 +141,7 @@
    "name": "CCTV-12",
    "url": "http://121.9.14.195:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV13",
+   "reason": "OCR未命中:28|CGTV|C20",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0013"
@@ -105,16 +150,25 @@
    "name": "CCTV-12",
    "url": "http://113.25.252.226:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV13",
+   "reason": "OCR未命中:28|CGTV|C20",
    "tried": "sdt+frame+ocr",
    "host": "113.25.252.226:9901",
    "code": "1016"
   },
   {
+   "name": "CCTV-13",
+   "url": "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
+   "tried": "sdt+frame",
+   "host": "124.165.251.82:85",
+   "code": "0013"
+  },
+  {
    "name": "CCTV-14",
    "url": "http://121.9.14.195:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:1080/501|CCTV15|CCTV|5.0|2.0|10.015.0MHz|18.0|21.0",
+   "reason": "OCR未命中:CCTV 15|音乐|CCTV",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0015"
@@ -123,7 +177,7 @@
    "name": "CCTV-17",
    "url": "http://59.39.89.130:60901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:经济科教|经济科数",
+   "reason": "OCR未命中:经济科教|经科致",
    "tried": "sdt+frame+ocr",
    "host": "59.39.89.130:60901",
    "code": "0019"
@@ -138,13 +192,49 @@
    "code": "0128"
   },
   {
+   "name": "辽宁卫视",
+   "url": "http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:0123-929直营热线400-0123-929-直营|929-直营热线400-0123|热线400",
+   "tried": "sdt+frame+ocr",
+   "host": "124.90.45.52:9901",
+   "code": "0121"
+  },
+  {
+   "name": "辽宁卫视",
+   "url": "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:0123-929直营热线400-0123-929-直营|929-直营热线400-0123|热线400",
+   "tried": "sdt+frame+ocr",
+   "host": "112.123.243.37:50085",
+   "code": "0126"
+  },
+  {
+   "name": "辽宁卫视",
+   "url": "http://101.66.199.181:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:0123-929直营热线400-0123-929-直营|929-直营热线400-0123|热线400",
+   "tried": "sdt+frame+ocr",
+   "host": "101.66.199.181:9901",
+   "code": "0121"
+  },
+  {
    "name": "黑龙江卫视",
    "url": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:什么都没读到",
+   "reason": "OCR未命中:30",
    "tried": "sdt+frame+ocr",
    "host": "112.123.243.37:50085",
    "code": "0142"
+  },
+  {
+   "name": "东方卫视",
+   "url": "http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:什么都没读到",
+   "tried": "sdt+frame+ocr",
+   "host": "221.7.175.154:8445",
+   "code": "0107"
   },
   {
    "name": "东方卫视",
@@ -174,31 +264,22 @@
    "code": "0139"
   },
   {
-   "name": "湖南卫视",
-   "url": "http://112.27.5.218:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "name": "海南卫视",
+   "url": "http://175.8.214.163:9002/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:反诈普法 EXPLAINER·NO.006|■反诈普法EXPLAINER·NO.006|吉接影响",
-   "tried": "sdt+frame+ocr",
-   "host": "112.27.5.218:9901",
-   "code": "0128"
+   "reason": "抽帧失败:Error opening input files: Connection timed out",
+   "tried": "sdt+frame",
+   "host": "175.8.214.163:9002",
+   "code": "1003"
   },
   {
-   "name": "广东卫视",
-   "url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "name": "海南卫视",
+   "url": "http://fuxin.yunjifei.top:999/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
+   "reason": "抽帧失败:Error opening input files: Connection timed out",
    "tried": "sdt+frame",
-   "host": "112.123.243.37:50085",
-   "code": "0135"
-  },
-  {
-   "name": "广东卫视",
-   "url": "http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv",
-   "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
-   "tried": "sdt+frame",
-   "host": "120.198.95.220:9901",
-   "code": "1006"
+   "host": "fuxin.yunjifei.top:999",
+   "code": "1010"
   },
   {
    "name": "重庆卫视",
@@ -208,33 +289,6 @@
    "tried": "sdt+frame",
    "host": "101.66.194.29:9901",
    "code": "0142"
-  },
-  {
-   "name": "云南卫视",
-   "url": "http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
-   "tried": "sdt+frame",
-   "host": "112.123.243.37:50085",
-   "code": "0117"
-  },
-  {
-   "name": "西藏卫视",
-   "url": "http://112.123.243.37:50085/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
-   "tried": "sdt+frame",
-   "host": "112.123.243.37:50085",
-   "code": "0141"
-  },
-  {
-   "name": "青海卫视",
-   "url": "http://112.27.5.218:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "suspect",
-   "reason": "OCR未命中:海视|每视|资料",
-   "tried": "sdt+frame+ocr",
-   "host": "112.27.5.218:9901",
-   "code": "0140"
   },
   {
    "name": "新疆卫视",
@@ -258,7 +312,7 @@
    "name": "翡翠台",
    "url": "http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:02:21|0221|02：21",
+   "reason": "OCR未命中:KAZAKCTAH",
    "tried": "sdt+frame+ocr",
    "host": "120.70.60.179:9901",
    "code": "1004"
@@ -276,20 +330,20 @@
    "name": "CHC电影",
    "url": "http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:什么都没读到",
-   "tried": "sdt+frame+ocr",
+   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
+   "tried": "sdt+frame",
    "host": "218.13.170.98:9901",
    "code": "1008"
   },
   {
-   "name": "吉林卫视",
-   "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "name": "北京卫视",
+   "url": "http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "wrong",
-   "real": "CCTV少儿",
-   "reason": "明确读出台名:CCTV少儿",
+   "real": "䉥楊楮朠呖",
+   "reason": "明确读出台名:䉥楊楮朠呖",
    "tried": "sdt",
-   "host": "221.7.175.154:8445",
-   "code": "1014"
+   "host": "124.90.45.52:9901",
+   "code": "0122"
   },
   {
    "name": "吉林卫视",
@@ -320,6 +374,36 @@
    "tried": "sdt",
    "host": "112.123.243.37:50085",
    "code": "0143"
+  },
+  {
+   "name": "重庆卫视",
+   "url": "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "wrong",
+   "real": "捱瑶",
+   "reason": "明确读出台名:捱瑶",
+   "tried": "sdt",
+   "host": "112.123.243.37:50085",
+   "code": "0131"
+  },
+  {
+   "name": "云南卫视",
+   "url": "http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "wrong",
+   "real": "祮瑶",
+   "reason": "明确读出台名:祮瑶",
+   "tried": "sdt",
+   "host": "112.123.243.37:50085",
+   "code": "0117"
+  },
+  {
+   "name": "西藏卫视",
+   "url": "http://112.123.243.37:50085/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "wrong",
+   "real": "硺瑶",
+   "reason": "明确读出台名:硺瑶",
+   "tried": "sdt",
+   "host": "112.123.243.37:50085",
+   "code": "0141"
   },
   {
    "name": "甘肃卫视",
@@ -370,36 +454,6 @@
    "tried": "sdt",
    "host": "218.13.170.98:9901",
    "code": "1004"
-  },
-  {
-   "name": "辽宁卫视",
-   "url": "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "wrong",
-   "real": "辽守",
-   "reason": "明确读出台名:辽守",
-   "tried": "sdt",
-   "host": "112.123.243.37:50085",
-   "code": "0126"
-  },
-  {
-   "name": "辽宁卫视",
-   "url": "http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "wrong",
-   "real": "辽守",
-   "reason": "明确读出台名:辽守",
-   "tried": "sdt",
-   "host": "111.59.24.227:8181",
-   "code": "0121"
-  },
-  {
-   "name": "辽宁卫视",
-   "url": "http://101.66.199.181:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "wrong",
-   "real": "辽守",
-   "reason": "明确读出台名:辽守",
-   "tried": "sdt",
-   "host": "101.66.199.181:9901",
-   "code": "0121"
   }
  ]
 }
