@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T07:10:02.419Z",
+  "updated": "2026-12-14T07:40:01.704Z",
   "groups": [
     {
       "key": "p:/yyv{n}/{n}/{n}/{n}iu{n}grG{n}aT{n}/video/index.m{n}u{n}",
       "keep": {
         "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
         "name": "cj.yayazy.net",
-        "score": 15749,
+        "score": 15751,
         "res": "1920x1080",
         "bw": 406
       },
