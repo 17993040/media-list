@@ -1,28 +1,12 @@
 {
-  "updated": "2026-12-14T09:56:58.762Z",
+  "updated": "2026-12-14T10:23:25.708Z",
   "groups": [
-    {
-      "key": "p:/yyv{n}/{n}/{n}/rG{n}nRUAniY{n}/video/index.m{n}u{n}",
-      "keep": {
-        "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-        "name": "最大资源",
-        "score": 15745,
-        "res": "1920x1080",
-        "bw": 404
-      },
-      "mirrors": [
-        {
-          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-          "name": "api.niuniuzy.me"
-        }
-      ]
-    },
     {
       "key": "p:/yyv{n}/{n}/{n}/pdF{n}yvbvh{n}/video/index.m{n}u{n}",
       "keep": {
         "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
         "name": "sdzyapi.com",
-        "score": 15735,
+        "score": 15750,
         "res": "1920x1080",
         "bw": 404
       },
@@ -30,21 +14,25 @@
         {
           "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
           "name": "cj.yayazy.net"
+        },
+        {
+          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+          "name": "api.niuniuzy.me"
         }
       ]
     }
   ],
   "mirrors": [
     {
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "name": "api.niuniuzy.me",
-      "mirrorOf": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "mirrorName": "最大资源",
-      "key": "p:/yyv{n}/{n}/{n}/rG{n}nRUAniY{n}/video/index.m{n}u{n}"
-    },
-    {
       "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "name": "cj.yayazy.net",
+      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "mirrorName": "sdzyapi.com",
+      "key": "p:/yyv{n}/{n}/{n}/pdF{n}yvbvh{n}/video/index.m{n}u{n}"
+    },
+    {
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "name": "api.niuniuzy.me",
       "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
       "mirrorName": "sdzyapi.com",
       "key": "p:/yyv{n}/{n}/{n}/pdF{n}yvbvh{n}/video/index.m{n}u{n}"
