@@ -1,32 +1,20 @@
 {
-  "updated": "2026-12-14T05:53:45.483Z",
+  "updated": "2026-12-14T07:10:02.419Z",
   "groups": [
     {
-      "key": "p:/yyv{n}/{n}/{n}/p{n}F{n}R{n}N{n}c{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/{n}iu{n}grG{n}aT{n}/video/index.m{n}u{n}",
       "keep": {
         "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
         "name": "cj.yayazy.net",
-        "score": 15748,
+        "score": 15749,
         "res": "1920x1080",
-        "bw": 404
+        "bw": 406
       },
       "mirrors": [
         {
-          "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-          "name": "最大资源"
-        }
-      ]
-    },
-    {
-      "key": "p:/yyv{n}/{n}/{n}/QNd{n}TsM{n}w{n}/video/index.m{n}u{n}",
-      "keep": {
-        "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-        "name": "sdzyapi.com",
-        "score": 10351,
-        "res": "960x540",
-        "bw": 404
-      },
-      "mirrors": [
+          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+          "name": "sdzyapi.com"
+        },
         {
           "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
           "name": "api.niuniuzy.me"
@@ -36,18 +24,18 @@
   ],
   "mirrors": [
     {
-      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
-      "name": "最大资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "name": "sdzyapi.com",
       "mirrorOf": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "mirrorName": "cj.yayazy.net",
-      "key": "p:/yyv{n}/{n}/{n}/p{n}F{n}R{n}N{n}c{n}/video/index.m{n}u{n}"
+      "key": "p:/yyv{n}/{n}/{n}/{n}iu{n}grG{n}aT{n}/video/index.m{n}u{n}"
     },
     {
       "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
       "name": "api.niuniuzy.me",
-      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "mirrorName": "sdzyapi.com",
-      "key": "p:/yyv{n}/{n}/{n}/QNd{n}TsM{n}w{n}/video/index.m{n}u{n}"
+      "mirrorOf": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "mirrorName": "cj.yayazy.net",
+      "key": "p:/yyv{n}/{n}/{n}/{n}iu{n}grG{n}aT{n}/video/index.m{n}u{n}"
     }
   ]
 }
