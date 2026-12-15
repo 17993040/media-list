@@ -1,93 +1,46 @@
 # live-cn-ok 国内出口测活结果
-# ts=2026-12-15 03:30:24 +0800
+# ts=2026-12-16 03:30:17 +0800
 # complete=1
-# total=363 tested=363 ok=24 failed=62
-# home-skip=277 (家宽IPTV与IPv6不测、不判死，只由本地轮决定)
+# total=318 tested=318 ok=37 failed=2
+# home-skip=279 (家宽IPTV与IPv6不测、不判死，只由本地轮决定)
 # source=https://raw.githubusercontent.com/17993040/media-list/main/probe-queue.txt kind=queue
-http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	234	1
-https://idclive.hljtv.com:4430/live/hljws_own.m3u8	347	1
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8	133	1
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	375	1
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd	2208	1
-https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8	3397	1
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8	2375	1
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8	4125	1
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?	1961	1
-http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1938	1
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1961	1
-https://idclive.hljtv.com:4430/live/hljse_hd.m3u8	2041	1
-http://45.186.106.147:8880/play/a06f/index.m3u8	1082	1
-https://0472.org/hls/cgtnd.m3u8	2418	1
-https://0472.org/hls/cgtnx.m3u8	2442	1
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	1918	1
-https://0472.org/hls/cgtna.m3u8	2409	1
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8	1932	1
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#	1958	1
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8	2322	1
-http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u	344	1
-http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	46	1
-https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8	337	1
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8	354	1
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8	319	1
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8	293	1
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8	100	1
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8	237	1
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd	1569	1
+https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8	1900	1
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8	3026	1
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8	3117	1
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?	1292	1
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1236	1
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8	1255	1
+https://idclive.hljtv.com:4430/live/hljse_hd.m3u8	1338	1
+http://45.186.106.147:8880/play/a06f/index.m3u8	1033	1
+https://0472.org/hls/cgtnd.m3u8	1987	1
+https://0472.org/hls/cgtnx.m3u8	1849	1
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	1238	1
+https://0472.org/hls/cgtna.m3u8	1917	1
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8	1276	1
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#	1270	1
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8	1617	1
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u	301	1
+http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8	72	1
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8	1271	1
+http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8	571	1
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed	601	1
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed	558	1
+http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8	671	1
+http://stream.jmtv.com.cn/ggsh/sd/live.m3u8	581	1
+http://stream.jmtv.com.cn/ngpd/sd/live.m3u8	629	1
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8	586	1
+http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8	1106	1
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?	753	1
+http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8	757	1
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8	1936	1
+https://hwapi.yntv.net/62hdvf/rjwt14.m3u8	754	1
+https://ls.qingting.fm/live/20198/64k.m3u8	1140	1
+https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8	721	1
 ---failed---
-http://104.152.209.49:8181/720p/cctv11.m3u8	http0
-http://104.152.209.49:8181/720p/cctv16.m3u8	seg404
-http://104.152.209.49:8181/720p/cctv8.m3u8	seg404
-http://104.152.209.49:8181/720p/hnws.m3u8	seg404
-http://111.63.117.13:6060/030000001000/CCTV-3/CCTV-3.m3u8	http0
-http://113.96.132.23/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=5ebaab7dc65af8f95fcc1e60249cf8c4&wsTime=1797105984&wsSession=b426b3b83725a1a2e94ac75a-179709158471191&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647829026346	http403
-http://113.96.132.23/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f328a768bd0e4c63b17a29645bedbe89&wsTime=1797206778&wsSession=b426b3b83725a1a2e94ac75a-179719237906761&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647829026346	http403
-http://116.28.124.155:5000/udp/239.77.0.61:5146	http0
-http://117.169.120.140:8080/live/cctv-15/.m3u8	http0
-http://117.169.120.140:8080/live/hdshandongstv/.m3u8	http0
-http://117.169.124.36:6610/ysten-businessmobile/live/cctv-3/1.m3u8	http0
-http://117.169.124.36:6610/ysten-businessmobile/live/cctv-8/1.m3u8	http0
-http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226645/1.m3u8	http0
-http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226727/1.m3u8	http0
-http://120.196.232.47:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226662/1.m3u8	http0
-http://120.196.232.51:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226723/1.m3u8	http0
-http://125.210.152.18:9090/live/GZWSHD_H265.m3u8	http0
-http://192.151.150.154/live/ahwshd.m3u8	seg404
-http://192.151.150.154/live/btws.m3u8	seg404
-http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8	http0
-http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225804/index.m3u8	http0
-http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8	seg0
-http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8	seg0
-http://ali-xwl.cztv.com/live/channel121080Pnew.m3u8	seg0
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed	seg0
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl	seg0
-http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8?zyund	seg0
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTcyMjA4NjImdXVpZD01MDc5ZmMyYjViZGY0YWNkYTFhMWMyYTUxMjk5MGM1YSZzPTFkNGJlYzNjNDhkY2M4NmUxMGYyYWZhMjNhMmQwZGY1JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8	http403
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzIyMDg3MCZ1dWlkPTA2ZGE4ZjFmYmFjYzQ0M2JhMWZjMTQ0YWIxZDUwMjY4JnM9MDMwOWQ1M2RlNmRmY2M4NmM2N2Q4MmNmZGU1ZDczMTImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8	http403
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzIyMDgyMSZ1dWlkPWI4Mzg1MWUyMDA1YTQ4ZDg4MDg5YzJlMWY0ZGNlYzcxJnM9MmNmZWVlOTE0Y2UxYzA5NjgxYWIwYmI0YzVjZTM4ODcmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8	http403
-http://stream.jmtv.com.cn/ggsh/sd/live.m3u8	seg0
-http://stream.jmtv.com.cn/ngpd/sd/live.m3u8	seg0
-http://stream.jmtv.com.cn/xwzh/sd/live.m3u8	seg0
-http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7	seg0
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=sbsk-drama&channel_id=newid_008&mpf=c064f5f4-39af1962-7c36be2c&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=474ab4cb-5d47aa0a-84d0cbca-2a3730a6&ads.live=%5BCONTENT_LIVE%5D&ads.deviceid=%5BDEVICE_ID%5D&ads.ifa=%5BIFA%5D&ads.ifatype=%5BIFA_TYPE%5D&ads.lat=%5BLMT%5D&ads.donotsell=%5BDNS%5D&ads.ua=%5BUA%5D&ads.ip=%5BIP%5D&ads.gdpr=%5BGDPR%5D&ads.gdpr_consent=%5BGDPR_CONSENT%5D&ads.country=%5BCOUNTRY%5D&ads.us_privacy=%5BUS_PRIVACY%5D&ads.appstoreurl=%5BAPP_STOREURL%5D&ads.bundleid=%5BAPP_BUNDLE%5D&ads.appname=%5BAPP_NAME%5D&ads.appversion=%5BAPP_VERSION%5D&ads.devicetype=%5BDEVICE_TYPE%5D&ads.devicemake=%5BDEVICE_MAKE%5D&ads.devicemodel=%5BDEVICE_MODEL%5D&ads.targetad=%5BTARGETAD_ALLOWED%5D&ads.fck=%5BFCK%5D&ads.viewsize=%5BVIEWSIZE%5D&ads.givn=%5BNONCE%5D	seg0
-https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8	seg0
-https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8	seg0
-https://cdn3.indevs.in/stream/live/tvbxh/	http404
-https://cdn3.indevs.in/stream/tvb/tvbp/	http0
-https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626	seg0
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8	seg0
-https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8	seg0
-https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8	http0
-https://live-auth.51kandianshi.com/szgd/csztv4.m3u8	http0
-https://live.0593tv.cn/live/d1znvar7tabf.m3u8	http0
-https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
-https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
-https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
-https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
-https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
-https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk	http0
-https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8	http0
-https://ls.qingting.fm/live/20198/64k.m3u8	http0
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8	http0
-https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8	http0
-https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0	seg0
+http://113.96.132.64/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=d0709cf7350e2c1e2c0901b2a22bb40f&wsTime=1797296783&wsSession=dd38bbdd272c0a95a7abed74-179728238365124&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675	http403
+https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8	seg0
