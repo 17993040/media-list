@@ -155,14 +155,13 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://121.9.14.195:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://120.40.39.246:352/newlive/live/hls/8/live.m3u8"
+        "http://121.9.14.195:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -213,15 +212,14 @@
       "must": true,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv",
-        "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0"
       ]
     },
     {
@@ -234,15 +232,14 @@
       "lastLocal": "2026-11-20 16:44:20",
       "main": "http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
       "local": "untested",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "按分辨率顶上 720x576→1920x1080",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
         "http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://121.9.14.195:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://120.40.39.246:352/newlive/live/hls/12/live.m3u8"
+        "http://121.9.14.195:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -438,14 +435,13 @@
       "lastLocal": "2026-11-20 16:44:20",
       "main": "http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
       "local": "untested",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "按分辨率顶上 720x576→1920x1080",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
         "http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://101.66.199.181:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -515,13 +511,12 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
-        "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -552,13 +547,12 @@
       "must": false,
       "failCount": 0,
       "lastLocal": "2026-11-20 16:44:20",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
-        "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://101.66.199.181:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -736,13 +730,12 @@
       "failCount": 0,
       "main": "http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
       "lastLocal": "2026-12-12 21:24",
+      "lastPublish": "2026-12-16 08:00",
       "cloud": "ok",
       "lastCloud": "12/15/2026 20:00:00",
       "note": "",
-      "lastPublish": "2026-12-16 08:00",
       "backup": [
-        "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://101.66.194.29:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0"
       ]
     },
     {
@@ -1625,5 +1618,5 @@
       "lastPublish": "2026-12-16 08:00"
     }
   ],
-  "updated": "2026-12-16 23:17:04"
+  "updated": "2026-12-16 23:37:27"
 }
