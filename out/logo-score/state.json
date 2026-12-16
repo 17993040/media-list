@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T22:01:21Z",
+ "updated": "2026-12-16T16:00:03Z",
  "checked": 80,
- "autoPass": 33,
- "recheck": 36,
+ "autoPass": 35,
+ "recheck": 34,
  "reject": 11,
  "error": 0,
  "promoted": [
@@ -10,7 +10,6 @@
   "CCTV-2",
   "CCTV-3",
   "CCTV-5",
-  "CCTV-5+",
   "CCTV-5+",
   "CCTV-6",
   "CCTV-7",
@@ -28,17 +27,20 @@
   "青海卫视",
   "宁夏卫视",
   "黑龙江少儿频道",
+  "CCTV-3",
+  "CCTV-4",
+  "CCTV-4",
   "CCTV-10",
   "CCTV-10",
-  "辽宁卫视",
-  "辽宁卫视",
-  "辽宁卫视",
+  "CCTV-15",
   "吉林卫视",
   "江苏卫视",
   "浙江卫视",
   "安徽卫视",
   "山东卫视",
-  "山东卫视"
+  "山东卫视",
+  "广东卫视",
+  "广东卫视"
  ],
  "rejectDetail": [
   {
@@ -100,7 +102,7 @@
  "recheckDetail": [
   {
    "expect": "CCTV-1",
-   "note": "无SDT",
+   "note": "分片失败:HTTP Error 404: Not Found",
    "url": "http://121.9.14.195:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
@@ -109,24 +111,14 @@
    "url": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
-   "expect": "CCTV-3",
-   "note": "无SDT",
-   "url": "http://121.9.14.195:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "CCTV-4",
-   "note": "无SDT",
-   "url": "http://121.9.14.195:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "CCTV-4",
-   "note": "无SDT",
-   "url": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0"
-  },
-  {
    "expect": "CCTV-5",
    "note": "无SDT",
    "url": "http://121.9.14.195:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "CCTV-5+",
+   "note": "拉流失败:timed out",
+   "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "CCTV-6",
@@ -135,7 +127,7 @@
   },
   {
    "expect": "CCTV-7",
-   "note": "无SDT",
+   "note": "分片失败:HTTP Error 404: Not Found",
    "url": "http://121.9.14.195:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
@@ -160,7 +152,7 @@
   },
   {
    "expect": "CCTV-11",
-   "note": "无SDT",
+   "note": "分片失败:HTTP Error 404: Not Found",
    "url": "http://121.9.14.195:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
@@ -175,7 +167,7 @@
   },
   {
    "expect": "CCTV-12",
-   "note": "分片失败:HTTP Error 404: Not Found",
+   "note": "无SDT",
    "url": "http://121.9.14.195:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
@@ -189,19 +181,29 @@
    "url": "http://121.9.14.195:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
-   "expect": "CCTV-15",
-   "note": "无SDT",
-   "url": "http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0"
-  },
-  {
    "expect": "CCTV-17",
-   "note": "无SDT",
+   "note": "分片失败:HTTP Error 404: Not Found",
    "url": "http://59.39.89.130:60901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "天津卫视",
    "note": "通用名:tjtvHD",
    "url": "http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "辽宁卫视",
+   "note": "通用名:LiaoNing TV",
+   "url": "http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
+  },
+  {
+   "expect": "辽宁卫视",
+   "note": "通用名:lntvHD",
+   "url": "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "辽宁卫视",
+   "note": "拉流失败:<urlopen error timed out>",
+   "url": "http://101.66.199.181:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
    "expect": "黑龙江卫视",
@@ -232,16 +234,6 @@
    "expect": "河南卫视",
    "note": "拉流失败:<urlopen error timed out>",
    "url": "http://101.66.199.181:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "广东卫视",
-   "note": "通用名:gdtvHD",
-   "url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "广东卫视",
-   "note": "分片失败:HTTP Error 404: ",
-   "url": "http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv"
   },
   {
    "expect": "海南卫视",
@@ -275,13 +267,13 @@
   },
   {
    "expect": "CHC电影",
-   "note": "通用名:TJHD",
+   "note": "分片失败:HTTP Error 404: Not Found",
    "url": "http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
   }
  ],
  "sheet": "",
  "frames": [],
  "ocr": true,
- "unknown": 47,
- "seconds": 2198
+ "unknown": 45,
+ "seconds": 2532
 }
