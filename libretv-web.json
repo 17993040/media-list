@@ -7,18 +7,8 @@
       "isAdult": false
     },
     {
-      "name": "电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "非凡资源",
-      "url": "http://cj.ffzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "FH采集",
-      "url": "http://fhapi9.com/api.php/provide/vod",
+      "name": "155api.com",
+      "url": "https://155api.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -27,8 +17,23 @@
       "isAdult": false
     },
     {
+      "name": "aosikazy.com",
+      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.apibdzy.com",
+      "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
+      "isAdult": false
+    },
+    {
       "name": "光速资源",
       "url": "https://api.guangsuapi.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.niuniuzy.me",
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -37,18 +42,8 @@
       "isAdult": false
     },
     {
-      "name": "暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "量子资源",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "极速资源",
-      "url": "https://jszyapi.com/api.php/provide/vod/at/json",
+      "name": "slapibf.com",
+      "url": "https://slapibf.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
