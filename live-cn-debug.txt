@@ -1,1 +1,1 @@
-# 2026-12-18 03:30:04 +0800 got kind=queue len=21031 src=https://raw.githubusercontent.com/17993040/media-list/main/p
+# 2026-12-18 03:30:07 +0800 urls all=301 mine=301 out=live-cn-ok.txt
