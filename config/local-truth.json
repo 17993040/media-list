@@ -2,10 +2,10 @@
   "version": 1,
   "src": "local",
   "note": "家宽复核结论；validDays 内云端 publish 以它为本地优先依据",
-  "ts": "2026-12-17 14:34:26",
+  "ts": "2026-12-17 14:36:33",
   "validDays": 14,
   "checked": 20,
-  "alive": 21,
+  "alive": 20,
   "items": [
     {
       "name": "陕西卫视",
@@ -50,7 +50,7 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
       "name": "凤凰资讯",
@@ -59,52 +59,7 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "TVBS亚洲台",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "东森超视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "东森美洲",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "东森超视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "中视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
       "name": "TVBS亚洲台",
@@ -113,7 +68,7 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
       "name": "翡翠台",
@@ -122,34 +77,7 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "民视新闻台",
-      "group": "港澳台",
-      "url": "http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "华视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4025/playlist.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
-    },
-    {
-      "name": "民视新闻台",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4012/playlist.m3u8",
-      "localOk": true,
-      "prevCloud": "组复核:港澳台",
-      "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
       "name": "翡翠台",
@@ -158,25 +86,25 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
-      "name": "Now70s",
+      "name": "东森超视",
       "group": "港澳台",
-      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
+      "url": "http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8",
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
-      "name": "NowRock",
+      "name": "民视新闻台",
       "group": "港澳台",
-      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+      "url": "http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8",
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
     },
     {
       "name": "台视新闻",
@@ -185,7 +113,61 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "TVBS亚洲台",
+      "group": "港澳台",
+      "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "民视新闻台",
+      "group": "港澳台",
+      "url": "http://38.64.72.148/hls/modn/list/4012/playlist.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "Now70s",
+      "group": "港澳台",
+      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "NowRock",
+      "group": "港澳台",
+      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "东森美洲",
+      "group": "港澳台",
+      "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "中视",
+      "group": "港澳台",
+      "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
     },
     {
       "name": "纬来体育",
@@ -194,7 +176,16 @@
       "localOk": true,
       "prevCloud": "组复核:港澳台",
       "how": "http",
-      "ts": "2026-12-17 14:34:26"
+      "ts": "2026-12-17 14:36:33"
+    },
+    {
+      "name": "东森超视",
+      "group": "港澳台",
+      "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
+      "localOk": true,
+      "prevCloud": "组复核:港澳台",
+      "how": "http",
+      "ts": "2026-12-17 14:36:33"
     }
   ]
 }
