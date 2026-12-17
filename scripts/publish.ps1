@@ -16,17 +16,19 @@ if (-not (Test-Path -LiteralPath $cfgPath)) { throw "找不到 $cfgPath" }
 $cfg = Get-Content -LiteralPath $cfgPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $chs = $cfg.channels
 
-# 台表钉死四组（2026-12-12 用户要求）：只允许 央视台 / 卫视频道 / 港澳台 / 体育娱乐，
-# 出现别的分组一律归到体育娱乐并告警，清单里永远不会冒出第五组。
-$groupAllow = @('央视台', '卫视频道', '港澳台', '体育娱乐')
+# 台表五组（2026-12-17 用户拍板）：央视台 / 卫视频道 / 港澳台 / 体育娱乐 / 地方台。
+# 港澳台、体育娱乐、地方台 = 动态组：自动扩容，有源上、无源下（7 天 / 3 轮）。
+$groupAllow = @('央视台', '卫视频道', '港澳台', '体育娱乐', '地方台')
+$StrictGroups = @('港澳台', '体育娱乐', '地方台')
+$DynFail = @{}; $DynOff = @{}
 $groupFixed = 0
 foreach ($c in @($chs)) {
   if ($groupAllow -notcontains [string]$c.group) {
-    Write-Host "警告：$($c.name) 的分组「$($c.group)」不在四组内，已归到体育娱乐"
-    $c.group = '体育娱乐'; $c.gid = 'ent'; $groupFixed++
+    Write-Host "警告：$($c.name) 的分组「$($c.group)」不在五组内，本轮不发布"
+    $groupFixed++
   }
 }
-if ($groupFixed -gt 0) { Write-Host "分组校正：$groupFixed 台归到体育娱乐" }
+if ($groupFixed -gt 0) { Write-Host "分组校正：$groupFixed 台越界，本轮不发布"; $chs = @($chs | Where-Object { $groupAllow -contains [string]$_.group }) }
 
 # 【钉线表】唯一的"人工确认主线"来源就是 config/pins.json，本文件不再写死任何地址。
 # pins 每台可带 backups[] 与 mustKeep；mustKeep 的台被判死也不许自动换线，只报警。
@@ -92,6 +94,13 @@ function Test-Blocked([string]$u) {
   foreach ($hp in $DropHosts) { if ($u -like "*$hp*") { return $true } }
   return (-not (Test-HomeForm ([string]$u)) -and $DeadSet.ContainsKey([string]$u))
 }
+# 动态组（港澳台/体育娱乐/地方台）专用判死：不吃家宽豁免，机房判死就算死
+function Test-BlockedStrict([string]$u) {
+  if (-not $u) { return $false }
+  if ($BlackSet.ContainsKey([string]$u)) { return $true }
+  foreach ($hp in $DropHosts) { if ($u -like "*$hp*") { return $true } }
+  return $DeadSet.ContainsKey([string]$u)
+}
 # 永久拉黑（dropUrls / dropHosts）不参与"本地优先"，本地也翻不了案
 function Test-HardBlocked([string]$u) {
   if (-not $u) { return $false }
@@ -156,9 +165,26 @@ foreach ($c in $chs) {
   if ($c.main) { $liveUrl = [string]$c.main }
   # 家宽形态的主线：机房永远测不通，cloud=fail 也不换线，否则天天把能看的换成死源
   # 本地结论更新（lastLocal > lastCloud）时同样不换：本地是在家里实测过的，机房判死不作数
-  $homeForm = Test-HomeForm ([string]$c.main)
+  $strict = ($StrictGroups -contains [string]$c.group)
+  $homeForm = if ($strict) { $false } else { Test-HomeForm ([string]$c.main) }
   $localNewer = Test-LocalNewer $c
-  if ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm -and -not $localNewer)) {
+  if ($strict) {
+    # 有一版新主线（发布记录里没有这条）或云端已判 OK → 连续失败计数清零，算复活
+    $fsPrev = [int]$c.failStreak
+    $mainChanged = ($prevMap.ContainsKey([string]$c.name) -and $prevMap[[string]$c.name] -ne [string]$c.main)
+    if ($mainChanged -or [string]$c.cloud -eq 'ok') { $fsPrev = 0 }
+    if ($fsPrev -ge 3) {
+      $DynOff[[string]$c.name] = $true
+      $noSrc++; $newMap[$c.name] = ''; continue
+    }
+    if ($c.main -and ((Test-BlockedStrict ([string]$c.main)) -or ([string]$c.cloud -eq 'fail' -and -not $localNewer))) {
+      $DynFail[[string]$c.name] = $true
+      $alt = $null
+      foreach ($b in @($c.backup)) { if ($b -and -not (Test-BlockedStrict ([string]$b))) { $alt = [string]$b; break } }
+      $liveUrl = $alt
+      if (-not $alt) { $DynOff[[string]$c.name] = $true }
+    }
+  } elseif ((-not $c.main) -or ($c.cloud -eq 'fail' -and -not $homeForm -and -not $localNewer)) {
     foreach ($b in @($c.backup)) { if ($b -and -not (Test-Blocked ([string]$b))) { $liveUrl = [string]$b; break } }
   }
 
@@ -237,6 +263,24 @@ if (-not $NoWriteBack) {
   $wbChg = 0
   foreach ($c in $chs) {
     $u = [string]$newMap[$c.name]
+    if ($StrictGroups -contains [string]$c.group) {
+      $nm0 = [string]$c.name
+      $fs0 = [int]$c.failStreak
+      if ($DynFail.ContainsKey($nm0)) { $fs0 = $fs0 + 1 }
+      elseif ([string]$c.cloud -eq 'ok') { $fs0 = 0 }
+      $off = ($fs0 -ge 3) -or $DynOff.ContainsKey($nm0)
+      if (-not $c.main) {
+        $lc0 = [string]$c.lastCloud; $agD = 999.0
+        if ($lc0) {
+          $d0 = [datetime]::MinValue
+          if ([datetime]::TryParse($lc0, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::None, [ref]$d0)) { $agD = ([datetime]::UtcNow - $d0.ToUniversalTime()).TotalDays }
+        }
+        if (-not $lc0 -or $agD -gt 7) { $off = $true }
+      }
+      if ($MustKeep.ContainsKey($nm0)) { $off = $false }
+      $c | Add-Member -NotePropertyName failStreak -NotePropertyValue $fs0 -Force
+      $c | Add-Member -NotePropertyName disabled -NotePropertyValue ([bool]$off) -Force
+    }
     if (-not $u) { continue }
     if ([string]$c.main -ne $u) { $c.main = $u; $wbChg++ }
     if (-not ($gateBlocked -contains $c.name)) {
@@ -440,7 +484,7 @@ if (Test-Path -LiteralPath $unkPath) {
 }
 
 $gLine = @()
-foreach ($k in @('央视台', '卫视频道', '港澳台', '体育娱乐')) {
+foreach ($k in @('央视台', '卫视频道', '港澳台', '体育娱乐', '地方台')) {
   if ($g.ContainsKey($k)) { $gLine += "$k $($g[$k])" }
 }
 [void]$sbNote.Append("分组：" + ($gLine -join ' / ') + "`n")
@@ -464,12 +508,13 @@ if ($addedNames.Count) { [void]$sbRep.Append("## 新增直播`n" + ($addedNames 
 if ($removedNames.Count) { [void]$sbRep.Append("## 删除直播`n" + ($removedNames -join '、') + "`n`n") }
 if ($relinked.Count) { [void]$sbRep.Append("## 换线`n" + ($relinked -join '、') + "`n`n") }
 
-[void]$sbRep.Append("## 体育娱乐（动态组）`n")
-$entChs = @($chs | Where-Object { $_.gid -eq 'ent' })
+[void]$sbRep.Append("## 动态组（港澳台 / 体育娱乐 / 地方台）`n")
+$entChs = @($chs | Where-Object { @('ent', 'hmt', 'local') -contains [string]$_.gid })
 if ($entChs.Count) {
   foreach ($c in $entChs) {
     $st = if ($c.main) { '有源' } else { '无源' }
-    [void]$sbRep.Append("- $($c.name)：$st，备线 $(@($c.backup | Where-Object {$_}).Count) 条，$($c.note)`n")
+    $onl = if ($DynOff.ContainsKey([string]$c.name)) { '下线' } else { '在线' }
+    [void]$sbRep.Append("- [$($c.group)] $($c.name)：$st / $onl，备线 $(@($c.backup | Where-Object {$_}).Count) 条，$($c.note)`n")
   }
 } else {
   [void]$sbRep.Append("- 本轮无在册台`n")
