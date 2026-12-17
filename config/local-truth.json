@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "src": "local",
+  "note": "家宽复核结论；validDays 内云端 publish 以它为本地优先依据",
+  "ts": "2026-12-17 13:15:45",
+  "validDays": 14,
+  "checked": 7,
+  "alive": 4,
+  "items": [
+    {
+      "name": "陕西卫视",
+      "group": "卫视频道",
+      "url": "http://112.27.5.218:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-17 13:15:45"
+    },
+    {
+      "name": "陕西卫视",
+      "group": "卫视频道",
+      "url": "http://36.136.38.87:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-17 13:15:45"
+    },
+    {
+      "name": "三沙卫视",
+      "group": "卫视频道",
+      "url": "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-17 13:15:45"
+    },
+    {
+      "name": "CCTV-世界地理",
+      "group": "央视台",
+      "url": "http://111.61.236.247:9081/hls/62/index.m3u8",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-17 13:15:45"
+    }
+  ]
+}
