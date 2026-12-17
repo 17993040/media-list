@@ -119,6 +119,35 @@ function Test-LocalNewer($c) {
   if (-not [datetime]::TryParse($lc, [ref]$b)) { return $true }
   return ($a -gt $b)
 }
+# ---------- 0b. 本地家宽结论（config/local-truth.json，14 天有效期） ----------
+# 本地复核台只对"云端判死 / 未定"的台出结论。有效期内：本地实测能播的线 → 直接采用，
+# 机房 gate 判死不换线；永久拉黑（dropUrls/dropHosts）与 pins 钉线不受它影响。
+$LocalByChan = @{}
+$LocalTime = $null
+$LocalPath = Join-Path $Root 'config/local-truth.json'
+if (Test-Path -LiteralPath $LocalPath) {
+  try {
+    $lt = Get-Content -LiteralPath $LocalPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    $vd = if ($lt.validDays) { [int]$lt.validDays } else { 14 }
+    $ltTs = [datetime]::MinValue
+    if ($lt.ts -and [datetime]::TryParse([string]$lt.ts, [ref]$ltTs)) {
+      $ageD = (([datetime]::UtcNow.AddHours(8)) - $ltTs).TotalDays
+      if ($ageD -le $vd) {
+        $LocalTime = $ltTs
+        foreach ($it in @($lt.items)) {
+          if (-not $it.url -or -not $it.localOk) { continue }
+          $nm = [string]$it.name
+          if (-not $LocalByChan.ContainsKey($nm)) { $LocalByChan[$nm] = @() }
+          $LocalByChan[$nm] += [string]$it.url
+        }
+        Write-Host ("本地结论已加载：$(@($lt.items).Count) 条 / 生成于 " + $ltTs.ToString('yyyy-MM-dd HH:mm') + "（有效期 $vd 天）")
+      } else {
+        Write-Host ("本地结论已过期（" + [int]$ageD + " 天 > $vd 天），本轮不采信，退回机房结论")
+      }
+    }
+  } catch { Write-Host ("local-truth.json 解析失败，忽略：" + $_.Exception.Message) }
+}
+
 if (-not $chs) { throw 'channels.json 缺少 channels 字段' }
 $missP = @()
 foreach ($k in $PinMap.Keys) { if (-not (@($chs | Where-Object { $_.name -eq $k }).Count)) { $missP += $k } }
@@ -163,6 +192,17 @@ foreach ($c in $chs) {
   # 主线选线：main 有就用；main 空则拿第一条备线顶上，避免清单里出现死条目
   $liveUrl = $null
   if ($c.main) { $liveUrl = [string]$c.main }
+  # 本地家宽结论优先：云端判死或未定、本地 14 天内实测能播 → 先用本地这条线
+  $localPick = $null
+  if ($LocalByChan.ContainsKey([string]$c.name)) {
+    foreach ($lu in @($LocalByChan[[string]$c.name])) {
+      if (-not $lu) { continue }
+      if (Test-HardBlocked ([string]$lu)) { continue }
+      if (Test-Blocked ([string]$lu)) { continue }
+      $localPick = [string]$lu; break
+    }
+  }
+  if ($localPick -and ((-not $c.main) -or ([string]$c.cloud -ne 'ok'))) { $liveUrl = $localPick }
   # 家宽形态的主线：机房永远测不通，cloud=fail 也不换线，否则天天把能看的换成死源
   # 本地结论更新（lastLocal > lastCloud）时同样不换：本地是在家里实测过的，机房判死不作数
   $strict = ($StrictGroups -contains [string]$c.group)
@@ -207,6 +247,11 @@ foreach ($c in $chs) {
     if ($alt) { $gateSwapped += $c.name; $liveUrl = $alt } else { $gateBlocked += $c.name }
   }
 
+
+  # 本地结论最终盖章：本地实测能播的线，机房 gate 不换（钉线 / 已报警台除外）
+  if ($localPick -and -not $PinMap.ContainsKey($c.name) -and -not ($gateBlocked -contains $c.name)) {
+    $liveUrl = $localPick
+  }
 
   if (-not $liveUrl) {
     # 无源台不入清单（2026-12-12 用户要求）：避免客户端出现打不开的 void 条目
@@ -401,6 +446,8 @@ $gateTxt = if (-not $gateFresh) { '测活结果不新鲜，本次不做判死替
            elseif ($gateSwapped.Count -eq 0 -and $gateBlocked.Count -eq 0) { '无死链，未改动' }
            else { "替换 $(@($gateSwapped).Count) 台$(if(@($gateSwapped).Count){'（'+((@($gateSwapped) | Select-Object -First 5) -join '、')+'）'}) / 钉线被判死保留 $(@($gateBlocked).Count) 台$(if(@($gateBlocked).Count){'（'+((@($gateBlocked) | Select-Object -First 5) -join '、')+'）'})" }
 [void]$sbNote.Append("发布前 Gate：$gateTxt`n")
+if ($LocalTime) { [void]$sbNote.Append("本地家宽结论：采信（" + $LocalTime.ToString('yyyy-MM-dd HH:mm') + "，" + $LocalByChan.Count + " 台有本地实测线）`n") }
+elseif ($LocalPath -and (Test-Path -LiteralPath $LocalPath)) { [void]$sbNote.Append("本地家宽结论：已过期或无效，本轮按机房结论`n") }
 $crit = @($gateBlocked | Where-Object { $MustKeep.ContainsKey([string]$_) })
 if ($crit.Count -gt 0) { [void]$sbNote.Append("【严重】关键台被判死、按钉线保留未换：$($crit -join '、')（请本地实测后改 pins.json）`n") }
 if ($missP.Count -gt 0) { [void]$sbNote.Append("【警告】pins 里的台在 channels.json 找不到：$($missP -join '、')`n") }
