@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T20:00:00.171Z",
+  "updated": "2026-12-17T20:00:00.464Z",
   "groups": [
     {
-      "key": "p:/yyv{n}/{n}/{n}/WgrfvBPTmg{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/ikvvbxqvvK{n}/video/index.m{n}u{n}",
       "keep": {
-        "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-        "name": "api.niuniuzy.me",
-        "score": 15752,
-        "res": "1920x1080",
+        "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+        "name": "sdzyapi.com",
+        "score": 15750,
+        "res": "1994x1080",
         "bw": 404
       },
       "mirrors": [
         {
-          "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-          "name": "sdzyapi.com"
+          "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+          "name": "最大资源"
         },
         {
           "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
@@ -24,18 +24,18 @@
   ],
   "mirrors": [
     {
-      "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "name": "sdzyapi.com",
-      "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "mirrorName": "api.niuniuzy.me",
-      "key": "p:/yyv{n}/{n}/{n}/WgrfvBPTmg{n}/video/index.m{n}u{n}"
+      "url": "https://api.zuidapi.com/api.php/provide/vod/at/json",
+      "name": "最大资源",
+      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "mirrorName": "sdzyapi.com",
+      "key": "p:/yyv{n}/{n}/{n}/ikvvbxqvvK{n}/video/index.m{n}u{n}"
     },
     {
       "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
       "name": "cj.yayazy.net",
-      "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "mirrorName": "api.niuniuzy.me",
-      "key": "p:/yyv{n}/{n}/{n}/WgrfvBPTmg{n}/video/index.m{n}u{n}"
+      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
+      "mirrorName": "sdzyapi.com",
+      "key": "p:/yyv{n}/{n}/{n}/ikvvbxqvvK{n}/video/index.m{n}u{n}"
     }
   ]
 }
