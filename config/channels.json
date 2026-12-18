@@ -1401,19 +1401,17 @@
       "group": "体育娱乐",
       "gid": "ent",
       "name": "CHC电影",
-      "main": "http://120.70.60.179:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "local": "untested",
+      "main": "",
+      "local": "fail",
       "must": false,
       "failCount": 0,
-      "lastLocal": "",
-      "cloud": "ok",
-      "lastCloud": "12/17/2026 20:00:00",
-      "note": "云端顶上",
-      "failStreak": 0,
-      "disabled": false,
-      "backup": [
-        "http://218.13.170.98:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ],
+      "lastLocal": "2026-12-18 17:50",
+      "cloud": "fail",
+      "lastCloud": "2026-12-18 17:50",
+      "note": "本地抓帧实锤错台：main 1008 播 CCTV-8 电视剧、backup 1008 播天津卫视，两条已进 dropUrls，台名下架等真源",
+      "failStreak": 3,
+      "disabled": true,
+      "backup": [],
       "lastPublish": "2026-12-18 07:21"
     },
     {
