@@ -21,8 +21,6 @@ http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid
 http://121.9.14.195:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch003" tvg-name="CCTV-3" group-title="央视台",CCTV-3
 http://221.7.49.226:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="ch003" tvg-name="CCTV-3" group-title="央视台",CCTV-3
-http://119.62.24.75:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch004" tvg-name="CCTV-4" group-title="央视台",CCTV-4
 http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch004" tvg-name="CCTV-4" group-title="央视台",CCTV-4
@@ -39,8 +37,6 @@ http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8
 http://121.9.14.195:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch005" tvg-name="CCTV-5" group-title="央视台",CCTV-5
 http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="ch005" tvg-name="CCTV-5" group-title="央视台",CCTV-5
-http://221.7.49.226:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch006" tvg-name="CCTV-5+" group-title="央视台",CCTV-5+
 http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch006" tvg-name="CCTV-5+" group-title="央视台",CCTV-5+
@@ -61,8 +57,6 @@ http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch008" tvg-name="CCTV-7" group-title="央视台",CCTV-7
 http://121.9.14.195:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="ch008" tvg-name="CCTV-7" group-title="央视台",CCTV-7
-http://221.7.49.226:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch009" tvg-name="CCTV-8" group-title="央视台",CCTV-8
 http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch009" tvg-name="CCTV-8" group-title="央视台",CCTV-8
@@ -79,8 +73,6 @@ http://221.7.49.226:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch010" tvg-name="CCTV-9" group-title="央视台",CCTV-9
 http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="ch010" tvg-name="CCTV-9" group-title="央视台",CCTV-9
-http://121.9.14.195:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="ch011" tvg-name="CCTV-10" group-title="央视台",CCTV-10
 http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch011" tvg-name="CCTV-10" group-title="央视台",CCTV-10
@@ -299,8 +291,6 @@ http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch067" tvg-name="翡翠台" group-title="港澳台",翡翠台
 http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="ch067" tvg-name="翡翠台" group-title="港澳台",翡翠台
-http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch076" tvg-name="金鹰卡通" group-title="体育娱乐",金鹰卡通
 http://112.27.5.218:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ch076" tvg-name="金鹰卡通" group-title="体育娱乐",金鹰卡通
