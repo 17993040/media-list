@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-19T00:52:18Z",
- "count": 35,
+ "updated": "2026-12-20T00:11:53Z",
+ "count": 38,
  "items": [
-  {
-   "name": "CCTV-1",
-   "url": "http://121.9.14.195:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "suspect",
-   "reason": "OCR未命中:综合|CCIN1|CGND",
-   "tried": "sdt+frame+ocr",
-   "host": "121.9.14.195:50085",
-   "code": "0001"
-  },
   {
    "name": "CCTV-2",
    "url": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -21,22 +12,13 @@
    "code": "0002"
   },
   {
-   "name": "CCTV-4",
-   "url": "http://121.9.14.195:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "name": "CCTV-5+",
+   "url": "http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CGIV 4|中文国际|CGIV4",
-   "tried": "sdt+frame+ocr",
-   "host": "121.9.14.195:50085",
-   "code": "0004"
-  },
-  {
-   "name": "CCTV-4",
-   "url": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "suspect",
-   "reason": "OCR未命中:CGIV 4|中文国际|CGIV4",
-   "tried": "sdt+frame+ocr",
-   "host": "119.39.9.8:9901",
-   "code": "0004"
+   "reason": "抽帧失败:Error opening input files: Connection timed out",
+   "tried": "sdt+frame",
+   "host": "59.39.89.130:60901",
+   "code": "0016"
   },
   {
    "name": "CCTV-6",
@@ -49,9 +31,18 @@
   },
   {
    "name": "CCTV-9",
+   "url": "http://221.7.49.226:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:一世或",
+   "tried": "sdt+frame+ocr",
+   "host": "221.7.49.226:50085",
+   "code": "0010"
+  },
+  {
+   "name": "CCTV-9",
    "url": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CGIV9|纪录|CCTV|CGNO",
+   "reason": "OCR未命中:一世或",
    "tried": "sdt+frame+ocr",
    "host": "119.39.9.8:9901",
    "code": "0009"
@@ -60,16 +51,61 @@
    "name": "CCTV-9",
    "url": "http://121.9.14.195:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CGIV9|纪录|CCTV|CGNO",
+   "reason": "OCR未命中:一世或",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0009"
   },
   {
+   "name": "CCTV-11",
+   "url": "http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "抽帧失败:Error opening input files: Connection timed out",
+   "tried": "sdt+frame",
+   "host": "153.0.171.163:9901",
+   "code": "1010"
+  },
+  {
+   "name": "CCTV-12",
+   "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:CCTV2|社会与法|CCTV 2|社会与|CCTV",
+   "tried": "sdt+frame+ocr",
+   "host": "124.165.251.82:85",
+   "code": "0012"
+  },
+  {
+   "name": "CCTV-12",
+   "url": "http://121.9.14.195:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:CCTV2|社会与法|CCTV 2|社会与|CCTV",
+   "tried": "sdt+frame+ocr",
+   "host": "121.9.14.195:50085",
+   "code": "0012"
+  },
+  {
+   "name": "CCTV-13",
+   "url": "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:CCIV13|19日报道1|CGTV/1319日报道1",
+   "tried": "sdt+frame+ocr",
+   "host": "124.165.251.82:85",
+   "code": "0013"
+  },
+  {
+   "name": "CCTV-13",
+   "url": "http://121.9.14.195:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "sort": "suspect",
+   "reason": "OCR未命中:CCIV13|19日报道1|CGTV/1319日报道1",
+   "tried": "sdt+frame+ocr",
+   "host": "121.9.14.195:50085",
+   "code": "0013"
+  },
+  {
    "name": "CCTV-14",
    "url": "http://121.9.14.195:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV15|音乐",
+   "reason": "OCR未命中:CCTV15|音乐|CCTV 15",
    "tried": "sdt+frame+ocr",
    "host": "121.9.14.195:50085",
    "code": "0015"
@@ -78,7 +114,7 @@
    "name": "CCTV-14",
    "url": "http://119.62.24.75:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:CCTV15|音乐",
+   "reason": "OCR未命中:CCTV15|音乐|CCTV 15",
    "tried": "sdt+frame+ocr",
    "host": "119.62.24.75:50085",
    "code": "0015"
@@ -87,8 +123,8 @@
    "name": "CCTV-17",
    "url": "http://59.39.89.130:60901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:经济科教|黄COLD|COLD",
-   "tried": "sdt+frame+ocr",
+   "reason": "抽帧失败:Error opening input files: Connection timed out",
+   "tried": "sdt+frame",
    "host": "59.39.89.130:60901",
    "code": "0019"
   },
@@ -129,15 +165,6 @@
    "code": "0124"
   },
   {
-   "name": "安徽卫视",
-   "url": "http://101.66.199.181:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "suspect",
-   "reason": "抽帧失败:Error opening input files: Connection timed out",
-   "tried": "sdt+frame",
-   "host": "101.66.199.181:9901",
-   "code": "0130"
-  },
-  {
    "name": "东南卫视",
    "url": "http://101.66.199.181:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
    "sort": "suspect",
@@ -156,24 +183,6 @@
    "code": "0139"
   },
   {
-   "name": "广东卫视",
-   "url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "sort": "suspect",
-   "reason": "OCR未命中:广告",
-   "tried": "sdt+frame+ocr",
-   "host": "112.123.243.37:50085",
-   "code": "0135"
-  },
-  {
-   "name": "广东卫视",
-   "url": "http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv",
-   "sort": "suspect",
-   "reason": "OCR未命中:广告",
-   "tried": "sdt+frame+ocr",
-   "host": "120.198.95.220:9901",
-   "code": "1006"
-  },
-  {
    "name": "海南卫视",
    "url": "http://fuxin.yunjifei.top:999/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
@@ -181,15 +190,6 @@
    "tried": "sdt+frame",
    "host": "fuxin.yunjifei.top:999",
    "code": "1010"
-  },
-  {
-   "name": "青海卫视",
-   "url": "http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "suspect",
-   "reason": "OCR未命中:2视",
-   "tried": "sdt+frame+ocr",
-   "host": "124.90.45.52:9901",
-   "code": "0140"
   },
   {
    "name": "新疆卫视",
@@ -213,9 +213,18 @@
    "name": "翡翠台",
    "url": "http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "OCR未命中:05:48|0548",
-   "tried": "sdt+frame+ocr",
+   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
+   "tried": "sdt+frame",
    "host": "120.70.60.179:9901",
+   "code": "1004"
+  },
+  {
+   "name": "翡翠台",
+   "url": "http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "抽帧失败:Error opening input files: Connection refused",
+   "tried": "sdt+frame",
+   "host": "222.169.85.8:9901",
    "code": "1004"
   },
   {
@@ -228,6 +237,15 @@
    "code": "1000"
   },
   {
+   "name": "黑龙江少儿频道",
+   "url": "http://120.70.60.179:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "suspect",
+   "reason": "抽帧失败:Error opening input files: Connection timed out",
+   "tried": "sdt+frame",
+   "host": "120.70.60.179:9901",
+   "code": "1030"
+  },
+  {
    "name": "东方卫视4K",
    "url": "http://124.165.251.82:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
@@ -235,6 +253,16 @@
    "tried": "sdt+frame",
    "host": "124.165.251.82:85",
    "code": "0107"
+  },
+  {
+   "name": "CCTV-7",
+   "url": "http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "wrong",
+   "real": "广西都市",
+   "reason": "明确读出台名:广西都市",
+   "tried": "sdt",
+   "host": "221.7.175.154:8445",
+   "code": "1005"
   },
   {
    "name": "北京卫视",
@@ -308,22 +336,22 @@
   },
   {
    "name": "翡翠台",
-   "url": "http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "sort": "wrong",
-   "real": "长春娱乐-2",
-   "reason": "明确读出台名:长春娱乐-2",
-   "tried": "sdt",
-   "host": "222.169.85.8:9901",
-   "code": "1004"
-  },
-  {
-   "name": "翡翠台",
    "url": "http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "wrong",
    "real": "宣城新闻综合",
    "reason": "明确读出台名:宣城新闻综合",
    "tried": "sdt",
    "host": "112.27.5.218:9901",
+   "code": "1004"
+  },
+  {
+   "name": "翡翠台",
+   "url": "http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "sort": "wrong",
+   "real": "\u0015北京卫视高清",
+   "reason": "明确读出台名:\u0015北京卫视高清",
+   "tried": "sdt",
+   "host": "218.13.170.98:9901",
    "code": "1004"
   }
  ]
