@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:00:00.198Z",
+  "updated": "2026-12-20T20:00:01.466Z",
   "note": "点播候选采集站池。云端每轮实测：测通即进（match 命中现有站名则视为换域名修复，否则追加新站）；连续多轮不通则停用。",
   "candidates": [
     {
@@ -40,7 +40,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-19T20:00:00.198Z",
+      "lastCheck": "2026-12-20T20:00:01.466Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -640,7 +640,7 @@
       "failStreak": 0,
       "cluster": "",
       "mirrorOf": "",
-      "lastCheck": "2026-12-19T20:00:00.198Z",
+      "lastCheck": "2026-12-20T20:00:01.466Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
     },
@@ -657,6 +657,20 @@
       "lastCheck": "2026-12-16T20:00:00.171Z",
       "lastStage": "m3u8-alive",
       "lastOk": true
+    },
+    {
+      "name": "www.feifei67.com",
+      "key": "feifei",
+      "api": "http://www.feifei67.com/api.php/provide/vod/at/json",
+      "match": "",
+      "from": "ghsearch",
+      "seen": 5,
+      "failStreak": 1,
+      "cluster": "",
+      "mirrorOf": "",
+      "lastCheck": "2026-12-20T20:00:01.466Z",
+      "lastStage": "not-json",
+      "lastOk": false
     },
     {
       "name": "anltv.cn",
@@ -825,29 +839,15 @@
       "lastCheck": "2026-12-04T20:50:00.258Z",
       "lastStage": "http",
       "lastOk": false
-    },
-    {
-      "name": "api.yikanapi.com",
-      "key": "apiyik",
-      "api": "https://api.yikanapi.com/api.php/provide/vod/at/json",
-      "match": "",
-      "from": "ghsearch",
-      "seen": 5,
-      "failStreak": 3,
-      "cluster": "",
-      "mirrorOf": "",
-      "lastCheck": "2026-12-04T20:50:00.258Z",
-      "lastStage": "http",
-      "lastOk": false
     }
   ],
   "_diag": {
-    "updated": "2026-12-19T20:00:00.198Z",
+    "updated": "2026-12-20T20:00:01.466Z",
     "ghSearch": {
       "status": 200,
       "hits": 30,
       "read": 28,
-      "hosts": 315
+      "hosts": 313
     }
   }
 }
