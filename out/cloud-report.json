@@ -1,19 +1,21 @@
 {
-  "ts": "2026-12-20T20:00:01.466Z",
-  "scanned": 322,
-  "pass": 79,
+  "ts": "2026-12-21T20:00:00.303Z",
+  "scanned": 346,
+  "pass": 61,
   "marked": 0,
-  "added": 5,
+  "added": 4,
   "promoted": 0,
   "skipped": 1,
-  "pending": 0,
+  "pending": 1,
   "res": {
-    "probed": 94,
-    "swapped": 3,
+    "probed": 132,
+    "swapped": 5,
     "detail": [
-      "CCTV-3 同档提速 3.9x 顶上 1920x1080→1920x1080（旧线 27:8888/hls/3/index.m3u8 1920x1080 2784KB/s → 新线 1920x1080 10746KB/s）",
-      "安徽卫视 同档提速 2.3x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 1579KB/s → 新线 1920x1080 3614KB/s）",
-      "重庆卫视 同档提速 3.2x 顶上 720x576→720x576（旧线 iptv&playlive=0&authid=0 720x576 1113KB/s → 新线 720x576 3590KB/s）"
+      "CCTV-3 同档提速 3.3x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 1458KB/s → 新线 1920x1080 4801KB/s）",
+      "CCTV-7 同档提速 4.8x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 3081KB/s → 新线 1920x1080 14713KB/s）",
+      "CCTV-15 同档提速 6.4x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 735KB/s → 新线 1920x1080 4732KB/s）",
+      "甘肃卫视 同档提速 4.5x 顶上 720x576→720x576（旧线 iptv&playlive=0&authid=0 720x576 318KB/s → 新线 720x576 1440KB/s）",
+      "人间卫视 同档提速 1.4x 顶上 1280x720→1280x720（旧线 hunklist_w1266569526.m3u 1280x720 1116KB/s → 新线 1280x720 1529KB/s）"
     ]
   },
   "ent": {
@@ -880,10 +882,10 @@
   "community": {
     "tried": 7,
     "ok": 7,
-    "pairs": 3457,
+    "pairs": 3447,
     "chs": 7,
     "cands": 12,
-    "ms": 3237
+    "ms": 15709
   },
   "detail": [
     {
@@ -982,14 +984,14 @@
       "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 2065556
+      "bytes": 2056720
     },
     {
       "name": "华视",
       "url": "http://38.64.72.148/hls/modn/list/4025/playlist.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 1655152
+      "bytes": 1713620
     },
     {
       "name": "深圳卫视",
@@ -1048,6 +1050,13 @@
       "bytes": 0
     },
     {
+      "name": "南京教科",
+      "url": "http://113.98.11.46:3000/838153729",
+      "ok": false,
+      "stage": "not-m3u8",
+      "bytes": 0
+    },
+    {
       "name": "镇江新闻综合",
       "url": "http://113.98.11.46:3000/639731783",
       "ok": false,
@@ -1092,6 +1101,13 @@
     {
       "name": "中视",
       "url": "http://198.16.100.186:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D3377711133777111&ct=19249&tsum=ffaee3fe7040c96643b3c7f12bf2de8d",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "武进生活",
+      "url": "http://43.251.226.89:8080/play/522.m3u8",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -1157,11 +1173,18 @@
       "url": "http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv",
       "ok": false,
       "stage": "ts1-no-keyframe",
-      "bytes": 4194179
+      "bytes": 4187239
     },
     {
       "name": "CHC电影",
       "url": "http://218.15.183.23:9901/tsfile/live/23044_1.m3u8",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "浙江民生休闲",
+      "url": "http://120.55.49.231:3095/rtp/233.50.201.136:5140",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -1294,31 +1317,31 @@
     },
     {
       "name": "CHC电影",
-      "url": "http://119.39.9.8:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
-      "name": "内蒙古卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+      "url": "http://223.78.65.165:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "seg1-small",
       "bytes": 0
     },
     {
-      "name": "贵州卫视",
-      "url": "http://221.7.175.154:8445/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "内蒙古卫视",
+      "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194084
+      "bytes": 3291316
     },
     {
-      "name": "陕西卫视",
-      "url": "http://112.27.5.218:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "江西卫视",
+      "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193632
+      "bytes": 771364
+    },
+    {
+      "name": "四川卫视",
+      "url": "http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 4193582
     },
     {
       "name": "TVBS新闻台",
@@ -1326,6 +1349,20 @@
       "ok": false,
       "stage": "head",
       "bytes": 0
+    },
+    {
+      "name": "中视",
+      "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2013292
+    },
+    {
+      "name": "民视新闻台",
+      "url": "http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2042620
     },
     {
       "name": "三立戏剧台",
@@ -1342,18 +1379,39 @@
       "bytes": 0
     },
     {
-      "name": "Now70s",
-      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 706692
+      "name": "CGTN英语",
+      "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
+      "ok": false,
+      "stage": "seg1-small",
+      "bytes": 188
     },
     {
-      "name": "NowRock",
-      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+      "name": "CGTN-法语",
+      "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 698420
+      "bytes": 3270072
+    },
+    {
+      "name": "深圳卫视",
+      "url": "http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": false,
+      "stage": "seg2-small",
+      "bytes": 0
+    },
+    {
+      "name": "延边卫视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 621340
+    },
+    {
+      "name": "三沙卫视",
+      "url": "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 4193630
     },
     {
       "name": "安多卫视",
@@ -1361,6 +1419,132 @@
       "ok": false,
       "stage": "head",
       "bytes": 0
+    },
+    {
+      "name": "CGTN俄语",
+      "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 3208972
+    },
+    {
+      "name": "浙江遂昌",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 876644
+    },
+    {
+      "name": "通化县",
+      "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 79148
+    },
+    {
+      "name": "广德生活",
+      "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 174840
+    },
+    {
+      "name": "青川新闻综合",
+      "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2048448
+    },
+    {
+      "name": "荣昌综合",
+      "url": "http://183.64.181.25:40023/rongchang01.m3u8",
+      "ok": false,
+      "stage": "seg1-small",
+      "bytes": 0
+    },
+    {
+      "name": "平泉影视",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/pqys/1500k/tzwj_video.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 327120
+    },
+    {
+      "name": "万荣综合",
+      "url": "http://60.222.246.220:19433/hls1.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 764220
+    },
+    {
+      "name": "延边2台",
+      "url": "http://stream5.jlntv.cn/wq/playlist.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 79148
+    },
+    {
+      "name": "绍兴文化影视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 3289436
+    },
+    {
+      "name": "甘南县综合",
+      "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "吉林市新闻综合",
+      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 268840
+    },
+    {
+      "name": "敦化综合",
+      "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 79148
+    },
+    {
+      "name": "开化国家公园",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1595180
+    },
+    {
+      "name": "镇江新闻综合",
+      "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1067652
+    },
+    {
+      "name": "云和新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2650988
+    },
+    {
+      "name": "余姚综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1718508
+    },
+    {
+      "name": "半岛新闻",
+      "url": "http://live-hls-web-aja.getaj.net/AJA/02.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 3851180
     },
     {
       "name": "音乐欣赏",
@@ -1391,69 +1575,6 @@
       "bytes": 0
     },
     {
-      "name": "靖宇",
-      "url": "http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 110732
-    },
-    {
-      "name": "集安综合",
-      "url": "https://stream2.jlntv.cn/ja/sd/live.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 159612
-    },
-    {
-      "name": "湖州新闻综合",
-      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 139308
-    },
-    {
-      "name": "武义新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 1032684
-    },
-    {
-      "name": "前郭综合",
-      "url": "https://stream2.jlntv.cn/qg/sd/live.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 79148
-    },
-    {
-      "name": "荆门公共",
-      "url": "http://stream.jmtv.com.cn/ngpd/sd/live.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 24628
-    },
-    {
-      "name": "焦作公共频道",
-      "url": "http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 129720
-    },
-    {
-      "name": "哈尔滨新闻综合",
-      "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 559488
-    },
-    {
-      "name": "白银综合",
-      "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 260568
-    },
-    {
       "name": "陕西新闻咨询",
       "url": "http://112.46.105.20:8009/hls/18/index.m3u8",
       "ok": false,
@@ -1461,60 +1582,11 @@
       "bytes": 0
     },
     {
-      "name": "汶川新闻综合",
-      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 2626548
-    },
-    {
-      "name": "平遥新闻综合",
-      "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 188188
-    },
-    {
-      "name": "汪清综合",
-      "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 79148
-    },
-    {
-      "name": "涉县综合",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 1206208
-    },
-    {
       "name": "滦平新闻",
       "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
       "ok": false,
       "stage": "ts1-no-keyframe",
-      "bytes": 729440
-    },
-    {
-      "name": "萧山生活",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 2309768
-    },
-    {
-      "name": "平湖新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 438416
-    },
-    {
-      "name": "昌黎综合",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 265456
+      "bytes": 724740
     },
     {
       "name": "安徽导视",
@@ -1524,95 +1596,235 @@
       "bytes": 548
     },
     {
-      "name": "江苏卫视",
-      "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "name": "西安新闻",
+      "url": "http://112.46.105.20:8009/hls/28/index.m3u8",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "苍南新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4192016
+      "bytes": 4193907
+    },
+    {
+      "name": "无锡都市资讯频道",
+      "url": "http://stream.thmz.com/wxtv3/playlist.m3u8?_upt=a295409f1701502125",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "浙江民生休闲",
+      "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 668904
+    },
+    {
+      "name": "邢台生活",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 481280
+    },
+    {
+      "name": "浙江教科影视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1328032
+    },
+    {
+      "name": "福州广播电视台都市生活频道",
+      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 328436
+    },
+    {
+      "name": "浙江经济生活",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2068752
+    },
+    {
+      "name": "新昌新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2205616
+    },
+    {
+      "name": "南京教科",
+      "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "蕭山生活頻道",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2318040
+    },
+    {
+      "name": "句容生活",
+      "url": "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1114840
+    },
+    {
+      "name": "浙江钱江都市",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1596120
+    },
+    {
+      "name": "浙江公共新闻",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1521672
+    },
+    {
+      "name": "杭州余杭综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1258096
+    },
+    {
+      "name": "天祝综合",
+      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 46624
+    },
+    {
+      "name": "嵊州综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 1756296
+    },
+    {
+      "name": "嘉兴新闻综合",
+      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 328624
+    },
+    {
+      "name": "沐川综合",
+      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 2626548
+    },
+    {
+      "name": "武进生活",
+      "url": "https://live.wjyanghu.com/live/CH2.m3u8",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 115056
+    },
+    {
+      "name": "江苏卫视",
+      "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "河北卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192016
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "浙江卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4190816
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "云南卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3504508
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "甘肃卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3503192
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "宁夏卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3500560
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "北京卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4184368
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "天津卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192720
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "安徽卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192016
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "重庆卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3504508
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "广西卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3500560
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "西藏卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3503192
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "东森超视",
       "url": "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 2047508
+      "bytes": 2058600
     },
     {
       "name": "CCTV-17",
@@ -1920,7 +2132,7 @@
       "url": "http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 2061420
+      "bytes": 2056156
     },
     {
       "name": "金鹰卡通",
@@ -2119,13 +2331,6 @@
       "bytes": 0
     },
     {
-      "name": "湖北卫视",
-      "url": "http://110.19.156.172:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
       "name": "安徽卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -2177,6 +2382,13 @@
     {
       "name": "东南卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "湖北卫视",
+      "url": "http://110.19.156.172:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -2239,7 +2451,7 @@
     },
     {
       "name": "黑龙江少儿频道",
-      "url": "http://218.13.170.98:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://223.78.65.165:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -2252,41 +2464,6 @@
       "bytes": 0
     },
     {
-      "name": "CCTV-17",
-      "url": "http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4194262
-    },
-    {
-      "name": "山西卫视",
-      "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193407
-    },
-    {
-      "name": "东南卫视",
-      "url": "http://112.123.243.37:50085/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3503192
-    },
-    {
-      "name": "河南卫视",
-      "url": "http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 1625260
-    },
-    {
-      "name": "湖北卫视",
-      "url": "http://221.7.175.154:8445/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193968
-    },
-    {
       "name": "海南卫视",
       "url": "http://175.8.214.163:9002/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -2294,95 +2471,95 @@
       "bytes": 0
     },
     {
-      "name": "凤凰资讯",
-      "url": "http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "东方卫视4K",
+      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4194116
+      "bytes": 1348900
     },
     {
       "name": "CCTV-2",
       "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-6",
       "url": "http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192016
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-11",
       "url": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4190626
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-15",
       "url": "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4139402
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-6",
       "url": "http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193000
+      "bytes": 4193820
     },
     {
       "name": "CCTV-11",
       "url": "http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193262
+      "bytes": 4191722
     },
     {
       "name": "CCTV-5+",
       "url": "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193144
+      "bytes": 4193138
     },
     {
       "name": "山东卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "东方卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "seg2-small",
+      "bytes": 0
     },
     {
       "name": "辽宁卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192016
+      "ok": false,
+      "stage": "seg2-small",
+      "bytes": 0
     },
     {
       "name": "黑龙江卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "seg2-small",
+      "bytes": 0
     },
     {
       "name": "湖南卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 3501876
+      "ok": false,
+      "stage": "seg2-small",
+      "bytes": 0
     },
     {
       "name": "CCTV-2",
@@ -2588,6 +2765,13 @@
       "bytes": 0
     },
     {
+      "name": "辽宁卫视",
+      "url": "http://110.19.156.172:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
       "name": "湖南卫视",
       "url": "http://110.19.156.172:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -2597,6 +2781,13 @@
     {
       "name": "CCTV-5+",
       "url": "http://110.19.156.172:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "CCTV-15",
+      "url": "http://110.19.156.172:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -2637,15 +2828,15 @@
       "bytes": 0
     },
     {
-      "name": "辽宁卫视",
-      "url": "http://119.166.53.110:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "CCTV-5+",
+      "url": "http://120.70.60.179:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
     },
     {
-      "name": "CCTV-5+",
-      "url": "http://120.70.60.179:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "CCTV-15",
+      "url": "http://120.70.60.179:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -2658,123 +2849,102 @@
       "bytes": 0
     },
     {
-      "name": "CCTV-15",
-      "url": "http://119.62.24.75:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
-      "name": "CCTV-15",
-      "url": "http://121.9.14.195:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
-      "name": "吉林卫视",
-      "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "TVBS亚洲台",
+      "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193262
-    },
-    {
-      "name": "台视新闻",
-      "url": "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 212628
+      "bytes": 2076084
     },
     {
       "name": "CCTV-1",
       "url": "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-3",
       "url": "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4176726
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-4",
       "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-5",
       "url": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4182286
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-7",
       "url": "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4190626
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-8",
       "url": "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-9",
       "url": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-10",
       "url": "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "CCTV-12",
+      "url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-1",
       "url": "http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193262
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4190626
+      "bytes": 4193910
     },
     {
       "name": "CCTV-13",
       "url": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192016
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-14",
       "url": "http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4193406
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-7",
       "url": "http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4183532
+      "bytes": 4193138
     },
     {
       "name": "CCTV-8",
@@ -2788,28 +2958,28 @@
       "url": "http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4192990
+      "bytes": 4193710
     },
     {
       "name": "CCTV-13",
       "url": "http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193414
+      "bytes": 4190482
     },
     {
       "name": "CCTV-14",
       "url": "http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4192932
+      "bytes": 4193188
     },
     {
       "name": "广东卫视",
       "url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4187846
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-1",
@@ -3008,13 +3178,6 @@
       "bytes": 0
     },
     {
-      "name": "CCTV-4",
-      "url": "http://110.19.156.172:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
       "name": "CCTV-9",
       "url": "http://110.19.156.172:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -3043,13 +3206,6 @@
       "bytes": 0
     },
     {
-      "name": "CCTV-4",
-      "url": "http://120.70.60.179:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
-    },
-    {
       "name": "CCTV-9",
       "url": "http://120.70.60.179:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
@@ -3058,7 +3214,7 @@
     },
     {
       "name": "翡翠台",
-      "url": "http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://223.78.65.165:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "stage": "keyframe",
       "bytes": 4193407
@@ -3093,21 +3249,56 @@
     },
     {
       "name": "CCTV-3",
-      "url": "http://119.62.24.75:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "url": "http://221.7.49.226:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4191012
+      "bytes": 4193630
+    },
+    {
+      "name": "CCTV-5",
+      "url": "http://221.7.49.226:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 4189460
+    },
+    {
+      "name": "CCTV-7",
+      "url": "http://221.7.49.226:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": true,
+      "stage": "keyframe",
+      "bytes": 4193630
+    },
+    {
+      "name": "CCTV-4",
+      "url": "http://221.7.49.226:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "CCTV-14",
+      "url": "http://221.7.49.226:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
     },
     {
       "name": "CCTV-5",
       "url": "http://119.62.24.75:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": true,
       "stage": "keyframe",
-      "bytes": 4193728
+      "bytes": 4193630
     },
     {
       "name": "CCTV-1",
       "url": "http://119.62.24.75:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "ok": false,
+      "stage": "head",
+      "bytes": 0
+    },
+    {
+      "name": "CCTV-4",
+      "url": "http://119.62.24.75:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": false,
       "stage": "head",
       "bytes": 0
@@ -3118,54 +3309,35 @@
       "ok": false,
       "stage": "head",
       "bytes": 0
-    },
-    {
-      "name": "CCTV-5",
-      "url": "http://221.7.49.226:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4192068
-    },
-    {
-      "name": "CCTV-7",
-      "url": "http://221.7.49.226:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": true,
-      "stage": "keyframe",
-      "bytes": 4189460
-    },
-    {
-      "name": "CCTV-14",
-      "url": "http://221.7.49.226:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "ok": false,
-      "stage": "head",
-      "bytes": 0
     }
   ],
   "log": [
-    "台数 152",
+    "台数 172",
     "候选 45 条",
     "去重后 45 条",
     "实测表：31 个源站",
-    "直播找源：配置 14/16 读通，清单 20/32 下载，频道条目 9924",
-    "直播找源：命中 71/152 台，新候选 124 条（匹配尝试 9924，对上 909，丢弃非国内IP 7554）",
-    "并入直播候选后 169 条",
-    "编号表：清单 10/10 下载，条目 5566",
-    "编号表：25 套表 / 434 条对应（新增 2，改判 2）",
-    "编号表：源站 296 个，造出候选 100 条，覆盖 52 台（可直接挂 25 条，其余进待选）",
-    "并入编号表候选后 269 条",
-    "社区源：拉取 7/7，条目 3457",
+    "直播找源：配置 14/16 读通，清单 20/32 下载，频道条目 10161",
+    "直播找源：命中 74/172 台，新候选 127 条（匹配尝试 10161，对上 914，丢弃非国内IP 7888）",
+    "并入直播候选后 172 条",
+    "编号表：清单 10/10 下载，条目 5579",
+    "编号表：25 套表 / 434 条对应（新增 0，改判 3）",
+    "编号表：源站 300 个，造出候选 100 条，覆盖 52 台（可直接挂 24 条，其余进待选）",
+    "并入编号表候选后 272 条",
+    "社区源：拉取 7/7，条目 3447",
     "社区源：覆盖待补 7 台，造出候选 12 条",
-    "并入社区源候选后 281 条",
-    "现有主线免测 101 台（3 天内已测活）",
-    "并入现有主线后待测 322 条（裸台优先）",
-    "直播测完 通过 79 / 322（超时跳过 0）",
-    "主线测死 13 台",
-    "标记 0  加备线 5  顶上主线 0  跳过 1",
-    "〔待补〕台 12",
-    "分辨率对账：粗测 94 条线、串行复核后换线 3 台",
-    "  CCTV-3 同档提速 3.9x 顶上 1920x1080→1920x1080（旧线 27:8888/hls/3/index.m3u8 1920x1080 2784KB/s → 新线 1920x1080 10746KB/s）",
-    "  安徽卫视 同档提速 2.3x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 1579KB/s → 新线 1920x1080 3614KB/s）",
-    "  重庆卫视 同档提速 3.2x 顶上 720x576→720x576（旧线 iptv&playlive=0&authid=0 720x576 1113KB/s → 新线 720x576 3590KB/s）",
+    "并入社区源候选后 284 条",
+    "现有主线免测 100 台（3 天内已测活）",
+    "并入现有主线后待测 346 条（裸台优先）",
+    "直播测完 通过 61 / 346（超时跳过 0）",
+    "主线测死 29 台",
+    "标记 0  加备线 4  顶上主线 0  跳过 1",
+    "〔待补〕台 18",
+    "分辨率对账：粗测 132 条线、串行复核后换线 5 台",
+    "  CCTV-3 同档提速 3.3x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 1458KB/s → 新线 1920x1080 4801KB/s）",
+    "  CCTV-7 同档提速 4.8x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 3081KB/s → 新线 1920x1080 14713KB/s）",
+    "  CCTV-15 同档提速 6.4x 顶上 1920x1080→1920x1080（旧线 iptv&playlive=0&authid=0 1920x1080 735KB/s → 新线 1920x1080 4732KB/s）",
+    "  甘肃卫视 同档提速 4.5x 顶上 720x576→720x576（旧线 iptv&playlive=0&authid=0 720x576 318KB/s → 新线 720x576 1440KB/s）",
+    "  人间卫视 同档提速 1.4x 顶上 1280x720→1280x720（旧线 hunklist_w1266569526.m3u 1280x720 1116KB/s → 新线 1280x720 1529KB/s）",
     "体育娱乐：在册 5 测 5 换线 0 新增 0 移出 0",
     "点播：昨日整包 39 个，本轮先挂起",
     "点播：站点 13 个（libretv 13 / okys 0）",
@@ -3178,15 +3350,15 @@
     "点播：候选池超上限，裁剪 15 个引用最少的",
     "点播：本轮新入池 15 个（池 60）",
     "点播：候选池 3 个待测，本轮取 3",
-    "点播候选 www.feifei67.com 未出片：not-json（连败 1）",
     "点播候选 sdzyapi.com 测通(m3u8-alive)，作为新站追加",
     "点播候选 api.niuniuzy.me 测通(m3u8-alive)，作为新站追加",
+    "点播候选 www.feifei67.com 未出片：http（连败 2）",
     "点播：候选测 3，可进 2",
     "点播去重：1 组同源，2 个镜像降为备线",
     "点播去重：主清单 15→13（镜像留备线 2 个）",
-    "整包上游：源 20 个，健康记录 28 条，更新于 2026-12-21 02:01:44",
+    "整包上游：源 20 个，健康记录 28 条，更新于 2026-12-22 00:25:30",
     "整包：默认源 fantaiying 在维护，直接接管",
-    "整包 fantaiying：spider 可达 117KB",
+    "整包 fantaiying：spider 可达 114KB",
     "整包配置层：测 11，挂 1（新6V┃磁力(200)）",
     "整包 fantaiying.json：共 49 站（直采 0 / 插件 49），配置 10/11，直采测 0 过 0",
     "整包 fantaiying.json 接管 okys7：49 站（直采 0 / 插件 49，默认源），扫描站 0 个本轮不纳入"
