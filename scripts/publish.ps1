@@ -467,7 +467,11 @@ if (-not $vodTotal) {
 
 # ---------- 5. 通知文本 ----------
 $sbNote = New-Object System.Text.StringBuilder
-$runNote = if ($env:PUBLISH_NOTE) { "（$($env:PUBLISH_NOTE)）" } else { '' }
+# 2026-12-21：publish.yml 里 cond && '' || '临时补跑' 命中空串会落到后者（GHA 里空串是假值），
+# 链式和定时跑也带着“临时补跑”。这里按事件名兜一层，只有手动触发才这么标。
+$noteRaw = [string]$env:PUBLISH_NOTE
+if ($env:GITHUB_EVENT_NAME -and $env:GITHUB_EVENT_NAME -ne 'workflow_dispatch' -and $noteRaw -eq '临时补跑') { $noteRaw = '正常班次' }
+$runNote = if ($noteRaw) { "（$noteRaw）" } else { '' }
 [void]$sbNote.Append("【本次补源报告】$($nowBj.ToString('yyyy-MM-dd HH:mm'))（北京时间）$runNote`n")
 [void]$sbNote.Append("直播总数：$total 台（有源 $hasSrc / 待补 $pending，无源未入清单 $noSrc）`n")
 [void]$sbNote.Append("新增直播：$($addedNames.Count) 条  删除直播：$($removedNames.Count) 条  换线 $($relinked.Count) 台`n")
