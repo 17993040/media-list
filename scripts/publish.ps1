@@ -208,16 +208,18 @@ foreach ($c in $chs) {
   $strict = ($StrictGroups -contains [string]$c.group)
   $homeForm = if ($strict) { $false } else { Test-HomeForm ([string]$c.main) }
   $localNewer = Test-LocalNewer $c
+  # 2026-12-21：本地 14 天内实测活的线先顶上去，strict 的 failStreak/判死门槛不再能把它挡在清单外
+  if ($localPick) { $liveUrl = $localPick }
   if ($strict) {
     # 有一版新主线（发布记录里没有这条）或云端已判 OK → 连续失败计数清零，算复活
     $fsPrev = [int]$c.failStreak
     $mainChanged = ($prevMap.ContainsKey([string]$c.name) -and $prevMap[[string]$c.name] -ne [string]$c.main)
     if ($mainChanged -or [string]$c.cloud -eq 'ok') { $fsPrev = 0 }
-    if ($fsPrev -ge 3) {
+    if ($fsPrev -ge 3 -and -not $localPick) {
       $DynOff[[string]$c.name] = $true
       $noSrc++; $newMap[$c.name] = ''; continue
     }
-    if ($c.main -and ((Test-BlockedStrict ([string]$c.main)) -or ([string]$c.cloud -eq 'fail' -and -not $localNewer))) {
+    if (-not $localPick -and $c.main -and ((Test-BlockedStrict ([string]$c.main)) -or ([string]$c.cloud -eq 'fail' -and -not $localNewer))) {
       $DynFail[[string]$c.name] = $true
       $alt = $null
       foreach ($b in @($c.backup)) { if ($b -and -not (Test-BlockedStrict ([string]$b))) { $alt = [string]$b; break } }
@@ -303,6 +305,18 @@ if ($chs.Count -lt 70) { throw ("台数异常（$($chs.Count) 台，低于 70）
 
 # ---------- 2b. 回写 channels.json：本次实际发布的线写回主线，第二天不用再猜 ----------
 # 只改 main / backup / lastPublish，其余字段（seq/group/must/note…）原样保留。
+  # 2026-12-21 幂等：同一天第二次发布只刷清单，不再回写状态。
+  # 否则一次发布被当成一轮失败（failStreak +1），同天跑两次就多记一轮，台会莫名下线、备用线被削。
+  $todayBj = [datetime]::UtcNow.AddHours(8).ToString('yyyy-MM-dd')
+  $stateF2 = Join-Path $outDir 'publish-run.json'
+  $lastRunDate = '' 
+  if (Test-Path -LiteralPath $stateF2) {
+    try { $lastRunDate = [string]((Get-Content -LiteralPath $stateF2 -Raw -Encoding UTF8 | ConvertFrom-Json).lastRunDate) } catch { }
+  }
+  if ($lastRunDate -eq $todayBj) {
+    Write-Host ("发布幂等：$todayBj 已回写过状态，本轮只刷清单，不动 channels.json")
+    $NoWriteBack = $true
+  }
 if (-not $NoWriteBack) {
   $nowWb = [datetime]::UtcNow.AddHours(8)
   $wbChg = 0
@@ -331,7 +345,16 @@ if (-not $NoWriteBack) {
     if (-not ($gateBlocked -contains $c.name)) {
       # 不再强贴 cloud='ok'（2026-12-12）：发布不等于测活，贴 ok 会把云端 fail 洗成假 ok。
       # 只有探活结果里真有这条、确实判活的，才把 cloud 置 ok。
-      if ([string]$c.cloud -ne 'ok' -and $OkSet.ContainsKey([string]$u)) { $c | Add-Member -NotePropertyName cloud -NotePropertyValue 'ok' -Force }
+      $nowC = $nowWb.ToString('yyyy-MM-dd HH:mm:ss')
+      if ($OkSet.ContainsKey([string]$u)) {
+        if ([string]$c.cloud -ne 'ok') { $c | Add-Member -NotePropertyName cloud -NotePropertyValue 'ok' -Force }
+        $c | Add-Member -NotePropertyName lastCloud -NotePropertyValue $nowC -Force
+      } elseif ($DeadSet.ContainsKey([string]$u)) {
+        # 2026-12-21：判死也要落 fail。以前只升不降，cloud 永远停在最后一次 ok，
+        # 出现 cloud=ok 配 failStreak=6 的自相矛盾状态，依赖 cloud 的判断全部失真。
+        if ([string]$c.cloud -ne 'fail') { $c | Add-Member -NotePropertyName cloud -NotePropertyValue 'fail' -Force }
+        $c | Add-Member -NotePropertyName lastCloud -NotePropertyValue $nowC -Force
+      }
     }
     $bk = @()
     $candB = @($c.backup) + $(if ($PinBak.ContainsKey($c.name)) { $PinBak[$c.name] } else { @() })
@@ -349,6 +372,11 @@ if (-not $NoWriteBack) {
   $cfg | Add-Member -NotePropertyName updated -NotePropertyValue $nowWb.ToString('yyyy-MM-dd HH:mm') -Force
   [IO.File]::WriteAllText((Join-Path $Root 'config/channels.json'), (($cfg | ConvertTo-Json -Depth 10) + "`n"), [Text.UTF8Encoding]::new($false))
   Write-Host "channels.json 已回写：$wbChg 台主线变更"
+  try {
+    [IO.File]::WriteAllText($stateF2, ((@{ lastRunDate = $todayBj; ts = $nowWb.ToString('yyyy-MM-dd HH:mm:ss') } | ConvertTo-Json -Compress) + "`n"), [Text.UTF8Encoding]::new($false))
+    Write-Host ("发布状态已记录：lastRunDate=$todayBj")
+    try { if (Get-Command git -ErrorAction SilentlyContinue) { & git -C $Root add 'out/publish-run.json' 2>$null } } catch { }
+  } catch { Write-Host "写 publish-run.json 失败：$($_.Exception.Message)" }
   # 工作流的 git add 列表里没有这个文件（改 workflow 要 workflow scope，本机没有），
   # 这里自己把它放进暂存区，后面工作流的 commit 就会一并提交。本机没装 git 就跳过。
   try {
@@ -358,7 +386,7 @@ if (-not $NoWriteBack) {
 
 # ---------- 3. 统计 ----------
 $total = $chs.Count
-$hasSrc = @($chs | Where-Object { $_.main }).Count
+$hasSrc = @($newMap.Keys | Where-Object { $newMap[$_] }).Count   # 2026-12-21：按实际进清单的台算
 $pending = $total - $hasSrc
 $markedOk = @($chs | Where-Object { $_.cloud -eq 'ok' }).Count
 
@@ -368,8 +396,9 @@ foreach ($c in ($chs | Group-Object group)) { $g[$c.Name] = $c.Count }
 $addedNames = @()
 $removedNames = @()
 if ($prevMap.Count -gt 0) {
-  $addedNames = @($chs | Where-Object { -not $prevMap.ContainsKey($_.name) } | ForEach-Object { $_.name })
-  $removedNames = @($prevMap.Keys | Where-Object { -not $newMap.ContainsKey($_) })
+  # 2026-12-21：按实际进清单的条目算增减，不再拿台表凑数（无源台曾被算成“新增”）
+  $addedNames = @($newMap.Keys | Where-Object { $newMap[$_] -and -not $prevMap.ContainsKey($_) })
+  $removedNames = @($prevMap.Keys | Where-Object { -not ($newMap.ContainsKey($_) -and $newMap[$_]) })
 }
 
 # ---------- 4. 云端 / 扫源 / 点播数据 ----------
