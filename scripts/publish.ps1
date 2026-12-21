@@ -77,6 +77,26 @@ if (Test-Path -LiteralPath $okFile) {
     }
   }
 }
+# 2026-12-21：云测不新鲜时沿用上次有效判死快照，避免 Gate 失效后把已判死的线重新放出去
+$gateSnap = Join-Path $outDir 'gate-dead.json'
+$gateSnapUsed = $false
+if ($gateFresh) {
+  try {
+    $snapObj = [ordered]@{ ts = ([datetime]::UtcNow.AddHours(8)).ToString('yyyy-MM-dd HH:mm:ss'); urls = @($DeadSet.Keys) }
+    [IO.File]::WriteAllText($gateSnap, ($snapObj | ConvertTo-Json -Depth 3), [Text.UTF8Encoding]::new($false))
+  } catch { }
+} elseif (Test-Path -LiteralPath $gateSnap) {
+  try {
+    $so = Get-Content -LiteralPath $gateSnap -Raw -Encoding UTF8 | ConvertFrom-Json
+    $snapTs = [datetime]::MinValue
+    if ($so.ts -and [datetime]::TryParse([string]$so.ts, [ref]$snapTs)) {
+      if (((([datetime]::UtcNow.AddHours(8)) - $snapTs).TotalDays) -le 7) {
+        foreach ($u in @($so.urls)) { if ($u) { $DeadSet[[string]$u] = $true } }
+        $gateSnapUsed = $true
+      }
+    }
+  } catch { }
+}
 # pins.json 里的 dropUrls 是永久拉黑地址，跟测活新不新鲜无关，一律不许进清单
 $blackN = 0
 if ($pinsObj -and @($pinsObj.dropUrls).Count -gt 0) {
@@ -85,7 +105,7 @@ if ($pinsObj -and @($pinsObj.dropUrls).Count -gt 0) {
     if ($du) { $DeadSet[[string]$du] = $true; $BlackSet[[string]$du] = $true; $blackN++ }
   }
 }
-Write-Host ("发布前 Gate：" + $(if ($gateFresh) { "生效，判死 " + $DeadSet.Count + " 条" } else { "测活结果不新鲜，本次不做判死替换" }) + $(if ($blackN) { " / 拉黑地址 " + $blackN + " 条" } else { "" }))
+Write-Host ("发布前 Gate：" + $(if ($gateFresh) { "生效，判死 " + $DeadSet.Count + " 条" } elseif ($gateSnapUsed) { "云测不新鲜，沿用 " + $so.ts + " 的判死快照 " + $DeadSet.Count + " 条" } else { "测活结果不新鲜，本次不做判死替换" }) + $(if ($blackN) { " / 拉黑地址 " + $blackN + " 条" } else { "" }))
 function Test-HomeForm([string]$u) { return [bool]($u -and ($u -match '/tsfile/live/|/newlive/live/hls/|/hls/\d+/')) }
 # 该地址是否不许发布：拉黑地址永远拦；其余只有「非家宽形态 + 被判死」才拦
 function Test-Blocked([string]$u) {
@@ -198,7 +218,6 @@ foreach ($c in $chs) {
     foreach ($lu in @($LocalByChan[[string]$c.name])) {
       if (-not $lu) { continue }
       if (Test-HardBlocked ([string]$lu)) { continue }
-      if (Test-Blocked ([string]$lu)) { continue }
       $localPick = [string]$lu; break
     }
   }
