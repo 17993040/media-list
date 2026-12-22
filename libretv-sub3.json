@@ -4,13 +4,8 @@
   "exportedAt": 0,
   "sources": [
     {
-      "name": "魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "aosikazy.com",
-      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "name": "建安采集",
+      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -19,8 +14,23 @@
       "isAdult": false
     },
     {
-      "name": "slapibf.com",
-      "url": "https://slapibf.com/api.php/provide/vod/at/json",
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "aosikazy.com",
+      "url": "https://aosikazy.com/api.php/provide/vod/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "api.apibdzy.com",
+      "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
+      "isAdult": false
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -34,23 +44,8 @@
       "isAdult": false
     },
     {
-      "name": "建安采集",
-      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "360资源",
-      "url": "https://360zy.com/api.php/provide/vod/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "api.apibdzy.com",
-      "url": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/json",
-      "isAdult": false
-    },
-    {
-      "name": "光速资源",
-      "url": "https://api.guangsuapi.com/api.php/provide/vod/at/json",
+      "name": "slapibf.com",
+      "url": "https://slapibf.com/api.php/provide/vod/at/json",
       "isAdult": false
     },
     {
@@ -66,6 +61,11 @@
     {
       "name": "虎牙资源",
       "url": "https://www.huyaapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
       "isAdult": false
     }
   ],
