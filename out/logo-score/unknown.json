@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T02:12:34Z",
+ "updated": "2026-12-22T18:29:59Z",
  "count": 1,
  "items": [
   {
    "name": "翡翠台",
    "url": "http://223.78.65.165:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
    "sort": "suspect",
-   "reason": "抽帧失败:Command '['/usr/bin/ffmpeg', '-hide_banner', '-loglevel', 'e",
-   "tried": "sdt+frame",
+   "reason": "OCR未命中:综艺",
+   "tried": "sdt+frame+ocr",
    "host": "223.78.65.165:9901",
    "code": "1004"
   }
