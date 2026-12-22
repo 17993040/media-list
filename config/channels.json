@@ -220,12 +220,13 @@
       "cloud": "ok",
       "lastCloud": "12/21/2026 20:00:00",
       "note": "实测改判",
+      "lastPublish": "2026-12-22 10:12",
       "backup": [
         "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv",
-        "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ],
-      "lastPublish": "2026-12-22 10:12"
+        "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ]
     },
     {
       "seq": 12,
@@ -240,11 +241,12 @@
       "cloud": "ok",
       "lastCloud": "12/21/2026 20:00:00",
       "note": "按分辨率顶上 720x576→1920x1080",
+      "lastPublish": "2026-12-22 10:12",
       "backup": [
         "http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0"
-      ],
-      "lastPublish": "2026-12-22 10:12"
+        "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://120.40.39.246:352/newlive/live/hls/12/live.m3u8"
+      ]
     },
     {
       "seq": 13,
@@ -760,8 +762,10 @@
       "cloud": "ok",
       "lastCloud": "12/21/2026 20:00:00",
       "note": "华为云顶上",
-      "backup": [],
-      "lastPublish": "2026-12-22 10:12"
+      "lastPublish": "2026-12-22 10:12",
+      "backup": [
+        "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ]
     },
     {
       "seq": 41,
@@ -957,10 +961,11 @@
       "note": "",
       "failStreak": 0,
       "disabled": false,
+      "lastPublish": "2026-12-22 10:12",
       "backup": [
-        "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8"
-      ],
-      "lastPublish": "2026-12-22 10:12"
+        "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
+        "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8"
+      ]
     },
     {
       "seq": 52,
@@ -1375,10 +1380,11 @@
       "note": "同档提速 1.9x 顶上 1920x1080→1920x1080",
       "failStreak": 0,
       "disabled": false,
+      "lastPublish": "2026-12-22 10:12",
       "backup": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?"
-      ],
-      "lastPublish": "2026-12-22 10:12"
+        "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
+        "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
+      ]
     },
     {
       "seq": 78,
@@ -3469,7 +3475,307 @@
       "seq": 196,
       "failStreak": 1,
       "disabled": true
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "枣强综合",
+      "main": "http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 197
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "浙江教育",
+      "main": "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 198
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "湖州公共民生",
+      "main": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 199
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "井研综合",
+      "main": "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 200
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "灌阳新闻综合",
+      "main": "https://ls.qingting.fm/live/5043/64k.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 201
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "苏州社会经济",
+      "main": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 202
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "西安都市",
+      "main": "http://112.46.105.20:8009/hls/29/index.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 203
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "泸州科教频道",
+      "main": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 204
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "松潘新闻综合",
+      "main": "http://live.spccmc.com:90/live/spxwzh.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 205
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "舒兰新闻综合",
+      "main": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 206
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "固镇新闻",
+      "main": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 207
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "古县综合",
+      "main": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 208
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "龙视影视",
+      "main": "https://idclive.hljtv.com:4430/live/hljys_hd.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 209
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "兴隆综合",
+      "main": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 210
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "汾西综合",
+      "main": "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 211
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "文山公共频道",
+      "main": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 212
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "雅安新闻综合",
+      "main": "https://play.yunxya.com/channellive/xinwen.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 213
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "西峰综合",
+      "main": "https://play.kankanlive.com/live/1683944827526991.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 214
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "兰溪新闻综合",
+      "main": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 215
+    },
+    {
+      "group": "地方台",
+      "gid": "local",
+      "name": "邯郸公共频道",
+      "main": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+      "local": "untested",
+      "cloud": "untested",
+      "must": false,
+      "failCount": 0,
+      "lastLocal": "",
+      "lastCloud": "",
+      "note": "",
+      "backup": [],
+      "seq": 216
     }
   ],
-  "updated": "2026-12-22 10:12"
+  "updated": "2026-12-23 02:27:34"
 }
