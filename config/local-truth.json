@@ -2,334 +2,478 @@
   "version": 1,
   "src": "local",
   "note": "家宽复核结论；validDays 内云端 publish 以它为本地优先依据",
-  "ts": "2026-12-23 13:01:58",
+  "ts": "2026-12-23 13:04:13",
   "validDays": 14,
-  "checked": 19,
-  "alive": 36,
+  "checked": 71,
+  "alive": 52,
   "items": [
     {
-      "name": "内蒙古卫视",
+      "name": "北京卫视",
       "group": "卫视频道",
-      "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+      "url": "http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
       "localOk": true,
       "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "三沙卫视",
+      "name": "山东卫视",
       "group": "卫视频道",
-      "url": "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
+      "url": "http://219.145.59.166:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0 http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
       "localOk": true,
       "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "浙江遂昌",
-      "group": "地方台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
+      "name": "河北卫视",
+      "group": "卫视频道",
+      "url": "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "青川新闻综合",
-      "group": "地方台",
-      "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
+      "name": "湖南卫视",
+      "group": "卫视频道",
+      "url": "http://124.90.45.52:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0 http://112.27.5.218:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "通化县",
-      "group": "地方台",
-      "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild",
+      "name": "广西卫视",
+      "group": "卫视频道",
+      "url": "http://112.27.5.218:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "CCTV-世界地理",
+      "name": "CCTV-4",
       "group": "央视台",
-      "url": "http://111.61.236.247:9081/hls/62/index.m3u8",
+      "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
       "localOk": true,
       "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "河北卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "山东卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "北京卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "宁夏卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "新疆卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "广西卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "湖南卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "深圳卫视",
+      "group": "卫视频道",
+      "url": "http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
     },
     {
       "name": "荣昌综合",
       "group": "地方台",
       "url": "http://183.64.181.25:40023/rongchang01.m3u8",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "平泉影视",
+      "name": "菏泽一套新闻综合频道",
       "group": "地方台",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/pqys/1500k/tzwj_video.m3u8",
+      "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "绍兴文化影视",
+      "name": "滦平新闻",
       "group": "地方台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+      "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "万荣综合",
+      "name": "安徽导视",
       "group": "地方台",
-      "url": "http://60.222.246.220:19433/hls1.m3u8",
+      "url": "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8",
       "localOk": true,
-      "prevCloud": "untested",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "广德生活",
+      "name": "宁夏卫视",
+      "group": "卫视频道",
+      "url": "http://218.13.170.98:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "localOk": true,
+      "prevCloud": "cloud=fail",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "浙江经视",
       "group": "地方台",
-      "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "北京新闻",
+      "name": "兵团五师双河新闻综合",
       "group": "地方台",
-      "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
+      "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "延边2台",
+      "name": "嘉峪关综合",
       "group": "地方台",
-      "url": "http://stream5.jlntv.cn/wq/playlist.m3u8",
+      "url": "http://play.kankanlive.com/live/1720583434627241.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "开化国家公园",
+      "name": "仁寿综合",
       "group": "地方台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
+      "url": "https://play.scrstv.com.cn/DT/live.m3u8?auth_key=60001724663204-0-0-c1cc4ded9841ac34f63cdbd3aec647ef",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "镇江新闻综合",
+      "name": "苏州生活资讯",
       "group": "地方台",
-      "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "余姚综合",
+      "name": "长子综合",
       "group": "地方台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?",
+      "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "云和新闻综合",
+      "name": "永昌综合",
       "group": "地方台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+      "url": "https://play.kankanlive.com/live/1652755738635915.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "敦化综合",
+      "name": "玛纳斯综合",
       "group": "地方台",
-      "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8",
+      "url": "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "龙视新闻",
+      "name": "四川科教",
       "group": "地方台",
-      "url": "https://ls.qingting.fm/live/4974/64k.m3u8",
+      "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "铜陵新闻综合",
+      "name": "三明新闻综合",
       "group": "地方台",
-      "url": "https://ls.qingting.fm/live/21303/64k.m3u8",
+      "url": "https://ls.qingting.fm/live/5022100/64k.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "甘南县综合",
+      "name": "菏泽二套经济生活频道",
       "group": "地方台",
-      "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
+      "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "吉林市新闻综合",
+      "name": "龙游新闻综合",
       "group": "地方台",
-      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "半岛新闻",
+      "name": "苏州文化生活",
       "group": "地方台",
-      "url": "http://live-hls-web-aja.getaj.net/AJA/02.m3u8",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8",
       "localOk": true,
       "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-18 14:15:10"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "凤凰资讯",
-      "group": "港澳台",
-      "url": "http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv",
+      "name": "韩国EBS少儿",
+      "group": "地方台",
+      "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "东森美洲",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
+      "name": "璧山综合",
+      "group": "地方台",
+      "url": "http://222.179.42.129:8181/hls1.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "台视新闻",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
+      "name": "湖州公共民生",
+      "group": "地方台",
+      "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "民视新闻台",
-      "group": "港澳台",
-      "url": "http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8",
+      "name": "浙江教育",
+      "group": "地方台",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "中视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
+      "name": "枣强综合",
+      "group": "地方台",
+      "url": "http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "翡翠台",
-      "group": "港澳台",
-      "url": "http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv",
+      "name": "灌阳新闻综合",
+      "group": "地方台",
+      "url": "https://ls.qingting.fm/live/5043/64k.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "翡翠台",
-      "group": "港澳台",
-      "url": "http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0 http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0 http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "name": "苏州社会经济",
+      "group": "地方台",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "Now70s",
-      "group": "港澳台",
-      "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8",
+      "name": "固镇新闻",
+      "group": "地方台",
+      "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "东森超视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8",
+      "name": "松潘新闻综合",
+      "group": "地方台",
+      "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "NowRock",
-      "group": "港澳台",
-      "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+      "name": "井研综合",
+      "group": "地方台",
+      "url": "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "TVBS亚洲台",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+      "name": "舒兰新闻综合",
+      "group": "地方台",
+      "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "untested",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "古县综合",
+      "group": "地方台",
+      "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "汾西综合",
+      "group": "地方台",
+      "url": "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "兴隆综合",
+      "group": "地方台",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "西峰综合",
+      "group": "地方台",
+      "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "雅安新闻综合",
+      "group": "地方台",
+      "url": "https://play.yunxya.com/channellive/xinwen.m3u8",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "兰溪新闻综合",
+      "group": "地方台",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
+    },
+    {
+      "name": "邯郸公共频道",
+      "group": "地方台",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+      "localOk": true,
+      "prevCloud": "untested",
+      "how": "http",
+      "ts": "2026-12-23 13:04:13"
     },
     {
       "name": "纬来体育",
       "group": "港澳台",
       "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     },
     {
-      "name": "华视",
-      "group": "港澳台",
-      "url": "http://38.64.72.148/hls/modn/list/4025/playlist.m3u8",
+      "name": "南京教科",
+      "group": "地方台",
+      "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
       "localOk": true,
-      "prevCloud": "组复核:港澳台",
+      "prevCloud": "cloud=fail",
       "how": "http",
-      "ts": "2026-12-23 13:01:58"
+      "ts": "2026-12-23 13:04:13"
     }
   ]
 }
