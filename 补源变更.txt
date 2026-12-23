@@ -1,18 +1,30 @@
-﻿【本次补源报告】2026-12-23 02:27（北京时间）
-直播总数：345   （上轮 346）
-新增直播：0 条（新源 0 / 复活 0）    删除直播：2 条    换线：5 台    备用：89 条
-深测：国内分片深测通过 25 条    候选池未入库 870 条    网页版二合一 119 台
-对账：345 = 上轮 346 + 新增 0 - 删除 2 应为 344，实际差 1 条（底稿与上轮不完全一致）
-国内判定：华为云（上海，最新 02:25）通过 25 条 / 判死 251 条 / 家宽源不判死 0 条
-候选池：870 条（本轮没测到，未入库；下一轮国内复检通过后才进）
-点播源：共 13 个    新增 0 个    剔除 0 个
+﻿【本次补源报告】2026-12-24 02:27（北京时间）
+直播总数：335   （上轮 345）
+新增直播：2 条（新源 2 / 复活 0）    删除直播：13 条    换线：4 台    备用：89 条
+深测：国内分片深测通过 10 条    候选池未入库 908 条    网页版二合一 116 台
+对账：335 = 上轮 345 + 新增 2 - 删除 13 应为 334，实际差 1 条（底稿与上轮不完全一致）
+国内判定：华为云（上海，最新 02:25）通过 10 条 / 判死 246 条 / 家宽源不判死 0 条
+候选池：908 条（本轮没测到，未入库；下一轮国内复检通过后才进）
+点播源：共 15 个    新增 0 个    剔除 0 个
 
-一、新增的直播频道（新源 0 条 + 复活 0 条）
-  （无）
+一、新增的直播频道（新源 2 条 + 复活 0 条）
+  1. 教科影院   http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+  2. 安徽经视   http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
 
 二、删除的直播频道（两轮测活都不通）
-  1. 荆门公共   http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
-  2. CCTV+   https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+  1. 津南一套   http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+  2. 荆门公共   http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
+  3. 昌黎综合   https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+  4. 滦平新闻   http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+  5. 前郭综合   https://stream2.jlntv.cn/qg/sd/live.m3u8
+  6. 集安综合   https://stream2.jlntv.cn/ja/sd/live.m3u8
+  7. 湖州新闻综合   http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+  8. 涉县综合   https://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8
+  9. CCTV+   https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+  10. 哈尔滨新闻综合   http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+  11. 萧山生活   http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+  12. 梨园   https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
+  13. 汪清综合   http://stream5.jlntv.cn/wq/sd/live.m3u8
 
 三、新增的点播源
   （无）
@@ -21,19 +33,19 @@
   （无）
 
 五、分组
-  央视台 24 / 卫视频道 38 / 港澳台 14 / 体育娱乐 1 / 地方台 268 / 湖北台 0 / 其他频道 0
+  央视台 24 / 卫视频道 38 / 港澳台 14 / 体育娱乐 1 / 地方台 258 / 湖北台 0 / 其他频道 0
 
 六、订阅链接
 
 【LibreTV 数据源订阅（GitHub·点播+直播二合一）】
   加速（ghproxy）：https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/libretv-sub3.json
   直链（raw）：https://raw.githubusercontent.com/17993040/media-list/main/libretv-sub3.json
-  （内含 13 个点播源 + 345 频道/6 组直播源，LibreTV 网页版/桌面版导入这一条即可）
+  （内含 15 个点播源 + 335 频道/6 组直播源，LibreTV 网页版/桌面版导入这一条即可）
 
 【OK影视（GitHub·okys7）】
   加速（ghproxy）：https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/okys7.json
   直链（raw）：https://raw.githubusercontent.com/17993040/media-list/main/okys7.json
-  （内含 13 个点播接口 + 直播源，OK影视里填这一条即可）
+  （内含 15 个点播接口 + 直播源，OK影视里填这一条即可）
 
 【客户端刷新提示（重要）】
   桌面版 D:\LibreTV —— 订阅优先级最高，GitHub 推完它也不会自动变：
