@@ -1,21 +1,14 @@
 {
- "ts": "2026-12-24 02:09:05",
+ "ts": "2026-12-25 02:12:23",
  "scanned": 913,
- "alive": 143,
+ "alive": 141,
  "candidates": [
-  {
-   "name": "CCTV-1",
-   "url": "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "station": "ah112",
-   "id": "0001",
-   "size": 13623
-  },
   {
    "name": "东森超视",
    "url": "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
    "station": "tw38",
    "id": "2013",
-   "size": 12122
+   "size": 13512
   },
   {
    "name": "东森美洲",
@@ -30,6 +23,48 @@
    "station": "tw38b",
    "id": "4025",
    "size": 13512
+  },
+  {
+   "name": "CCTV-9",
+   "url": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0010",
+   "size": 13623
+  },
+  {
+   "name": "CCTV-10",
+   "url": "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0011",
+   "size": 13623
+  },
+  {
+   "name": "CCTV-11",
+   "url": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0012",
+   "size": 13623
+  },
+  {
+   "name": "CCTV-12",
+   "url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0013",
+   "size": 13623
+  },
+  {
+   "name": "CCTV-13",
+   "url": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0014",
+   "size": 13623
+  },
+  {
+   "name": "CCTV-15",
+   "url": "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0016",
+   "size": 12233
   },
   {
    "name": "云南卫视",
@@ -57,7 +92,7 @@
    "url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
    "station": "ah112",
    "id": "0124",
-   "size": 12233
+   "size": 13623
   },
   {
    "name": "宁夏卫视",
@@ -106,7 +141,7 @@
    "url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0",
    "station": "ah112",
    "id": "0135",
-   "size": 10843
+   "size": 13623
   },
   {
    "name": "广西卫视",
@@ -114,6 +149,20 @@
    "station": "ah112",
    "id": "0137",
    "size": 13624
+  },
+  {
+   "name": "西藏卫视",
+   "url": "http://112.123.243.37:50085/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0141",
+   "size": 10844
+  },
+  {
+   "name": "黑龙江卫视",
+   "url": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "station": "ah112",
+   "id": "0142",
+   "size": 13623
   },
   {
    "name": "湖南卫视",
@@ -128,19 +177,31 @@
    "station": "hn124",
    "id": "0001",
    "url": "http://124.90.45.52:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
+   "size": 9454
   },
   {
    "station": "jx112",
    "id": "0001",
    "url": "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 11856
+   "size": 13204
   },
   {
    "station": "hn124",
    "id": "0002",
    "url": "http://124.90.45.52:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
    "size": 13624
+  },
+  {
+   "station": "jx112",
+   "id": "0002",
+   "url": "http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 11856
+  },
+  {
+   "station": "jx112",
+   "id": "0003",
+   "url": "http://112.27.5.218:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 11856
   },
   {
    "station": "hn124",
@@ -152,12 +213,6 @@
    "station": "hn124",
    "id": "0007",
    "url": "http://124.90.45.52:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
-  },
-  {
-   "station": "nx218",
-   "id": "0001",
-   "url": "http://218.13.170.98:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
    "size": 9454
   },
   {
@@ -170,37 +225,25 @@
    "station": "hn124",
    "id": "0011",
    "url": "http://124.90.45.52:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
+   "size": 12234
   },
   {
    "station": "hn124",
    "id": "0012",
    "url": "http://124.90.45.52:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10844
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0013",
    "url": "http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10844
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0014",
    "url": "http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
    "size": 13624
-  },
-  {
-   "station": "jx112",
-   "id": "0002",
-   "url": "http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
-  },
-  {
-   "station": "jx112",
-   "id": "0003",
-   "url": "http://112.27.5.218:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
   },
   {
    "station": "jx112",
@@ -218,37 +261,25 @@
    "station": "jx112",
    "id": "0006",
    "url": "http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 10508
   },
   {
    "station": "jx112",
    "id": "0007",
    "url": "http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
-  },
-  {
-   "station": "nx218",
-   "id": "0002",
-   "url": "http://218.13.170.98:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0003",
-   "url": "http://218.13.170.98:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13204
   },
   {
    "station": "jx112",
    "id": "0008",
    "url": "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0009",
    "url": "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 9160
   },
   {
    "station": "jx112",
@@ -260,127 +291,49 @@
    "station": "jx112",
    "id": "0011",
    "url": "http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 11856
   },
   {
    "station": "jx112",
    "id": "0012",
    "url": "http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 11856
-  },
-  {
-   "station": "nx218",
-   "id": "0004",
-   "url": "http://218.13.170.98:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "tw38",
-   "id": "2003",
-   "url": "http://38.64.72.148/hls/modn/list/2003/playlist.m3u8",
-   "size": 28802
-  },
-  {
-   "station": "nx218",
-   "id": "0005",
-   "url": "http://218.13.170.98:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0006",
-   "url": "http://218.13.170.98:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0007",
-   "url": "http://218.13.170.98:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0008",
-   "url": "http://218.13.170.98:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0009",
-   "url": "http://218.13.170.98:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0010",
-   "url": "http://218.13.170.98:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0011",
-   "url": "http://218.13.170.98:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13204
   },
   {
    "station": "jx112",
    "id": "0013",
    "url": "http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 11856
+   "size": 13204
   },
   {
    "station": "jx112",
    "id": "0014",
    "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
-  },
-  {
-   "station": "nx218",
-   "id": "0012",
-   "url": "http://218.13.170.98:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0015",
    "url": "http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
+   "size": 13204
+  },
+  {
+   "station": "tw38",
+   "id": "2003",
+   "url": "http://38.64.72.148/hls/modn/list/2003/playlist.m3u8",
+   "size": 13512
   },
   {
    "station": "jx112",
    "id": "0016",
    "url": "http://112.27.5.218:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
-  },
-  {
-   "station": "tw38",
-   "id": "2005",
-   "url": "http://38.64.72.148/hls/modn/list/2005/playlist.m3u8",
-   "size": 10732
-  },
-  {
-   "station": "nx218",
-   "id": "0013",
-   "url": "http://218.13.170.98:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0019",
    "url": "http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
-  },
-  {
-   "station": "nx218",
-   "id": "0014",
-   "url": "http://218.13.170.98:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0015",
-   "url": "http://218.13.170.98:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13204
   },
   {
    "station": "hn124",
@@ -389,33 +342,15 @@
    "size": 13624
   },
   {
-   "station": "nx218",
-   "id": "0016",
-   "url": "http://218.13.170.98:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
    "station": "hn124",
    "id": "0112",
    "url": "http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
-  },
-  {
-   "station": "nx218",
-   "id": "0017",
-   "url": "http://218.13.170.98:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0113",
    "url": "http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
-  },
-  {
-   "station": "nx218",
-   "id": "0018",
-   "url": "http://218.13.170.98:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
    "size": 9454
   },
   {
@@ -429,12 +364,6 @@
    "id": "0117",
    "url": "http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
    "size": 13624
-  },
-  {
-   "station": "nx218",
-   "id": "0019",
-   "url": "http://218.13.170.98:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10844
   },
   {
    "station": "hn124",
@@ -452,7 +381,7 @@
    "station": "hn124",
    "id": "0120",
    "url": "http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 12234
+   "size": 13624
   },
   {
    "station": "hn124",
@@ -476,31 +405,31 @@
    "station": "hn124",
    "id": "0125",
    "url": "http://124.90.45.52:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 12234
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0126",
    "url": "http://124.90.45.52:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0127",
    "url": "http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0128",
    "url": "http://124.90.45.52:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0130",
    "url": "http://124.90.45.52:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
+   "size": 9454
   },
   {
    "station": "hn124",
@@ -518,7 +447,7 @@
    "station": "hn124",
    "id": "0136",
    "url": "http://124.90.45.52:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
+   "size": 10844
   },
   {
    "station": "hn124",
@@ -536,78 +465,54 @@
    "station": "hn124",
    "id": "0139",
    "url": "http://124.90.45.52:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
+   "size": 10844
   },
   {
    "station": "hn124",
    "id": "0140",
    "url": "http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 12234
-  },
-  {
-   "station": "tw38",
-   "id": "2008",
-   "url": "http://38.64.72.148/hls/modn/list/2008/playlist.m3u8",
-   "size": 10732
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0142",
    "url": "http://124.90.45.52:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10844
+   "size": 13624
   },
   {
    "station": "hn124",
    "id": "0143",
    "url": "http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13624
+   "size": 10844
   },
   {
    "station": "tw38",
-   "id": "2010",
-   "url": "http://38.64.72.148/hls/modn/list/2010/playlist.m3u8",
+   "id": "2005",
+   "url": "http://38.64.72.148/hls/modn/list/2005/playlist.m3u8",
    "size": 13512
+  },
+  {
+   "station": "tw38",
+   "id": "2008",
+   "url": "http://38.64.72.148/hls/modn/list/2008/playlist.m3u8",
+   "size": 13512
+  },
+  {
+   "station": "nx218",
+   "id": "0001",
+   "url": "http://218.13.170.98:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
   },
   {
    "station": "ah123",
    "id": "0130",
    "url": "http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9554
+   "size": 9334
   },
   {
    "station": "tw38",
-   "id": "2012",
-   "url": "http://38.64.72.148/hls/modn/list/2012/playlist.m3u8",
-   "size": 13512
-  },
-  {
-   "station": "tw38",
-   "id": "2014",
-   "url": "http://38.64.72.148/hls/modn/list/2014/playlist.m3u8",
-   "size": 13516
-  },
-  {
-   "station": "tw38",
-   "id": "2016",
-   "url": "http://38.64.72.148/hls/modn/list/2016/playlist.m3u8",
-   "size": 10732
-  },
-  {
-   "station": "tw38",
-   "id": "2017",
-   "url": "http://38.64.72.148/hls/modn/list/2017/playlist.m3u8",
-   "size": 32972
-  },
-  {
-   "station": "tw38",
-   "id": "2023",
-   "url": "http://38.64.72.148/hls/modn/list/2023/playlist.m3u8",
-   "size": 13512
-  },
-  {
-   "station": "tw38",
-   "id": "2026",
-   "url": "http://38.64.72.148/hls/modn/list/2026/playlist.m3u8",
+   "id": "2010",
+   "url": "http://38.64.72.148/hls/modn/list/2010/playlist.m3u8",
    "size": 13512
   },
   {
@@ -620,67 +525,67 @@
    "station": "jx112",
    "id": "0111",
    "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 11856
   },
   {
    "station": "jx112",
    "id": "0113",
    "url": "http://112.27.5.218:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
+   "size": 10508
   },
   {
    "station": "jx112",
    "id": "0116",
    "url": "http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 11856
   },
   {
    "station": "jx112",
    "id": "0117",
    "url": "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0118",
    "url": "http://112.27.5.218:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 10508
   },
   {
-   "station": "tw38b",
-   "id": "4005",
-   "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+   "station": "tw38",
+   "id": "2012",
+   "url": "http://38.64.72.148/hls/modn/list/2012/playlist.m3u8",
    "size": 13512
   },
   {
    "station": "jx112",
    "id": "0120",
    "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 11856
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0121",
    "url": "http://112.27.5.218:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 10508
   },
   {
    "station": "jx112",
    "id": "0122",
    "url": "http://112.27.5.218:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0123",
    "url": "http://112.27.5.218:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 9160
   },
   {
    "station": "jx112",
    "id": "0124",
    "url": "http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 11856
+   "size": 13204
   },
   {
    "station": "jx112",
@@ -689,10 +594,16 @@
    "size": 13204
   },
   {
+   "station": "tw38",
+   "id": "2014",
+   "url": "http://38.64.72.148/hls/modn/list/2014/playlist.m3u8",
+   "size": 13516
+  },
+  {
    "station": "jx112",
    "id": "0126",
    "url": "http://112.27.5.218:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
+   "size": 13204
   },
   {
    "station": "jx112",
@@ -704,19 +615,19 @@
    "station": "jx112",
    "id": "0128",
    "url": "http://112.27.5.218:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 10508
   },
   {
    "station": "jx112",
    "id": "0130",
    "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
+   "size": 13204
   },
   {
    "station": "jx112",
    "id": "0131",
    "url": "http://112.27.5.218:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 13204
+   "size": 10508
   },
   {
    "station": "jx112",
@@ -729,12 +640,6 @@
    "id": "0136",
    "url": "http://112.27.5.218:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
    "size": 10508
-  },
-  {
-   "station": "tw38b",
-   "id": "4010",
-   "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-   "size": 12122
   },
   {
    "station": "jx112",
@@ -764,13 +669,61 @@
    "station": "jx112",
    "id": "0142",
    "url": "http://112.27.5.218:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9160
+   "size": 13204
   },
   {
    "station": "jx112",
    "id": "0143",
    "url": "http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 10508
+   "size": 9160
+  },
+  {
+   "station": "tw38",
+   "id": "2016",
+   "url": "http://38.64.72.148/hls/modn/list/2016/playlist.m3u8",
+   "size": 13512
+  },
+  {
+   "station": "nx218",
+   "id": "0002",
+   "url": "http://218.13.170.98:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
+  },
+  {
+   "station": "tw38",
+   "id": "2017",
+   "url": "http://38.64.72.148/hls/modn/list/2017/playlist.m3u8",
+   "size": 23242
+  },
+  {
+   "station": "tw38",
+   "id": "2023",
+   "url": "http://38.64.72.148/hls/modn/list/2023/playlist.m3u8",
+   "size": 13512
+  },
+  {
+   "station": "tw38",
+   "id": "2026",
+   "url": "http://38.64.72.148/hls/modn/list/2026/playlist.m3u8",
+   "size": 13512
+  },
+  {
+   "station": "tw38b",
+   "id": "4005",
+   "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+   "size": 13512
+  },
+  {
+   "station": "nx218",
+   "id": "0004",
+   "url": "http://218.13.170.98:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
+  },
+  {
+   "station": "tw38b",
+   "id": "4010",
+   "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
+   "size": 32972
   },
   {
    "station": "tw38b",
@@ -782,13 +735,55 @@
    "station": "tw38b",
    "id": "4013",
    "url": "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
-   "size": 9342
+   "size": 26022
+  },
+  {
+   "station": "nx218",
+   "id": "0005",
+   "url": "http://218.13.170.98:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 13624
   },
   {
    "station": "tw38b",
    "id": "4027",
    "url": "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
-   "size": 13512
+   "size": 10732
+  },
+  {
+   "station": "nx218",
+   "id": "0006",
+   "url": "http://218.13.170.98:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 12234
+  },
+  {
+   "station": "nx218",
+   "id": "0007",
+   "url": "http://218.13.170.98:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
+  },
+  {
+   "station": "nx218",
+   "id": "0013",
+   "url": "http://218.13.170.98:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
+  },
+  {
+   "station": "nx218",
+   "id": "0014",
+   "url": "http://218.13.170.98:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
+  },
+  {
+   "station": "nx218",
+   "id": "0015",
+   "url": "http://218.13.170.98:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
+  },
+  {
+   "station": "nx218",
+   "id": "0016",
+   "url": "http://218.13.170.98:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "size": 9454
   },
   {
    "station": "nx218",
@@ -806,7 +801,7 @@
    "station": "nx218",
    "id": "0111",
    "url": "http://218.13.170.98:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 10844
   },
   {
    "station": "nx218",
@@ -824,7 +819,7 @@
    "station": "nx218",
    "id": "0118",
    "url": "http://218.13.170.98:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "size": 9454
+   "size": 10844
   },
   {
    "station": "nx218",
