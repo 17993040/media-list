@@ -1,47 +1,60 @@
-﻿【本次补源报告】2026-12-26 02:29（北京时间）
-直播总数：261   （上轮 272）
-新增直播：0 条（新源 0 / 复活 0）    删除直播：31 条    换线：1 台    备用：80 条
-深测：国内分片深测通过 8 条    候选池未入库 746 条    网页版二合一 80 台
-对账：261 = 上轮 272 + 新增 0 - 删除 31 应为 241，实际差 20 条（底稿与上轮不完全一致）
-国内判定：华为云（上海，最新 02:25）通过 8 条 / 判死 382 条 / 家宽源不判死 0 条
-候选池：746 条（本轮没测到，未入库；下一轮国内复检通过后才进）
+﻿【本次补源报告】2026-12-27 02:29（北京时间）
+直播总数：284   （上轮 261）
+新增直播：0 条（新源 0 / 复活 0）    删除直播：44 条    换线：7 台    备用：77 条
+深测：国内分片深测通过 9 条    候选池未入库 905 条    网页版二合一 89 台
+对账：284 = 上轮 261 + 新增 0 - 删除 44 应为 217，实际差 67 条（底稿与上轮不完全一致）
+国内判定：华为云（上海，最新 02:25）通过 9 条 / 判死 243 条 / 家宽源不判死 0 条
+候选池：905 条（本轮没测到，未入库；下一轮国内复检通过后才进）
 点播源：共 14 个    新增 0 个    剔除 0 个
 
 一、新增的直播频道（新源 0 条 + 复活 0 条）
   （无）
 
 二、删除的直播频道（两轮测活都不通）
-  1. 三明新闻综合   https://ls.qingting.fm/live/5022100/64k.m3u8
-  2. 嘉峪关综合   http://play.kankanlive.com/live/1720583434627241.m3u8
-  3. 纬来体育   https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
-  4. 兴隆综合   https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
-  5. 韩国EBS少儿   http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-  6. 延边卫视   http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
-  7. 苏州生活资讯   https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-  8. 固镇新闻   http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-  9. 兰溪新闻综合   http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
+  1. CGTN-西语   https://0472.org/hls/cgtnx.m3u8
+  2. 任丘综合   https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
+  3. 平湖新闻综合   http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+  4. 双滦新闻   https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8
+  5. 舒兰新闻综合   http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
+  6. 苏州社会经济   https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+  7. 三明新闻综合   https://ls.qingting.fm/live/5022100/64k.m3u8
+  8. 安多卫视   https://liveout.xntv.tv/a65jur/96iln2.m3u8
+  9. 武义新闻综合   http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
   10. 邯郸公共频道   https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
-  11. 灌阳新闻综合   https://ls.qingting.fm/live/5043/64k.m3u8
-  12. 南京教科   http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-  13. CCTV+   https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-  14. 安多卫视   https://liveout.xntv.tv/a65jur/96iln2.m3u8
-  15. 菏泽二套经济生活频道   http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
-  16. 浙江教育   http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
-  17. 滦平新闻   http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-  18. 永昌综合   https://play.kankanlive.com/live/1652755738635915.m3u8
-  19. 苏州文化生活   https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-  20. CGTN俄语   https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-  21. 苏州社会经济   https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-  22. CGTN-西语   https://0472.org/hls/cgtnx.m3u8
-  23. 浙江经视   http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
-  24. 井研综合   http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
-  25. 内蒙古卫视   http://120.76.248.139/live/bfgd/4200000110.m3u8
-  26. 湖州公共民生   http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
-  27. 舒兰新闻综合   http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
+  11. 哈尔滨资讯   http://stream.hrbtv.net/zxpd/sd/live.m3u8
+  12. 固镇新闻   http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+  13. 邯郸科技教育   https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+  14. 韩国EBS少儿   http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+  15. 河北农民   https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
+  16. 湖州公共民生   http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+  17. 龙视公共农业   https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
+  18. 兴隆综合   https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+  19. 浙江教育   http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
+  20. 菏泽二套经济生活频道   http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
+  21. 内蒙古卫视   http://120.76.248.139/live/bfgd/4200000110.m3u8
+  22. CGTN俄语   https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+  23. 邯郸新闻综合   https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+  24. 苏州生活资讯   https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+  25. 纬来体育   https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
+  26. 荆门公共   http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
+  27. 滦平新闻   http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
   28. CGTN-阿语   https://0472.org/hls/cgtna.m3u8
-  29. 荆门公共   http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
-  30. 西峰综合   https://play.kankanlive.com/live/1683944827526991.m3u8
-  31. CGTN-法语   http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+  29. 兰溪新闻综合   http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
+  30. 永昌综合   https://play.kankanlive.com/live/1652755738635915.m3u8
+  31. 嘉峪关综合   http://play.kankanlive.com/live/1720583434627241.m3u8
+  32. 遂昌综合   http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
+  33. 南京教科   http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
+  34. CGTN-法语   http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+  35. CCTV+   https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+  36. 西峰综合   https://play.kankanlive.com/live/1683944827526991.m3u8
+  37. 苏州文化生活   https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+  38. 灌阳新闻综合   https://ls.qingting.fm/live/5043/64k.m3u8
+  39. 朝天新闻综合   https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
+  40. 井研综合   http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+  41. 浙江经视   http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
+  42. 延边卫视   http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
+  43. 句容党建   http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+  44. 青田电视台   http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 
 三、新增的点播源
   （无）
@@ -50,14 +63,14 @@
   （无）
 
 五、分组
-  央视台 20 / 卫视频道 35 / 港澳台 11 / 体育娱乐 1 / 地方台 194 / 湖北台 0 / 其他频道 0
+  央视台 20 / 卫视频道 35 / 港澳台 11 / 体育娱乐 1 / 地方台 217 / 湖北台 0 / 其他频道 0
 
 六、订阅链接
 
 【LibreTV 数据源订阅（GitHub·点播+直播二合一）】
   加速（ghproxy）：https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/libretv-sub3.json
   直链（raw）：https://raw.githubusercontent.com/17993040/media-list/main/libretv-sub3.json
-  （内含 14 个点播源 + 261 频道/6 组直播源，LibreTV 网页版/桌面版导入这一条即可）
+  （内含 14 个点播源 + 284 频道/6 组直播源，LibreTV 网页版/桌面版导入这一条即可）
 
 【OK影视（GitHub·okys7）】
   加速（ghproxy）：https://ghproxy.net/https://raw.githubusercontent.com/17993040/media-list/main/okys7.json
