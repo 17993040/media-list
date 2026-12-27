@@ -1,1 +1,1 @@
-# 2026-12-28 02:25:18 +0800 got kind=queue len=30947 src=https://ghproxy.net/https://raw.githubusercontent.com/179930
+# 2026-12-28 02:25:21 +0800 urls all=433 mine=433 out=live-cn-ok.txt
