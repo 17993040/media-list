@@ -1,12 +1,15 @@
 {
- "updated": "2026-12-26T19:04:49Z",
- "checked": 86,
- "autoPass": 56,
- "recheck": 27,
- "reject": 3,
+ "updated": "2026-12-27T19:03:33Z",
+ "checked": 85,
+ "autoPass": 55,
+ "recheck": 26,
+ "reject": 4,
  "error": 0,
  "promoted": [
   "CCTV-1",
+  "CCTV-1",
+  "CCTV-2",
+  "CCTV-3",
   "CCTV-3",
   "CCTV-5",
   "CCTV-5",
@@ -28,13 +31,12 @@
   "四川卫视",
   "宁夏卫视",
   "黑龙江少儿频道",
-  "CCTV-2",
-  "CCTV-2",
-  "CCTV-4",
-  "CCTV-4",
   "CCTV-5",
   "CCTV-5",
+  "CCTV-7",
+  "CCTV-7",
   "CCTV-8",
+  "CCTV-9",
   "CCTV-10",
   "CCTV-10",
   "CCTV-12",
@@ -43,14 +45,11 @@
   "CCTV-13",
   "CCTV-15",
   "北京卫视",
-  "河北卫视",
   "辽宁卫视",
   "辽宁卫视",
   "辽宁卫视",
   "吉林卫视",
   "吉林卫视",
-  "江苏卫视",
-  "江苏卫视",
   "安徽卫视",
   "安徽卫视",
   "山东卫视",
@@ -58,9 +57,9 @@
   "山东卫视",
   "广东卫视",
   "广东卫视",
+  "广西卫视",
   "重庆卫视",
   "云南卫视",
-  "甘肃卫视",
   "青海卫视"
  ],
  "rejectDetail": [
@@ -71,35 +70,45 @@
   },
   {
    "expect": "翡翠台",
+   "real": "长春娱乐-2",
+   "url": "http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
+  },
+  {
+   "expect": "翡翠台",
    "real": "宣城新闻综合",
    "url": "http://112.27.5.218:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
-   "expect": "广西卫视",
-   "real": "国卫视",
-   "url": "http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0"
+   "expect": "甘肃卫视",
+   "real": "七甘",
+   "url": "http://219.145.59.166:8888/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
   }
  ],
  "recheckDetail": [
   {
    "expect": "CCTV-1",
-   "note": "拉流失败:timed out",
-   "url": "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "CCTV-1",
-   "note": "分片失败:HTTP Error 404: Not Found",
+   "note": "无SDT",
    "url": "http://121.9.14.195:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
-   "expect": "CCTV-3",
-   "note": "拉流失败:timed out",
-   "url": "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+   "expect": "CCTV-2",
+   "note": "分片失败:HTTP Error 404: Not Found",
+   "url": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "CCTV-3",
    "note": "无SDT",
    "url": "http://121.9.14.195:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "CCTV-4",
+   "note": "无SDT",
+   "url": "http://121.9.14.195:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "CCTV-4",
+   "note": "无SDT",
+   "url": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "CCTV-5+",
@@ -112,28 +121,13 @@
    "url": "http://119.62.24.75:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
-   "expect": "CCTV-7",
-   "note": "无SDT",
-   "url": "http://119.62.24.75:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "CCTV-7",
-   "note": "分片失败:HTTP Error 404: Not Found",
-   "url": "http://121.9.14.195:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
-   "expect": "CCTV-9",
-   "note": "无SDT",
-   "url": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0"
-  },
-  {
    "expect": "CCTV-11",
    "note": "拉流失败:HTTP Error 404: Not Found",
    "url": "http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "CCTV-14",
-   "note": "分片失败:HTTP Error 404: Not Found",
+   "note": "无SDT",
    "url": "http://121.9.14.195:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
   },
   {
@@ -155,6 +149,16 @@
    "expect": "东方卫视",
    "note": "通用名:dftvHD",
    "url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "江苏卫视",
+   "note": "通用名:jstvHD",
+   "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0"
+  },
+  {
+   "expect": "江苏卫视",
+   "note": "通用名:JiangSu TV",
+   "url": "http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "东南卫视",
@@ -193,18 +197,13 @@
   },
   {
    "expect": "新疆卫视",
-   "note": "拉流失败:<urlopen error [Errno 111] Connectio",
+   "note": "拉流失败:<urlopen error timed out>",
    "url": "http://123.160.173.129:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "翡翠台",
-   "note": "无SDT",
+   "note": "拉流失败:HTTP Error 404: Not Found",
    "url": "http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
-  },
-  {
-   "expect": "翡翠台",
-   "note": "拉流失败:<urlopen error [Errno 111] Connectio",
-   "url": "http://222.169.85.8:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
   },
   {
    "expect": "金鹰卡通",
@@ -221,5 +220,5 @@
  "frames": [],
  "ocr": true,
  "unknown": 30,
- "seconds": 2073
+ "seconds": 2089
 }
