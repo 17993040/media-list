@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-28T18:15:00.218Z",
+  "updated": "2026-12-29T18:15:00.198Z",
   "groups": [
     {
-      "key": "p:/yyv{n}/{n}/{n}/n{n}YCi{n}A{n}Q{n}/video/index.m{n}u{n}",
+      "key": "p:/yyv{n}/{n}/{n}/FuQGTnCWhP{n}/video/index.m{n}u{n}",
       "keep": {
-        "url": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-        "name": "sdzyapi.com",
-        "score": 9812,
-        "res": "864x486",
-        "bw": 405
+        "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+        "name": "api.niuniuzy.me",
+        "score": 15752,
+        "res": "1920x1080",
+        "bw": 404
       },
       "mirrors": [
         {
-          "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-          "name": "api.niuniuzy.me"
+          "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+          "name": "cj.yayazy.net"
         }
       ]
     }
   ],
   "mirrors": [
     {
-      "url": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
-      "name": "api.niuniuzy.me",
-      "mirrorOf": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json",
-      "mirrorName": "sdzyapi.com",
-      "key": "p:/yyv{n}/{n}/{n}/n{n}YCi{n}A{n}Q{n}/video/index.m{n}u{n}"
+      "url": "https://cj.yayazy.net/api.php/provide/vod/at/json",
+      "name": "cj.yayazy.net",
+      "mirrorOf": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+      "mirrorName": "api.niuniuzy.me",
+      "key": "p:/yyv{n}/{n}/{n}/FuQGTnCWhP{n}/video/index.m{n}u{n}"
     }
   ]
 }
